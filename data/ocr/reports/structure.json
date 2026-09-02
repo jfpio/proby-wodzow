@@ -1,0 +1,3407 @@
+{
+  "status": "verified",
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Wstęp",
+      "route": "rozdzialy/01-wstep",
+      "printedPages": [
+        7,
+        8,
+        9
+      ],
+      "pdfPages": [
+        13,
+        14,
+        15
+      ],
+      "startPrintedPage": 7
+    },
+    {
+      "number": 2,
+      "title": "Harcerstwo",
+      "route": "rozdzialy/02-harcerstwo",
+      "printedPages": [
+        9,
+        10
+      ],
+      "pdfPages": [
+        15,
+        16
+      ],
+      "startPrintedPage": 9
+    },
+    {
+      "number": 3,
+      "title": "Marzenie",
+      "route": "rozdzialy/03-marzenie",
+      "printedPages": [
+        10,
+        11
+      ],
+      "pdfPages": [
+        16,
+        17
+      ],
+      "startPrintedPage": 10
+    },
+    {
+      "number": 4,
+      "title": "Ideał-szczęście",
+      "route": "rozdzialy/04-ideal-szczescie",
+      "printedPages": [
+        11
+      ],
+      "pdfPages": [
+        17
+      ],
+      "startPrintedPage": 11
+    },
+    {
+      "number": 5,
+      "title": "Siła",
+      "route": "rozdzialy/05-sila",
+      "printedPages": [
+        12
+      ],
+      "pdfPages": [
+        18
+      ],
+      "startPrintedPage": 12
+    },
+    {
+      "number": 6,
+      "title": "Dzielność",
+      "route": "rozdzialy/06-dzielnosc",
+      "printedPages": [
+        12,
+        13
+      ],
+      "pdfPages": [
+        18,
+        19
+      ],
+      "startPrintedPage": 12
+    },
+    {
+      "number": 7,
+      "title": "Harc",
+      "route": "rozdzialy/07-harc",
+      "printedPages": [
+        13,
+        14,
+        15
+      ],
+      "pdfPages": [
+        19,
+        20,
+        21
+      ],
+      "startPrintedPage": 13
+    },
+    {
+      "number": 8,
+      "title": "Plan",
+      "route": "rozdzialy/08-plan",
+      "printedPages": [
+        15,
+        16,
+        17,
+        18
+      ],
+      "pdfPages": [
+        21,
+        22,
+        23,
+        24
+      ],
+      "startPrintedPage": 15
+    },
+    {
+      "number": 9,
+      "title": "Złudy",
+      "route": "rozdzialy/09-zludy",
+      "printedPages": [
+        18,
+        19
+      ],
+      "pdfPages": [
+        24,
+        25
+      ],
+      "startPrintedPage": 18
+    },
+    {
+      "number": 10,
+      "title": "Warunek",
+      "route": "rozdzialy/10-warunek",
+      "printedPages": [
+        19,
+        20,
+        21
+      ],
+      "pdfPages": [
+        25,
+        26,
+        27
+      ],
+      "startPrintedPage": 19
+    },
+    {
+      "number": 11,
+      "title": "Harce ducha",
+      "route": "rozdzialy/11-harce-ducha",
+      "printedPages": [
+        22,
+        23
+      ],
+      "pdfPages": [
+        28,
+        29
+      ],
+      "startPrintedPage": 22
+    },
+    {
+      "number": 12,
+      "title": "Światopogląd",
+      "route": "rozdzialy/12-swiatopoglad",
+      "printedPages": [
+        23,
+        24
+      ],
+      "pdfPages": [
+        29,
+        30
+      ],
+      "startPrintedPage": 23
+    },
+    {
+      "number": 13,
+      "title": "Technika",
+      "route": "rozdzialy/13-technika",
+      "printedPages": [
+        24,
+        25,
+        26
+      ],
+      "pdfPages": [
+        30,
+        31,
+        32
+      ],
+      "startPrintedPage": 24
+    },
+    {
+      "number": 14,
+      "title": "Specjalizacja",
+      "route": "rozdzialy/14-specjalizacja",
+      "printedPages": [
+        26,
+        27
+      ],
+      "pdfPages": [
+        32,
+        33
+      ],
+      "startPrintedPage": 26
+    },
+    {
+      "number": 15,
+      "title": "Spirala pracy",
+      "route": "rozdzialy/15-spirala-pracy",
+      "printedPages": [
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "pdfPages": [
+        33,
+        34,
+        35,
+        36,
+        37
+      ],
+      "startPrintedPage": 27
+    },
+    {
+      "number": 16,
+      "title": "Pomysły",
+      "route": "rozdzialy/16-pomysly",
+      "printedPages": [
+        31,
+        32,
+        33
+      ],
+      "pdfPages": [
+        37,
+        38,
+        39
+      ],
+      "startPrintedPage": 31
+    },
+    {
+      "number": 17,
+      "title": "Projekt",
+      "route": "rozdzialy/17-projekt",
+      "printedPages": [
+        34,
+        35
+      ],
+      "pdfPages": [
+        40,
+        41
+      ],
+      "startPrintedPage": 34
+    },
+    {
+      "number": 18,
+      "title": "Bogu",
+      "route": "rozdzialy/18-bogu",
+      "printedPages": [
+        35,
+        36
+      ],
+      "pdfPages": [
+        41,
+        42
+      ],
+      "startPrintedPage": 35
+    },
+    {
+      "number": 19,
+      "title": "Polsce",
+      "route": "rozdzialy/19-polsce",
+      "printedPages": [
+        36
+      ],
+      "pdfPages": [
+        42
+      ],
+      "startPrintedPage": 36
+    },
+    {
+      "number": 20,
+      "title": "Bliźnim",
+      "route": "rozdzialy/20-bliznim",
+      "printedPages": [
+        37,
+        38
+      ],
+      "pdfPages": [
+        43,
+        44
+      ],
+      "startPrintedPage": 37
+    },
+    {
+      "number": 21,
+      "title": "Sobie",
+      "route": "rozdzialy/21-sobie",
+      "printedPages": [
+        38,
+        39,
+        40
+      ],
+      "pdfPages": [
+        44,
+        45,
+        46
+      ],
+      "startPrintedPage": 38
+    },
+    {
+      "number": 22,
+      "title": "Puszczaństwo",
+      "route": "rozdzialy/22-puszczanstwo",
+      "printedPages": [
+        40,
+        41,
+        42,
+        43
+      ],
+      "pdfPages": [
+        46,
+        47,
+        48,
+        49
+      ],
+      "startPrintedPage": 40
+    },
+    {
+      "number": 23,
+      "title": "Widma harców",
+      "route": "rozdzialy/23-widma-harcow",
+      "printedPages": [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "pdfPages": [
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65
+      ],
+      "startPrintedPage": 44
+    },
+    {
+      "number": 24,
+      "title": "Kult",
+      "route": "rozdzialy/24-kult",
+      "printedPages": [
+        60
+      ],
+      "pdfPages": [
+        66
+      ],
+      "startPrintedPage": 60
+    },
+    {
+      "number": 25,
+      "title": "Obrzędy",
+      "route": "rozdzialy/25-obrzedy",
+      "printedPages": [
+        61,
+        62,
+        63,
+        64
+      ],
+      "pdfPages": [
+        67,
+        68,
+        69,
+        70
+      ],
+      "startPrintedPage": 61
+    },
+    {
+      "number": 26,
+      "title": "Zbiórka",
+      "route": "rozdzialy/26-zbiorka",
+      "printedPages": [
+        65,
+        66,
+        67
+      ],
+      "pdfPages": [
+        71,
+        72,
+        73
+      ],
+      "startPrintedPage": 65
+    },
+    {
+      "number": 27,
+      "title": "Elita",
+      "route": "rozdzialy/27-elita",
+      "printedPages": [
+        67,
+        68
+      ],
+      "pdfPages": [
+        73,
+        74
+      ],
+      "startPrintedPage": 67
+    },
+    {
+      "number": 28,
+      "title": "Wódz",
+      "route": "rozdzialy/28-wodz",
+      "printedPages": [
+        68,
+        69,
+        70,
+        71,
+        72
+      ],
+      "pdfPages": [
+        74,
+        75,
+        76,
+        77,
+        78
+      ],
+      "startPrintedPage": 68
+    },
+    {
+      "number": 29,
+      "title": "Próby wodzów",
+      "route": "rozdzialy/29-proby-wodzow",
+      "printedPages": [
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92
+      ],
+      "pdfPages": [
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98
+      ],
+      "startPrintedPage": 73
+    }
+  ],
+  "harcExamples": [
+    {
+      "number": 1,
+      "title": "Puszczański obóz zastępu",
+      "route": "rozdzialy/23-widma-harcow/01-puszczanski-oboz-zastepu",
+      "symbolIds": [
+        "religijnosc",
+        "milosc-blizniego",
+        "poczucie-piekna",
+        "hart",
+        "sila-woli",
+        "pogoda-ducha",
+        "samodzielnosc",
+        "pomyslowosc-spryt"
+      ],
+      "symbols": [
+        {
+          "label": "religijność",
+          "symbolId": "religijnosc",
+          "asset": "/proby-wodzow/book/assets/widma/01-01.webp",
+          "bbox": [
+            302,
+            607.0,
+            344,
+            642.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "poczucie dobra",
+          "symbolId": "milosc-blizniego",
+          "asset": "/proby-wodzow/book/assets/widma/01-02.webp",
+          "bbox": [
+            302,
+            642.0,
+            344,
+            677.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "poczucie piękna",
+          "symbolId": "poczucie-piekna",
+          "asset": "/proby-wodzow/book/assets/widma/01-03.webp",
+          "bbox": [
+            302,
+            677.0,
+            344,
+            712.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "hart",
+          "symbolId": "hart",
+          "asset": "/proby-wodzow/book/assets/widma/01-04.webp",
+          "bbox": [
+            302,
+            712.0,
+            344,
+            747.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "siła woli",
+          "symbolId": "sila-woli",
+          "asset": "/proby-wodzow/book/assets/widma/01-05.webp",
+          "bbox": [
+            302,
+            747.0,
+            344,
+            782.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "pogoda ducha",
+          "symbolId": "pogoda-ducha",
+          "asset": "/proby-wodzow/book/assets/widma/01-06.webp",
+          "bbox": [
+            302,
+            782.0,
+            344,
+            817.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "samodzielność",
+          "symbolId": "samodzielnosc",
+          "asset": "/proby-wodzow/book/assets/widma/01-07.webp",
+          "bbox": [
+            302,
+            817.0,
+            344,
+            852.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "pomysłowość",
+          "symbolId": "pomyslowosc-spryt",
+          "asset": "/proby-wodzow/book/assets/widma/01-08.webp",
+          "bbox": [
+            302,
+            852.0,
+            344,
+            887.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        }
+      ],
+      "printedPages": [
+        48
+      ],
+      "pdfPages": [
+        54
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Bójka",
+      "route": "rozdzialy/23-widma-harcow/02-bojka",
+      "symbolIds": [
+        "odwaga",
+        "szybkosc-orientacji",
+        "szybkosc-decyzji",
+        "szybkosc-pewnosc-ruchow",
+        "celnosc",
+        "sila-kultura-ciala"
+      ],
+      "symbols": [
+        {
+          "label": "odwaga",
+          "symbolId": "odwaga",
+          "asset": "/proby-wodzow/book/assets/widma/02-01.webp",
+          "bbox": [
+            194,
+            265.0,
+            235,
+            300.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "szybkość orjentacji",
+          "symbolId": "szybkosc-orientacji",
+          "asset": "/proby-wodzow/book/assets/widma/02-02.webp",
+          "bbox": [
+            194,
+            300.0,
+            235,
+            335.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "szybkość decyzji",
+          "symbolId": "szybkosc-decyzji",
+          "asset": "/proby-wodzow/book/assets/widma/02-03.webp",
+          "bbox": [
+            194,
+            335.0,
+            235,
+            370.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "szybkość ruchów",
+          "symbolId": "szybkosc-pewnosc-ruchow",
+          "asset": "/proby-wodzow/book/assets/widma/02-04.webp",
+          "bbox": [
+            194,
+            370.0,
+            235,
+            405.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "celność ciosów",
+          "symbolId": "celnosc",
+          "asset": "/proby-wodzow/book/assets/widma/02-05.webp",
+          "bbox": [
+            194,
+            405.0,
+            235,
+            440.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "siła fizyczna",
+          "symbolId": "sila-kultura-ciala",
+          "asset": "/proby-wodzow/book/assets/widma/02-06.webp",
+          "bbox": [
+            194,
+            440.0,
+            235,
+            475.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        }
+      ],
+      "printedPages": [
+        49
+      ],
+      "pdfPages": [
+        55
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Wycieczka z przeprawą",
+      "route": "rozdzialy/23-widma-harcow/03-wycieczka-z-przeprawa",
+      "symbolIds": [
+        "poczucie-piekna",
+        "wspoldzialanie",
+        "karnosc",
+        "pomyslowosc-spryt",
+        "pomyslowosc-spryt"
+      ],
+      "symbols": [
+        {
+          "label": "poczucie piękna przyrody",
+          "symbolId": "poczucie-piekna",
+          "asset": "/proby-wodzow/book/assets/widma/03-01.webp",
+          "bbox": [
+            192,
+            697.0,
+            232,
+            732.2
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "współdziałanie",
+          "symbolId": "wspoldzialanie",
+          "asset": "/proby-wodzow/book/assets/widma/03-02.webp",
+          "bbox": [
+            192,
+            732.2,
+            232,
+            767.4
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "karność",
+          "symbolId": "karnosc",
+          "asset": "/proby-wodzow/book/assets/widma/03-03.webp",
+          "bbox": [
+            192,
+            767.4,
+            232,
+            802.6
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "zaradność",
+          "symbolId": "pomyslowosc-spryt",
+          "asset": "/proby-wodzow/book/assets/widma/03-04.webp",
+          "bbox": [
+            192,
+            802.6,
+            232,
+            837.8
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "wprawa",
+          "symbolId": "pomyslowosc-spryt",
+          "asset": "/proby-wodzow/book/assets/widma/03-05.webp",
+          "bbox": [
+            192,
+            837.8,
+            232,
+            873.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        }
+      ],
+      "printedPages": [
+        49
+      ],
+      "pdfPages": [
+        55
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Gawęda",
+      "route": "rozdzialy/23-widma-harcow/04-gaweda",
+      "symbolIds": [
+        "spostrzegawczosc",
+        "rzetelnosc",
+        "rycerskosc",
+        "pamiec",
+        "lojalnosc-takt",
+        "stanowczosc",
+        "sprawiedliwosc"
+      ],
+      "symbols": [
+        {
+          "label": "bystrość umysłu",
+          "symbolId": "spostrzegawczosc",
+          "asset": "/proby-wodzow/book/assets/widma/04-01.webp",
+          "bbox": [
+            307,
+            395.0,
+            349,
+            430.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "szczerość, rzetelność",
+          "symbolId": "rzetelnosc",
+          "asset": "/proby-wodzow/book/assets/widma/04-02.webp",
+          "bbox": [
+            307,
+            430.0,
+            349,
+            465.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "taktowność, rycerskość",
+          "symbolId": "rycerskosc",
+          "asset": "/proby-wodzow/book/assets/widma/04-03.webp",
+          "bbox": [
+            307,
+            465.0,
+            349,
+            500.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "uwaga, skupienie",
+          "symbolId": "pamiec",
+          "asset": "/proby-wodzow/book/assets/widma/04-04.webp",
+          "bbox": [
+            307,
+            500.0,
+            349,
+            535.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "lojalność",
+          "symbolId": "lojalnosc-takt",
+          "asset": "/proby-wodzow/book/assets/widma/04-05.webp",
+          "bbox": [
+            307,
+            535.0,
+            349,
+            570.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "stanowczość",
+          "symbolId": "stanowczosc",
+          "asset": "/proby-wodzow/book/assets/widma/04-06.webp",
+          "bbox": [
+            307,
+            570.0,
+            349,
+            605.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "sprawiedliwość",
+          "symbolId": "sprawiedliwosc",
+          "asset": "/proby-wodzow/book/assets/widma/04-07.webp",
+          "bbox": [
+            307,
+            605.0,
+            349,
+            640.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        }
+      ],
+      "printedPages": [
+        50
+      ],
+      "pdfPages": [
+        56
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Wieczornica - kulig",
+      "route": "rozdzialy/23-widma-harcow/05-wieczornica-kulig",
+      "symbolIds": [
+        "poczucie-piekna",
+        "pogoda-ducha",
+        "honorowosc",
+        "rycerskosc",
+        "wspoldzialanie"
+      ],
+      "symbols": [
+        {
+          "label": "poczucie piękna",
+          "symbolId": "poczucie-piekna",
+          "asset": "/proby-wodzow/book/assets/widma/05-01.webp",
+          "bbox": [
+            205,
+            380.0,
+            246,
+            415.2
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "pogoda ducha",
+          "symbolId": "pogoda-ducha",
+          "asset": "/proby-wodzow/book/assets/widma/05-02.webp",
+          "bbox": [
+            205,
+            415.2,
+            246,
+            450.4
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "honor",
+          "symbolId": "honorowosc",
+          "asset": "/proby-wodzow/book/assets/widma/05-03.webp",
+          "bbox": [
+            205,
+            450.4,
+            246,
+            485.6
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "taktowność, rycerskość",
+          "symbolId": "rycerskosc",
+          "asset": "/proby-wodzow/book/assets/widma/05-04.webp",
+          "bbox": [
+            205,
+            485.6,
+            246,
+            520.8
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "współdziałanie",
+          "symbolId": "wspoldzialanie",
+          "asset": "/proby-wodzow/book/assets/widma/05-05.webp",
+          "bbox": [
+            205,
+            520.8,
+            246,
+            556.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        }
+      ],
+      "printedPages": [
+        51
+      ],
+      "pdfPages": [
+        57
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Wyprawa wysokogórska",
+      "route": "rozdzialy/23-widma-harcow/06-wyprawa-wysokogorska",
+      "symbolIds": [
+        "odwaga",
+        "panowanie",
+        "wytrzymalosc",
+        "sila-kultura-ciala",
+        "pomyslowosc-spryt",
+        "spostrzegawczosc"
+      ],
+      "symbols": [
+        {
+          "label": "odwaga",
+          "symbolId": "odwaga",
+          "asset": "/proby-wodzow/book/assets/widma/06-01.webp",
+          "bbox": [
+            307,
+            395.0,
+            349,
+            430.17
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "panowanie nad sobą",
+          "symbolId": "panowanie",
+          "asset": "/proby-wodzow/book/assets/widma/06-02.webp",
+          "bbox": [
+            307,
+            430.17,
+            349,
+            465.33
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "wytrzymałość na trud",
+          "symbolId": "wytrzymalosc",
+          "asset": "/proby-wodzow/book/assets/widma/06-03.webp",
+          "bbox": [
+            307,
+            465.33,
+            349,
+            500.5
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "siła ciała",
+          "symbolId": "sila-kultura-ciala",
+          "asset": "/proby-wodzow/book/assets/widma/06-04.webp",
+          "bbox": [
+            307,
+            500.5,
+            349,
+            535.67
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "zaradność",
+          "symbolId": "pomyslowosc-spryt",
+          "asset": "/proby-wodzow/book/assets/widma/06-05.webp",
+          "bbox": [
+            307,
+            535.67,
+            349,
+            570.83
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "bystrość",
+          "symbolId": "spostrzegawczosc",
+          "asset": "/proby-wodzow/book/assets/widma/06-06.webp",
+          "bbox": [
+            307,
+            570.83,
+            349,
+            606.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        }
+      ],
+      "printedPages": [
+        52
+      ],
+      "pdfPages": [
+        58
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Górska wyprawa narciarska",
+      "route": "rozdzialy/23-widma-harcow/07-gorska-wyprawa-narciarska",
+      "symbolIds": [
+        "wytrzymalosc",
+        "sila-kultura-ciala",
+        "rownowaznosc",
+        "odwaga",
+        "pomyslowosc-spryt"
+      ],
+      "symbols": [
+        {
+          "label": "wytrzymałość na trud",
+          "symbolId": "wytrzymalosc",
+          "asset": "/proby-wodzow/book/assets/widma/07-01.webp",
+          "bbox": [
+            209,
+            377.0,
+            247,
+            411.8
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "siła ciała",
+          "symbolId": "sila-kultura-ciala",
+          "asset": "/proby-wodzow/book/assets/widma/07-02.webp",
+          "bbox": [
+            209,
+            411.8,
+            247,
+            446.6
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "opanowanie ruchów",
+          "symbolId": "rownowaznosc",
+          "asset": "/proby-wodzow/book/assets/widma/07-03.webp",
+          "bbox": [
+            209,
+            446.6,
+            247,
+            481.4
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "odwaga",
+          "symbolId": "odwaga",
+          "asset": "/proby-wodzow/book/assets/widma/07-04.webp",
+          "bbox": [
+            209,
+            481.4,
+            247,
+            516.2
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "zaradność",
+          "symbolId": "pomyslowosc-spryt",
+          "asset": "/proby-wodzow/book/assets/widma/07-05.webp",
+          "bbox": [
+            209,
+            516.2,
+            247,
+            551.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        }
+      ],
+      "printedPages": [
+        53
+      ],
+      "pdfPages": [
+        59
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Siatkówka",
+      "route": "rozdzialy/23-widma-harcow/08-siatkowka",
+      "symbolIds": [
+        "karnosc-spoleczna",
+        "sprawiedliwosc",
+        "wspoldzialanie",
+        "rycerskosc",
+        "rownowaznosc",
+        "bystrosc-zmyslow",
+        "zwinnosc",
+        "rzetelnosc"
+      ],
+      "symbols": [
+        {
+          "label": "karność społeczna",
+          "symbolId": "karnosc-spoleczna",
+          "asset": "/proby-wodzow/book/assets/widma/08-01.webp",
+          "bbox": [
+            315,
+            342.0,
+            354,
+            377.5
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "sprawiedliwość",
+          "symbolId": "sprawiedliwosc",
+          "asset": "/proby-wodzow/book/assets/widma/08-02.webp",
+          "bbox": [
+            315,
+            377.5,
+            354,
+            413.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "współdziałanie",
+          "symbolId": "wspoldzialanie",
+          "asset": "/proby-wodzow/book/assets/widma/08-03.webp",
+          "bbox": [
+            315,
+            413.0,
+            354,
+            448.5
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "rycerskość względem rówieśników",
+          "symbolId": "rycerskosc",
+          "asset": "/proby-wodzow/book/assets/widma/08-04.webp",
+          "bbox": [
+            315,
+            448.5,
+            354,
+            484.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "opanowanie ruchów ciała",
+          "symbolId": "rownowaznosc",
+          "asset": "/proby-wodzow/book/assets/widma/08-05.webp",
+          "bbox": [
+            315,
+            484.0,
+            354,
+            519.5
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "bystrość",
+          "symbolId": "bystrosc-zmyslow",
+          "asset": "/proby-wodzow/book/assets/widma/08-06.webp",
+          "bbox": [
+            315,
+            519.5,
+            354,
+            555.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "zwinność",
+          "symbolId": "zwinnosc",
+          "asset": "/proby-wodzow/book/assets/widma/08-07.webp",
+          "bbox": [
+            315,
+            555.0,
+            354,
+            590.5
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "rzetelność",
+          "symbolId": "rzetelnosc",
+          "asset": "/proby-wodzow/book/assets/widma/08-08.webp",
+          "bbox": [
+            315,
+            590.5,
+            354,
+            626.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        }
+      ],
+      "printedPages": [
+        54
+      ],
+      "pdfPages": [
+        60
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Budowa obozu zastępu",
+      "route": "rozdzialy/23-widma-harcow/09-budowa-obozu-zastepu",
+      "symbolIds": [
+        "kult-pracy",
+        "wspoldzialanie",
+        "karnosc",
+        "pomyslowosc-spryt",
+        "sila-kultura-ciala",
+        "ambicja-pracy",
+        "samodzielnosc",
+        "wytrzymalosc"
+      ],
+      "symbols": [
+        {
+          "label": "kult pracy",
+          "symbolId": "kult-pracy",
+          "asset": "/proby-wodzow/book/assets/widma/09-01.webp",
+          "bbox": [
+            210,
+            391.0,
+            248,
+            426.25
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "współdziałanie",
+          "symbolId": "wspoldzialanie",
+          "asset": "/proby-wodzow/book/assets/widma/09-02.webp",
+          "bbox": [
+            210,
+            426.25,
+            248,
+            461.5
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "karność",
+          "symbolId": "karnosc",
+          "asset": "/proby-wodzow/book/assets/widma/09-03.webp",
+          "bbox": [
+            210,
+            461.5,
+            248,
+            496.75
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "pomysłowość",
+          "symbolId": "pomyslowosc-spryt",
+          "asset": "/proby-wodzow/book/assets/widma/09-04.webp",
+          "bbox": [
+            210,
+            496.75,
+            248,
+            532.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "kultura fizyczna",
+          "symbolId": "sila-kultura-ciala",
+          "asset": "/proby-wodzow/book/assets/widma/09-05.webp",
+          "bbox": [
+            210,
+            532.0,
+            248,
+            567.25
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "ambicja pracy",
+          "symbolId": "ambicja-pracy",
+          "asset": "/proby-wodzow/book/assets/widma/09-06.webp",
+          "bbox": [
+            210,
+            567.25,
+            248,
+            602.5
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "samodzielność",
+          "symbolId": "samodzielnosc",
+          "asset": "/proby-wodzow/book/assets/widma/09-07.webp",
+          "bbox": [
+            210,
+            602.5,
+            248,
+            637.75
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "wytrzymałość na trud",
+          "symbolId": "wytrzymalosc",
+          "asset": "/proby-wodzow/book/assets/widma/09-08.webp",
+          "bbox": [
+            210,
+            637.75,
+            248,
+            673.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        }
+      ],
+      "printedPages": [
+        55
+      ],
+      "pdfPages": [
+        61
+      ]
+    },
+    {
+      "number": 10,
+      "title": "Budowa szybowca",
+      "route": "rozdzialy/23-widma-harcow/10-budowa-szybowca",
+      "symbolIds": [
+        "odpowiedzialnosc",
+        "wspoldzialanie",
+        "kult-pracy",
+        "celnosc",
+        "szybkosc-pewnosc-ruchow",
+        "pomyslowosc-spryt",
+        "wytrwalosc",
+        "pomyslowosc-spryt"
+      ],
+      "symbols": [
+        {
+          "label": "odpowiedzialność",
+          "symbolId": "odpowiedzialnosc",
+          "asset": "/proby-wodzow/book/assets/widma/10-01.webp",
+          "bbox": [
+            301,
+            435.0,
+            343,
+            470.12
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "współdziałanie",
+          "symbolId": "wspoldzialanie",
+          "asset": "/proby-wodzow/book/assets/widma/10-02.webp",
+          "bbox": [
+            301,
+            470.12,
+            343,
+            505.25
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "kult pracy",
+          "symbolId": "kult-pracy",
+          "asset": "/proby-wodzow/book/assets/widma/10-03.webp",
+          "bbox": [
+            301,
+            505.25,
+            343,
+            540.38
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "dokładność",
+          "symbolId": "celnosc",
+          "asset": "/proby-wodzow/book/assets/widma/10-04.webp",
+          "bbox": [
+            301,
+            540.38,
+            343,
+            575.5
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "wprawa",
+          "symbolId": "szybkosc-pewnosc-ruchow",
+          "asset": "/proby-wodzow/book/assets/widma/10-05.webp",
+          "bbox": [
+            301,
+            575.5,
+            343,
+            610.62
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "spryt",
+          "symbolId": "pomyslowosc-spryt",
+          "asset": "/proby-wodzow/book/assets/widma/10-06.webp",
+          "bbox": [
+            301,
+            610.62,
+            343,
+            645.75
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "wytrwałość",
+          "symbolId": "wytrwalosc",
+          "asset": "/proby-wodzow/book/assets/widma/10-07.webp",
+          "bbox": [
+            301,
+            645.75,
+            343,
+            680.88
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "pomysłowość",
+          "symbolId": "pomyslowosc-spryt",
+          "asset": "/proby-wodzow/book/assets/widma/10-08.webp",
+          "bbox": [
+            301,
+            680.88,
+            343,
+            716.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        }
+      ],
+      "printedPages": [
+        56
+      ],
+      "pdfPages": [
+        62
+      ]
+    },
+    {
+      "number": 11,
+      "title": "Zdobycie fortecy",
+      "route": "rozdzialy/23-widma-harcow/11-zdobycie-fortecy",
+      "symbolIds": [
+        "ambicja-pracy",
+        "pomyslowosc-spryt",
+        "bystrosc-zmyslow",
+        "rownowaznosc",
+        "karnosc",
+        "spostrzegawczosc",
+        "sprawiedliwosc",
+        "wnioskowanie"
+      ],
+      "symbols": [
+        {
+          "label": "ambicja grupy",
+          "symbolId": "ambicja-pracy",
+          "asset": "/proby-wodzow/book/assets/widma/11-01.webp",
+          "bbox": [
+            212,
+            399.0,
+            252,
+            434.5
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "spryt",
+          "symbolId": "pomyslowosc-spryt",
+          "asset": "/proby-wodzow/book/assets/widma/11-02.webp",
+          "bbox": [
+            212,
+            434.5,
+            252,
+            470.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "czujność",
+          "symbolId": "bystrosc-zmyslow",
+          "asset": "/proby-wodzow/book/assets/widma/11-03.webp",
+          "bbox": [
+            212,
+            470.0,
+            252,
+            505.5
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "opanowanie ruchów",
+          "symbolId": "rownowaznosc",
+          "asset": "/proby-wodzow/book/assets/widma/11-04.webp",
+          "bbox": [
+            212,
+            505.5,
+            252,
+            541.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "karność",
+          "symbolId": "karnosc",
+          "asset": "/proby-wodzow/book/assets/widma/11-05.webp",
+          "bbox": [
+            212,
+            541.0,
+            252,
+            576.5
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "spostrzegawczość",
+          "symbolId": "spostrzegawczosc",
+          "asset": "/proby-wodzow/book/assets/widma/11-06.webp",
+          "bbox": [
+            212,
+            576.5,
+            252,
+            612.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "sprawiedliwość",
+          "symbolId": "sprawiedliwosc",
+          "asset": "/proby-wodzow/book/assets/widma/11-07.webp",
+          "bbox": [
+            212,
+            612.0,
+            252,
+            647.5
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "wnioskowanie",
+          "symbolId": "wnioskowanie",
+          "asset": "/proby-wodzow/book/assets/widma/11-08.webp",
+          "bbox": [
+            212,
+            647.5,
+            252,
+            683.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        }
+      ],
+      "printedPages": [
+        57
+      ],
+      "pdfPages": [
+        63
+      ]
+    },
+    {
+      "number": 12,
+      "title": "Gra świetlicowa",
+      "route": "rozdzialy/23-widma-harcow/12-gra-swietlicowa",
+      "symbolIds": [
+        "sila-woli",
+        "panowanie",
+        "samodzielnosc",
+        "rownowaznosc",
+        "zwinnosc"
+      ],
+      "symbols": [
+        {
+          "label": "siła woli",
+          "symbolId": "sila-woli",
+          "asset": "/proby-wodzow/book/assets/widma/12-01.webp",
+          "bbox": [
+            302,
+            435.0,
+            342,
+            470.4
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "opanowanie",
+          "symbolId": "panowanie",
+          "asset": "/proby-wodzow/book/assets/widma/12-02.webp",
+          "bbox": [
+            302,
+            470.4,
+            342,
+            505.8
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "skupienie uwagi",
+          "symbolId": "samodzielnosc",
+          "asset": "/proby-wodzow/book/assets/widma/12-03.webp",
+          "bbox": [
+            302,
+            505.8,
+            342,
+            541.2
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "równoważność",
+          "symbolId": "rownowaznosc",
+          "asset": "/proby-wodzow/book/assets/widma/12-04.webp",
+          "bbox": [
+            302,
+            541.2,
+            342,
+            576.6
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "zwinność",
+          "symbolId": "zwinnosc",
+          "asset": "/proby-wodzow/book/assets/widma/12-05.webp",
+          "bbox": [
+            302,
+            576.6,
+            342,
+            612.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        }
+      ],
+      "printedPages": [
+        58
+      ],
+      "pdfPages": [
+        64
+      ]
+    },
+    {
+      "number": 13,
+      "title": "Wywiad terenu",
+      "route": "rozdzialy/23-widma-harcow/13-wywiad-terenu",
+      "symbolIds": [
+        "spostrzegawczosc",
+        "bystrosc-zmyslow",
+        "wnioskowanie",
+        "wspoldzialanie",
+        "odpowiedzialnosc"
+      ],
+      "symbols": [
+        {
+          "label": "spostrzegawczość",
+          "symbolId": "spostrzegawczosc",
+          "asset": "/proby-wodzow/book/assets/widma/13-01.webp",
+          "bbox": [
+            200,
+            403.0,
+            239,
+            438.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "bystrość",
+          "symbolId": "bystrosc-zmyslow",
+          "asset": "/proby-wodzow/book/assets/widma/13-02.webp",
+          "bbox": [
+            200,
+            438.0,
+            239,
+            473.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "wnioskowanie",
+          "symbolId": "wnioskowanie",
+          "asset": "/proby-wodzow/book/assets/widma/13-03.webp",
+          "bbox": [
+            200,
+            473.0,
+            239,
+            508.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "współdziałanie",
+          "symbolId": "wspoldzialanie",
+          "asset": "/proby-wodzow/book/assets/widma/13-04.webp",
+          "bbox": [
+            200,
+            508.0,
+            239,
+            543.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "odpowiedzialność",
+          "symbolId": "odpowiedzialnosc",
+          "asset": "/proby-wodzow/book/assets/widma/13-05.webp",
+          "bbox": [
+            200,
+            543.0,
+            239,
+            578.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        }
+      ],
+      "printedPages": [
+        59
+      ],
+      "pdfPages": [
+        65
+      ]
+    }
+  ],
+  "trials": [
+    {
+      "number": 1,
+      "title": "Wykrzesać ogień",
+      "route": "rozdzialy/29-proby-wodzow/001-wykrzesac-ogien",
+      "traits": [
+        "Rzetelność",
+        "spryt",
+        "zaradność",
+        "cierpliwość"
+      ],
+      "printedPages": [
+        77
+      ],
+      "pdfPages": [
+        83
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 2,
+      "title": "Przepalanie liny wiszącej z węzłami",
+      "route": "rozdzialy/29-proby-wodzow/002-przepalanie-liny-wiszacej-z-wezlami",
+      "traits": [
+        "Spryt",
+        "cierpliwość",
+        "pomysłowość"
+      ],
+      "printedPages": [
+        77
+      ],
+      "pdfPages": [
+        83
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 3,
+      "title": "Szukanie źródła",
+      "route": "rozdzialy/29-proby-wodzow/003-szukanie-zrodla",
+      "traits": [
+        "Rzetelność",
+        "tropienie",
+        "pomysłowość w sporządzaniu prymitywu",
+        "wytrzymałość na trud",
+        "cierpliwość"
+      ],
+      "printedPages": [
+        77
+      ],
+      "pdfPages": [
+        83
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 4,
+      "title": "Łamanie podkowy",
+      "route": "rozdzialy/29-proby-wodzow/004-lamanie-podkowy",
+      "traits": [
+        "Wytrzymałość na gorąco",
+        "zaradność",
+        "siła",
+        "wytrwałość"
+      ],
+      "printedPages": [
+        77
+      ],
+      "pdfPages": [
+        83
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 5,
+      "title": "Z więzienia",
+      "route": "rozdzialy/29-proby-wodzow/005-z-wiezienia",
+      "traits": [
+        "Siła",
+        "zręczność",
+        "zaradność",
+        "spryt",
+        "karność",
+        "poczucie odpowiedzialności",
+        "spostrzegawczość",
+        "wprawa",
+        "inteligencja"
+      ],
+      "printedPages": [
+        78
+      ],
+      "pdfPages": [
+        84
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 6,
+      "title": "Ustrzelone naczynie",
+      "route": "rozdzialy/29-proby-wodzow/006-ustrzelone-naczynie",
+      "traits": [
+        "Celność",
+        "umiejętność gotowania",
+        "spryt"
+      ],
+      "printedPages": [
+        78
+      ],
+      "pdfPages": [
+        84
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 7,
+      "title": "Złaz z góry z kamieniem",
+      "route": "rozdzialy/29-proby-wodzow/007-zlaz-z-gory-z-kamieniem",
+      "traits": [
+        "Siła",
+        "równowaga"
+      ],
+      "printedPages": [
+        78
+      ],
+      "pdfPages": [
+        84
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 8,
+      "title": "Cień krąży",
+      "route": "rozdzialy/29-proby-wodzow/008-cien-krazy",
+      "traits": [
+        "Dokładność",
+        "technika",
+        "orjentacja czasu",
+        "spryt"
+      ],
+      "printedPages": [
+        78
+      ],
+      "pdfPages": [
+        84
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 9,
+      "title": "Rozbity garnek",
+      "route": "rozdzialy/29-proby-wodzow/009-rozbity-garnek",
+      "traits": [
+        "Zaradność",
+        "tajemniczość",
+        "cierpliwość"
+      ],
+      "printedPages": [
+        78
+      ],
+      "pdfPages": [
+        84
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 10,
+      "title": "Niepoznany",
+      "route": "rozdzialy/29-proby-wodzow/010-niepoznany",
+      "traits": [
+        "Charakteryzacja",
+        "tropienie",
+        "rzetelność",
+        "pewność siebie"
+      ],
+      "printedPages": [
+        79
+      ],
+      "pdfPages": [
+        85
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 11,
+      "title": "Na zarobek",
+      "route": "rozdzialy/29-proby-wodzow/011-na-zarobek",
+      "traits": [
+        "Zarobkowanie",
+        "uczciwość",
+        "honor",
+        "ofiarność",
+        "Stanica Harc. dobro sprawy"
+      ],
+      "printedPages": [
+        79
+      ],
+      "pdfPages": [
+        85
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 12,
+      "title": "Gaz",
+      "route": "rozdzialy/29-proby-wodzow/012-gaz",
+      "traits": [
+        "Obrona przeciwgazowa",
+        "ocena objętości",
+        "odwaga"
+      ],
+      "printedPages": [
+        79
+      ],
+      "pdfPages": [
+        85
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 13,
+      "title": "Do celu z płynem",
+      "route": "rozdzialy/29-proby-wodzow/013-do-celu-z-plynem",
+      "traits": [
+        "Celność",
+        "zaradność",
+        "przeprawa",
+        "próba powonienia"
+      ],
+      "printedPages": [
+        79
+      ],
+      "pdfPages": [
+        85
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 14,
+      "title": "W noc",
+      "route": "rozdzialy/29-proby-wodzow/014-w-noc",
+      "traits": [
+        "Odwaga",
+        "opanowanie się"
+      ],
+      "printedPages": [
+        79
+      ],
+      "pdfPages": [
+        85
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 15,
+      "title": "Kawał lodu",
+      "route": "rozdzialy/29-proby-wodzow/015-kawal-lodu",
+      "traits": [
+        "Wytrzymałość na zimno"
+      ],
+      "printedPages": [
+        79
+      ],
+      "pdfPages": [
+        85
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 16,
+      "title": "Tajemniczy worek",
+      "route": "rozdzialy/29-proby-wodzow/016-tajemniczy-worek",
+      "traits": [
+        "Tajemniczość",
+        "zaciekawienie",
+        "zaradność",
+        "opanowanie się przed strachem",
+        "odwaga",
+        "poczucie obowiązku",
+        "rzetelność"
+      ],
+      "printedPages": [
+        80
+      ],
+      "pdfPages": [
+        86
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 17,
+      "title": "Na dalsze czuwanie",
+      "route": "rozdzialy/29-proby-wodzow/017-na-dalsze-czuwanie",
+      "traits": [
+        "Wprawa"
+      ],
+      "printedPages": [
+        80
+      ],
+      "pdfPages": [
+        86
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 18,
+      "title": "Niemy",
+      "route": "rozdzialy/29-proby-wodzow/018-niemy",
+      "traits": [],
+      "printedPages": [
+        80
+      ],
+      "pdfPages": [
+        86
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 19,
+      "title": "Na wywiad",
+      "route": "rozdzialy/29-proby-wodzow/019-na-wywiad",
+      "traits": [
+        "Spryt",
+        "spostrzegawczość",
+        "wywiad",
+        "rzetelność",
+        "wnioskowanie",
+        "tropienie"
+      ],
+      "printedPages": [
+        80
+      ],
+      "pdfPages": [
+        86
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 20,
+      "title": "Jaką piosenkę",
+      "route": "rozdzialy/29-proby-wodzow/020-jaka-piosenke",
+      "traits": [
+        "Muzykalność",
+        "zręczność",
+        "spryt"
+      ],
+      "printedPages": [
+        80
+      ],
+      "pdfPages": [
+        86
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 21,
+      "title": "Łowy",
+      "route": "rozdzialy/29-proby-wodzow/021-lowy",
+      "traits": [
+        "Tropienie",
+        "spryt",
+        "pomysłowość"
+      ],
+      "printedPages": [
+        81
+      ],
+      "pdfPages": [
+        87
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 22,
+      "title": "Głupi Tomasz",
+      "route": "rozdzialy/29-proby-wodzow/022-glupi-tomasz",
+      "traits": [
+        "Spryt",
+        "zaradność"
+      ],
+      "printedPages": [
+        81
+      ],
+      "pdfPages": [
+        87
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 23,
+      "title": "Omyłka",
+      "route": "rozdzialy/29-proby-wodzow/023-omylka",
+      "traits": [
+        "Spostrzegawczość",
+        "ocena czasu"
+      ],
+      "printedPages": [
+        81
+      ],
+      "pdfPages": [
+        87
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 24,
+      "title": "Jaką sztuką?",
+      "route": "rozdzialy/29-proby-wodzow/024-jaka-sztuka",
+      "traits": [
+        "Pomysłowość",
+        "siła rąk i nóg"
+      ],
+      "printedPages": [
+        81
+      ],
+      "pdfPages": [
+        87
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 25,
+      "title": "Czara",
+      "route": "rozdzialy/29-proby-wodzow/025-czara",
+      "traits": [
+        "Zaradność",
+        "cierpliwość",
+        "siła woli",
+        "pomysłowość"
+      ],
+      "printedPages": [
+        81
+      ],
+      "pdfPages": [
+        87
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 26,
+      "title": "Pod ziemię",
+      "route": "rozdzialy/29-proby-wodzow/026-pod-ziemie",
+      "traits": [
+        "Siła mięśni",
+        "cierpliwość",
+        "siła woli",
+        "opanowanie się pomysłowość"
+      ],
+      "printedPages": [
+        81
+      ],
+      "pdfPages": [
+        87
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 27,
+      "title": "Przeszkodzić w zbiórce",
+      "route": "rozdzialy/29-proby-wodzow/027-przeszkodzic-w-zbiorce",
+      "traits": [
+        "Siła woli",
+        "przedsiębiorczość",
+        "spryt"
+      ],
+      "printedPages": [
+        82
+      ],
+      "pdfPages": [
+        88
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 28,
+      "title": "Kot",
+      "route": "rozdzialy/29-proby-wodzow/028-kot",
+      "traits": [
+        "Tropienie",
+        "szybkość",
+        "bystrość"
+      ],
+      "printedPages": [
+        82
+      ],
+      "pdfPages": [
+        88
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 29,
+      "title": "Uschnięte konary",
+      "route": "rozdzialy/29-proby-wodzow/029-uschniete-konary",
+      "traits": [
+        "Samowystarczalność. Zaradność",
+        "pewność ręki",
+        "celność"
+      ],
+      "printedPages": [
+        82
+      ],
+      "pdfPages": [
+        88
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 30,
+      "title": "Dwa smereki",
+      "route": "rozdzialy/29-proby-wodzow/030-dwa-smereki",
+      "traits": [
+        "Siła mięśni",
+        "ocena odległości",
+        "zaradność"
+      ],
+      "printedPages": [
+        82
+      ],
+      "pdfPages": [
+        88
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 31,
+      "title": "Zbiegowisko",
+      "route": "rozdzialy/29-proby-wodzow/031-zbiegowisko",
+      "traits": [
+        "Inicjatywa",
+        "pomysłowość",
+        "pogoda ducha",
+        "wiara we własne siły",
+        "siła woli"
+      ],
+      "printedPages": [
+        82
+      ],
+      "pdfPages": [
+        88
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 32,
+      "title": "Po linie",
+      "route": "rozdzialy/29-proby-wodzow/032-po-linie",
+      "traits": [
+        "Wyrobienie fizyczne",
+        "wywiad rzeczy nieznanej",
+        "węzły praktycznie"
+      ],
+      "printedPages": [
+        83
+      ],
+      "pdfPages": [
+        89
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 33,
+      "title": "Obrona ogniska",
+      "route": "rozdzialy/29-proby-wodzow/033-obrona-ogniska",
+      "traits": [
+        "Szukanie północy",
+        "orjentowanie się w terenie",
+        "zwinność",
+        "ambicja",
+        "obrona"
+      ],
+      "printedPages": [
+        83
+      ],
+      "pdfPages": [
+        89
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 34,
+      "title": "Wywiad drużyny",
+      "route": "rozdzialy/29-proby-wodzow/034-wywiad-druzyny",
+      "traits": [
+        "Spryt",
+        "wnioskowanie",
+        "inteligencja",
+        "tropienie"
+      ],
+      "printedPages": [
+        83
+      ],
+      "pdfPages": [
+        89
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 35,
+      "title": "Po linie w przepaść",
+      "route": "rozdzialy/29-proby-wodzow/035-po-linie-w-przepasc",
+      "traits": [
+        "Opanowanie ruchów ciała",
+        "siła mięśni",
+        "zimna krew"
+      ],
+      "printedPages": [
+        83
+      ],
+      "pdfPages": [
+        89
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 36,
+      "title": "Co tam jest?",
+      "route": "rozdzialy/29-proby-wodzow/036-co-tam-jest",
+      "traits": [
+        "Celność",
+        "ocena odległość",
+        "mierzenie odległości",
+        "zaradność",
+        "spryt"
+      ],
+      "printedPages": [
+        84
+      ],
+      "pdfPages": [
+        90
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 37,
+      "title": "Ptaki, drzewa, kamienie",
+      "route": "rozdzialy/29-proby-wodzow/037-ptaki-drzewa-kamienie",
+      "traits": [
+        "Znajomość ptaków",
+        "tropienie ich życia. Znajomość drzew i przyrody martwej"
+      ],
+      "printedPages": [
+        84
+      ],
+      "pdfPages": [
+        90
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 38,
+      "title": "Skok",
+      "route": "rozdzialy/29-proby-wodzow/038-skok",
+      "traits": [
+        "Gotowość",
+        "skok w dal",
+        "szybka decyzja"
+      ],
+      "printedPages": [
+        84
+      ],
+      "pdfPages": [
+        90
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 39,
+      "title": "Przechować lód",
+      "route": "rozdzialy/29-proby-wodzow/039-przechowac-lod",
+      "traits": [
+        "Pomysłowość",
+        "cierpliwość"
+      ],
+      "printedPages": [
+        84
+      ],
+      "pdfPages": [
+        90
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 40,
+      "title": "Żelazo pali",
+      "route": "rozdzialy/29-proby-wodzow/040-zelazo-pali",
+      "traits": [
+        "Moment obrzędowości",
+        "pal",
+        "zręczność",
+        "pismo obrazkowe",
+        "zebranie wrażeń z odbytej próby"
+      ],
+      "printedPages": [
+        84
+      ],
+      "pdfPages": [
+        90
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 41,
+      "title": "O dokument",
+      "route": "rozdzialy/29-proby-wodzow/041-o-dokument",
+      "traits": [
+        "Spryt",
+        "pomysłowość"
+      ],
+      "printedPages": [
+        85
+      ],
+      "pdfPages": [
+        91
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 42,
+      "title": "Własnym przemysłem",
+      "route": "rozdzialy/29-proby-wodzow/042-wlasnym-przemyslem",
+      "traits": [
+        "Pomysłowość",
+        "poczucie piękna",
+        "celność"
+      ],
+      "printedPages": [
+        85
+      ],
+      "pdfPages": [
+        91
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 43,
+      "title": "Na maszt",
+      "route": "rozdzialy/29-proby-wodzow/043-na-maszt",
+      "traits": [
+        "Siła mięśni",
+        "pomysłowość"
+      ],
+      "printedPages": [
+        85
+      ],
+      "pdfPages": [
+        91
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 44,
+      "title": "Przeciąć linę",
+      "route": "rozdzialy/29-proby-wodzow/044-przeciac-line",
+      "traits": [
+        "Pomysłowość",
+        "cierpliwość",
+        "siła woli"
+      ],
+      "printedPages": [
+        85
+      ],
+      "pdfPages": [
+        91
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 45,
+      "title": "Bieg w beczce",
+      "route": "rozdzialy/29-proby-wodzow/045-bieg-w-beczce",
+      "traits": [
+        "Odwaga",
+        "opanowanie się",
+        "ocena odległości i czasu",
+        "spryt",
+        "siła mięśni"
+      ],
+      "printedPages": [
+        85
+      ],
+      "pdfPages": [
+        91
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 46,
+      "title": "W sienniku",
+      "route": "rozdzialy/29-proby-wodzow/046-w-sienniku",
+      "traits": [
+        "Zręczność",
+        "cierpliwość"
+      ],
+      "printedPages": [
+        85
+      ],
+      "pdfPages": [
+        91
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 47,
+      "title": "Tajemnicze ognisko",
+      "route": "rozdzialy/29-proby-wodzow/047-tajemnicze-ognisko",
+      "traits": [
+        "Pomysłowość"
+      ],
+      "printedPages": [
+        86
+      ],
+      "pdfPages": [
+        92
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 48,
+      "title": "Z kamieniem",
+      "route": "rozdzialy/29-proby-wodzow/048-z-kamieniem",
+      "traits": [
+        "Cierpliwość",
+        "wytrzymałość na trud",
+        "orjentowanie się"
+      ],
+      "printedPages": [
+        86
+      ],
+      "pdfPages": [
+        92
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 49,
+      "title": "Jak orzeł",
+      "route": "rozdzialy/29-proby-wodzow/049-jak-orzel",
+      "traits": [
+        "Zręczność",
+        "pomysłowość",
+        "wytrzymałość na trud"
+      ],
+      "printedPages": [
+        86
+      ],
+      "pdfPages": [
+        92
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 50,
+      "title": "Odszukaj myśli",
+      "route": "rozdzialy/29-proby-wodzow/050-odszukaj-mysli",
+      "traits": [
+        "Inteligencja",
+        "wnioskowanie"
+      ],
+      "printedPages": [
+        86
+      ],
+      "pdfPages": [
+        92
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 51,
+      "title": "Dziewiątka",
+      "route": "rozdzialy/29-proby-wodzow/051-dziewiatka",
+      "traits": [
+        "Wytrzymałość",
+        "opanowanie się"
+      ],
+      "printedPages": [
+        86
+      ],
+      "pdfPages": [
+        92
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 52,
+      "title": "Zgasić lampę",
+      "route": "rozdzialy/29-proby-wodzow/052-zgasic-lampe",
+      "traits": [
+        "Szybkość decyzji",
+        "odwaga",
+        "ryzyko",
+        "siła mięśni",
+        "zaradność"
+      ],
+      "printedPages": [
+        86
+      ],
+      "pdfPages": [
+        92
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 53,
+      "title": "Nikt nie usłyszy",
+      "route": "rozdzialy/29-proby-wodzow/053-nikt-nie-uslyszy",
+      "traits": [
+        "Siła woli",
+        "rzetelność"
+      ],
+      "printedPages": [
+        87
+      ],
+      "pdfPages": [
+        93
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 54,
+      "title": "Wykuj!",
+      "route": "rozdzialy/29-proby-wodzow/054-wykuj",
+      "traits": [
+        "Siła mięśni",
+        "pomysłowość",
+        "siła woli"
+      ],
+      "printedPages": [
+        87
+      ],
+      "pdfPages": [
+        93
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 55,
+      "title": "Bez wody, bez chleba",
+      "route": "rozdzialy/29-proby-wodzow/055-bez-wody-bez-chleba",
+      "traits": [
+        "Siła woli",
+        "rzetelność",
+        "wytrzymałość na niedostatek"
+      ],
+      "printedPages": [
+        87
+      ],
+      "pdfPages": [
+        93
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 56,
+      "title": "Literat",
+      "route": "rozdzialy/29-proby-wodzow/056-literat",
+      "traits": [
+        "Inteligencja",
+        "umiejętność",
+        "wyrażania się"
+      ],
+      "printedPages": [
+        87
+      ],
+      "pdfPages": [
+        93
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 57,
+      "title": "Upolowane",
+      "route": "rozdzialy/29-proby-wodzow/057-upolowane",
+      "traits": [
+        "Celność",
+        "zaradność",
+        "rzetelność"
+      ],
+      "printedPages": [
+        87
+      ],
+      "pdfPages": [
+        93
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 58,
+      "title": "Jabłko",
+      "route": "rozdzialy/29-proby-wodzow/058-jablko",
+      "traits": [
+        "Celność",
+        "pewność ręki"
+      ],
+      "printedPages": [
+        87
+      ],
+      "pdfPages": [
+        93
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 59,
+      "title": "Pilnować kwiatu",
+      "route": "rozdzialy/29-proby-wodzow/059-pilnowac-kwiatu",
+      "traits": [
+        "Spryt",
+        "miłowanie przyrody"
+      ],
+      "printedPages": [
+        88
+      ],
+      "pdfPages": [
+        94
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 60,
+      "title": "Z osypiska",
+      "route": "rozdzialy/29-proby-wodzow/060-z-osypiska",
+      "traits": [
+        "Cierpliwość",
+        "wytrzymałość na trud",
+        "odwaga"
+      ],
+      "printedPages": [
+        88
+      ],
+      "pdfPages": [
+        94
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 61,
+      "title": "Jak to zrobisz?",
+      "route": "rozdzialy/29-proby-wodzow/061-jak-to-zrobisz",
+      "traits": [
+        "Inteligencja",
+        "pomysłowość",
+        "dowcip"
+      ],
+      "printedPages": [
+        88
+      ],
+      "pdfPages": [
+        94
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 62,
+      "title": "Lichtarz",
+      "route": "rozdzialy/29-proby-wodzow/062-lichtarz",
+      "traits": [
+        "Pomysłowość",
+        "cierpliwość"
+      ],
+      "printedPages": [
+        88
+      ],
+      "pdfPages": [
+        94
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 63,
+      "title": "Cichym krokiem",
+      "route": "rozdzialy/29-proby-wodzow/063-cichym-krokiem",
+      "traits": [
+        "Opanowanie się",
+        "bystrość",
+        "siła woli"
+      ],
+      "printedPages": [
+        88
+      ],
+      "pdfPages": [
+        94
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 64,
+      "title": "Na ratunek",
+      "route": "rozdzialy/29-proby-wodzow/064-na-ratunek",
+      "traits": [
+        "Gotowość",
+        "opanowanie się",
+        "szybkość decyzji",
+        "zaradność"
+      ],
+      "printedPages": [
+        88
+      ],
+      "pdfPages": [
+        94
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 65,
+      "title": "Powstań",
+      "route": "rozdzialy/29-proby-wodzow/065-powstan",
+      "traits": [
+        "Zręczność siła mięśni"
+      ],
+      "printedPages": [
+        89
+      ],
+      "pdfPages": [
+        95
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 66,
+      "title": "Kamień próby",
+      "route": "rozdzialy/29-proby-wodzow/066-kamien-proby",
+      "traits": [
+        "Siła mięśni",
+        "siła woli"
+      ],
+      "printedPages": [
+        89
+      ],
+      "pdfPages": [
+        95
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 67,
+      "title": "Zgóry",
+      "route": "rozdzialy/29-proby-wodzow/067-zgory",
+      "traits": [
+        "Siła woli cierpliwość"
+      ],
+      "printedPages": [
+        89
+      ],
+      "pdfPages": [
+        95
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 68,
+      "title": "Waga",
+      "route": "rozdzialy/29-proby-wodzow/068-waga",
+      "traits": [
+        "Pomysłowość",
+        "inteligencja"
+      ],
+      "printedPages": [
+        89
+      ],
+      "pdfPages": [
+        95
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 69,
+      "title": "Widelki trójrogie",
+      "route": "rozdzialy/29-proby-wodzow/069-widelki-trojrogie",
+      "traits": [
+        "Odwaga"
+      ],
+      "printedPages": [
+        89
+      ],
+      "pdfPages": [
+        95
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 70,
+      "title": "Oszczędnie",
+      "route": "rozdzialy/29-proby-wodzow/070-oszczednie",
+      "traits": [
+        "Oszczędność",
+        "planowanie",
+        "roztropność"
+      ],
+      "printedPages": [
+        89
+      ],
+      "pdfPages": [
+        95
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 71,
+      "title": "Koło od wozu",
+      "route": "rozdzialy/29-proby-wodzow/071-kolo-od-wozu",
+      "traits": [
+        "Siła mięśni",
+        "wytrzymałość"
+      ],
+      "printedPages": [
+        90
+      ],
+      "pdfPages": [
+        96
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 72,
+      "title": "Kamienie bliźniacze",
+      "route": "rozdzialy/29-proby-wodzow/072-kamienie-blizniacze",
+      "traits": [
+        "Odwaga",
+        "spryt",
+        "spostrzegawczość"
+      ],
+      "printedPages": [
+        90
+      ],
+      "pdfPages": [
+        96
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 73,
+      "title": "Taki wóz",
+      "route": "rozdzialy/29-proby-wodzow/073-taki-woz",
+      "traits": [
+        "Pomysłowość",
+        "siła mięśni"
+      ],
+      "printedPages": [
+        90
+      ],
+      "pdfPages": [
+        96
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 74,
+      "title": "Utopić pęcherz",
+      "route": "rozdzialy/29-proby-wodzow/074-utopic-pecherz",
+      "traits": [
+        "Pomysłowość",
+        "spryt"
+      ],
+      "printedPages": [
+        90
+      ],
+      "pdfPages": [
+        96
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 75,
+      "title": "Frontem do morza",
+      "route": "rozdzialy/29-proby-wodzow/075-frontem-do-morza",
+      "traits": [
+        "Orjentowanie się bystrość"
+      ],
+      "printedPages": [
+        90
+      ],
+      "pdfPages": [
+        96
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 76,
+      "title": "Z książki",
+      "route": "rozdzialy/29-proby-wodzow/076-z-ksiazki",
+      "traits": [
+        "Bystrość",
+        "wnioskowanie",
+        "inteligencja"
+      ],
+      "printedPages": [
+        90
+      ],
+      "pdfPages": [
+        96
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 77,
+      "title": "But na opak",
+      "route": "rozdzialy/29-proby-wodzow/077-but-na-opak",
+      "traits": [
+        "Wytrzymałość na trud",
+        "spryt"
+      ],
+      "printedPages": [
+        91
+      ],
+      "pdfPages": [
+        97
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 78,
+      "title": "Kusy kajak",
+      "route": "rozdzialy/29-proby-wodzow/078-kusy-kajak",
+      "traits": [
+        "Odwaga",
+        "siła woli",
+        "orjentowanie się",
+        "siła mięśni"
+      ],
+      "printedPages": [
+        91
+      ],
+      "pdfPages": [
+        97
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 79,
+      "title": "Toczyć koła",
+      "route": "rozdzialy/29-proby-wodzow/079-toczyc-kola",
+      "traits": [
+        "Opanowanie ruchów",
+        "podzielność uwagi",
+        "bystrość"
+      ],
+      "printedPages": [
+        91
+      ],
+      "pdfPages": [
+        97
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 80,
+      "title": "Obserwuj",
+      "route": "rozdzialy/29-proby-wodzow/080-obserwuj",
+      "traits": [
+        "Spostrzegawczość",
+        "pamięć"
+      ],
+      "printedPages": [
+        91
+      ],
+      "pdfPages": [
+        97
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 81,
+      "title": "Trzy gwoździe",
+      "route": "rozdzialy/29-proby-wodzow/081-trzy-gwozdzie",
+      "traits": [
+        "Spryt",
+        "siła mięśni",
+        "siła woli"
+      ],
+      "printedPages": [
+        91
+      ],
+      "pdfPages": [
+        97
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 82,
+      "title": "Rębać śladem",
+      "route": "rozdzialy/29-proby-wodzow/082-rebac-sladem",
+      "traits": [
+        "Celność",
+        "pewność ręki"
+      ],
+      "printedPages": [
+        91
+      ],
+      "pdfPages": [
+        97
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 83,
+      "title": "Urąb",
+      "route": "rozdzialy/29-proby-wodzow/083-urab",
+      "traits": [
+        "Zaradność",
+        "siła mięśni"
+      ],
+      "printedPages": [
+        92
+      ],
+      "pdfPages": [
+        98
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 84,
+      "title": "Monety",
+      "route": "rozdzialy/29-proby-wodzow/084-monety",
+      "traits": [
+        "Dotyk",
+        "skupienie się"
+      ],
+      "printedPages": [
+        92
+      ],
+      "pdfPages": [
+        98
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    },
+    {
+      "number": 85,
+      "title": "Czarna ręka",
+      "route": "rozdzialy/29-proby-wodzow/085-czarna-reka",
+      "traits": [
+        "Siła woli",
+        "opanowanie",
+        "spryt"
+      ],
+      "printedPages": [
+        92
+      ],
+      "pdfPages": [
+        98
+      ],
+      "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "numbering": "editorial"
+    }
+  ],
+  "unresolvedHeadings": [],
+  "note": "The source contains 85 trials, 13 harc examples and 39 legend symbols."
+}

@@ -1,0 +1,146 @@
+{
+  "status": "verified",
+  "count": 10,
+  "figures": [
+    {
+      "id": "szkic-1",
+      "pdfPage": 22,
+      "printedPage": 16,
+      "asset": "/proby-wodzow/book/assets/szkic-1.webp",
+      "alt": "Szkic 1. Wykres przebiegu harcu i zmian sił harcerza.",
+      "bbox": [
+        193,
+        452,
+        610,
+        707
+      ],
+      "verified": true
+    },
+    {
+      "id": "szkic-2",
+      "pdfPage": 23,
+      "printedPage": 17,
+      "asset": "/proby-wodzow/book/assets/szkic-2.webp",
+      "alt": "Szkic 2. Przeszkoda wymagająca większego wysiłku.",
+      "bbox": [
+        132,
+        137,
+        553,
+        397
+      ],
+      "verified": true
+    },
+    {
+      "id": "szkic-3",
+      "pdfPage": 23,
+      "printedPage": 17,
+      "asset": "/proby-wodzow/book/assets/szkic-3.webp",
+      "alt": "Szkic 3. Kolejne harce i narastanie sił.",
+      "bbox": [
+        130,
+        393,
+        558,
+        641
+      ],
+      "verified": true
+    },
+    {
+      "id": "szkic-4",
+      "pdfPage": 23,
+      "printedPage": 17,
+      "asset": "/proby-wodzow/book/assets/szkic-4.webp",
+      "alt": "Szkic 4. Rozwój dzielności przez kolejne przygody.",
+      "bbox": [
+        130,
+        634,
+        545,
+        892
+      ],
+      "verified": true
+    },
+    {
+      "id": "szkic-5",
+      "pdfPage": 35,
+      "printedPage": 29,
+      "asset": "/proby-wodzow/book/assets/szkic-5.webp",
+      "alt": "Szkic 5. Cykl sześciu etapów planu pracy.",
+      "bbox": [
+        116,
+        610,
+        530,
+        810
+      ],
+      "verified": true
+    },
+    {
+      "id": "szkic-6",
+      "pdfPage": 36,
+      "printedPage": 30,
+      "asset": "/proby-wodzow/book/assets/szkic-6.webp",
+      "alt": "Szkic 6. Spiralny rozwój harców zastępu.",
+      "bbox": [
+        285,
+        128,
+        560,
+        430
+      ],
+      "verified": true
+    },
+    {
+      "id": "szkic-7",
+      "pdfPage": 36,
+      "printedPage": 30,
+      "asset": "/proby-wodzow/book/assets/szkic-7.webp",
+      "alt": "Szkic 7. Uproszczony przebieg spirali.",
+      "bbox": [
+        285,
+        500,
+        560,
+        800
+      ],
+      "verified": true
+    },
+    {
+      "id": "szkic-8",
+      "pdfPage": 38,
+      "printedPage": 32,
+      "asset": "/proby-wodzow/book/assets/szkic-8.webp",
+      "alt": "Szkic 8. Kartoteka pomysłów planu.",
+      "bbox": [
+        265,
+        253,
+        555,
+        510
+      ],
+      "verified": true
+    },
+    {
+      "id": "szkic-9",
+      "pdfPage": 39,
+      "printedPage": 33,
+      "asset": "/proby-wodzow/book/assets/szkic-9.webp",
+      "alt": "Szkic 9. Ruchomy plan pracy zastępu.",
+      "bbox": [
+        198,
+        372,
+        480,
+        665
+      ],
+      "verified": true
+    },
+    {
+      "id": "laska-wodza",
+      "pdfPage": 70,
+      "printedPage": 64,
+      "asset": "/proby-wodzow/book/assets/laska-wodza.webp",
+      "alt": "Przykładowe znaki wypalane na lasce wodza.",
+      "bbox": [
+        210,
+        420,
+        682,
+        750
+      ],
+      "verified": true
+    }
+  ]
+}

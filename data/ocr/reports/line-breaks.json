@@ -1,0 +1,1398 @@
+{
+  "status": "ocr-beta",
+  "summary": {
+    "detected": 41,
+    "autoJoined": 37,
+    "review": 4,
+    "manuallyReviewed": 4,
+    "unresolved": 0
+  },
+  "entries": [
+    {
+      "document": "rozdzialy/02-harcerstwo",
+      "pdfPages": [
+        15,
+        16
+      ],
+      "printedPages": [
+        9,
+        10
+      ],
+      "rule": "page-boundary-continuation-dash",
+      "confidence": "high",
+      "action": "auto-joined",
+      "before": "Harcerz odczuwa coraz mocniej potrzebę ideału —",
+      "after": "zaczyna o nim marzyć. Podświadomie szuka wartości prowadzących go do ideału.",
+      "positions": {
+        "before": {
+          "pdfPage": 15,
+          "printedPage": 9,
+          "blockType": "text",
+          "top": 864,
+          "bottom": 888,
+          "pageHeight": 1018
+        },
+        "after": {
+          "pdfPage": 16,
+          "printedPage": 10,
+          "blockType": "text",
+          "top": 139,
+          "bottom": 182,
+          "pageHeight": 1022
+        }
+      }
+    },
+    {
+      "document": "rozdzialy/03-marzenie",
+      "pdfPages": [
+        16,
+        17
+      ],
+      "printedPages": [
+        10,
+        11
+      ],
+      "rule": "page-boundary-lowercase",
+      "confidence": "high",
+      "action": "auto-joined",
+      "before": "Wartości te wyzwalają się z Ciebie, wyciągasz",
+      "after": "ramiona ku życiu i wołasz: Kocham życie, piękne, dobre, sprawiedliwe.",
+      "positions": {
+        "before": {
+          "pdfPage": 16,
+          "printedPage": 10,
+          "blockType": "text",
+          "top": 855,
+          "bottom": 877,
+          "pageHeight": 1022
+        },
+        "after": {
+          "pdfPage": 17,
+          "printedPage": 11,
+          "blockType": "text",
+          "top": 146,
+          "bottom": 186,
+          "pageHeight": 1023
+        }
+      }
+    },
+    {
+      "document": "rozdzialy/06-dzielnosc",
+      "pdfPages": [
+        18,
+        19
+      ],
+      "printedPages": [
+        12,
+        13
+      ],
+      "rule": "page-boundary-lowercase",
+      "confidence": "high",
+      "action": "auto-joined",
+      "before": "…się zgnieść jego mocom, by moce te opanować, uczynić sobie posłuszni. Każdy poszczególny akt życia, będący, jak wspomniałem dziełem motywów",
+      "after": "dobrych i złych, rozmyślnych i przypadkowych jest trudny przez tę właśnie ich złożoność.",
+      "positions": {
+        "before": {
+          "pdfPage": 18,
+          "printedPage": 12,
+          "blockType": "text",
+          "top": 777,
+          "bottom": 870,
+          "pageHeight": 1017
+        },
+        "after": {
+          "pdfPage": 19,
+          "printedPage": 13,
+          "blockType": "text",
+          "top": 144,
+          "bottom": 186,
+          "pageHeight": 1018
+        }
+      }
+    },
+    {
+      "document": "rozdzialy/07-harc",
+      "pdfPages": [
+        19
+      ],
+      "printedPages": [
+        13
+      ],
+      "rule": "ocr-block-lowercase",
+      "confidence": "high",
+      "action": "auto-joined",
+      "before": "Są trzy czynniki wpływów, którym podlega każdy harcerz, biorący czynny udział w życiu Ruchu:",
+      "after": "przygoda, zastęp, wódz.",
+      "positions": {
+        "before": {
+          "pdfPage": 19,
+          "printedPage": 13,
+          "blockType": "text",
+          "top": 716,
+          "bottom": 758,
+          "pageHeight": 1018
+        },
+        "after": {
+          "pdfPage": 19,
+          "printedPage": 13,
+          "blockType": "text",
+          "top": 755,
+          "bottom": 811,
+          "pageHeight": 1018
+        }
+      }
+    },
+    {
+      "document": "rozdzialy/07-harc",
+      "pdfPages": [
+        20
+      ],
+      "printedPages": [
+        14
+      ],
+      "rule": "ocr-block-lowercase",
+      "confidence": "high",
+      "action": "auto-joined",
+      "before": "Następuje zmierzenie sił i starcie się z mocą nieznaną. Tutaj zaczyna działać",
+      "after": "**zastęp** Braterska gromada, idąca w te same hasła, emanuje pewną zdrową opinią zbiorową dzielności.",
+      "positions": {
+        "before": {
+          "pdfPage": 20,
+          "printedPage": 14,
+          "blockType": "text",
+          "top": 440,
+          "bottom": 480,
+          "pageHeight": 1021
+        },
+        "after": {
+          "pdfPage": 20,
+          "printedPage": 14,
+          "blockType": "text",
+          "top": 477,
+          "bottom": 533,
+          "pageHeight": 1021
+        }
+      }
+    },
+    {
+      "document": "rozdzialy/07-harc",
+      "pdfPages": [
+        21
+      ],
+      "printedPages": [
+        15
+      ],
+      "rule": "ocr-block-lowercase",
+      "confidence": "high",
+      "action": "auto-joined",
+      "before": "Trzecim czynnikiem wpływającym na przebieg harcu jest:",
+      "after": "**wódz** Tak, jak opinja grupy (Duch zastępu) reprezentuje ideały, tak wódz — zastępowy reprezentuje hasło.",
+      "positions": {
+        "before": {
+          "pdfPage": 21,
+          "printedPage": 15,
+          "blockType": "text",
+          "top": 146,
+          "bottom": 186,
+          "pageHeight": 1022
+        },
+        "after": {
+          "pdfPage": 21,
+          "printedPage": 15,
+          "blockType": "text",
+          "top": 188,
+          "bottom": 248,
+          "pageHeight": 1022
+        }
+      }
+    },
+    {
+      "document": "rozdzialy/08-plan",
+      "pdfPages": [
+        21,
+        22
+      ],
+      "printedPages": [
+        15,
+        16
+      ],
+      "rule": "page-boundary-lowercase",
+      "confidence": "high",
+      "action": "auto-joined",
+      "before": "…ywają się siły na linji AB₁. Napięcie sił wzrasta. Kąt nachylenia tej linji charakteryzuje łatwość z jaką dobywają się te siły. Im bardziej",
+      "after": "pionowa jest ta linja, a kąt α większy tem łatwiej wyzwalają się siły przeciw przygodzie.",
+      "positions": {
+        "before": {
+          "pdfPage": 21,
+          "printedPage": 15,
+          "blockType": "text",
+          "top": 809,
+          "bottom": 887,
+          "pageHeight": 1022
+        },
+        "after": {
+          "pdfPage": 22,
+          "printedPage": 16,
+          "blockType": "text",
+          "top": 147,
+          "bottom": 188,
+          "pageHeight": 1024
+        }
+      }
+    },
+    {
+      "document": "rozdzialy/08-plan",
+      "pdfPages": [
+        22,
+        24
+      ],
+      "printedPages": [
+        16,
+        18
+      ],
+      "rule": "page-boundary-hyphenated-word",
+      "confidence": "high",
+      "action": "auto-joined",
+      "before": "Wódz-zastępowy może wpłynąć na przyśpieszenie tego procesu, zanim bowiem siły spadną do pew-",
+      "after": "nego poziomu prowadzi na następny harc, wprowadza nową przygodę (szkic 4) i to przygodę trudniejszą.",
+      "positions": {
+        "before": {
+          "pdfPage": 22,
+          "printedPage": 16,
+          "blockType": "text",
+          "top": 844,
+          "bottom": 885,
+          "pageHeight": 1024
+        },
+        "after": {
+          "pdfPage": 24,
+          "printedPage": 18,
+          "blockType": "text",
+          "top": 132,
+          "bottom": 188,
+          "pageHeight": 1020
+        }
+      }
+    },
+    {
+      "document": "rozdzialy/09-zludy",
+      "pdfPages": [
+        24,
+        25
+      ],
+      "printedPages": [
+        18,
+        19
+      ],
+      "rule": "page-boundary-lowercase",
+      "confidence": "high",
+      "action": "auto-joined",
+      "before": "Chłopiec przychodzi do nas z entuzjazmem, z dobrą wiarą, z tęsknotami młodości, które są przecie",
+      "after": "najpiękniejszą i najcenniejszą kartą jego życia — odchodzi złamany, zniechęcony nietylko do harcerstwa ale wogóle do jakichkolwiek nastawie…",
+      "positions": {
+        "before": {
+          "pdfPage": 24,
+          "printedPage": 18,
+          "blockType": "text",
+          "top": 832,
+          "bottom": 872,
+          "pageHeight": 1020
+        },
+        "after": {
+          "pdfPage": 25,
+          "printedPage": 19,
+          "blockType": "text",
+          "top": 138,
+          "bottom": 254,
+          "pageHeight": 1023
+        }
+      }
+    },
+    {
+      "document": "rozdzialy/10-warunek",
+      "pdfPages": [
+        25,
+        26
+      ],
+      "printedPages": [
+        19,
+        20
+      ],
+      "rule": "page-boundary-lowercase",
+      "confidence": "high",
+      "action": "auto-joined",
+      "before": "Harcerstwo zaczyna się tam, gdzie młody człowiek zaczyna szukać własnych dróg, a kończy wtedy, gdy",
+      "after": "przestaje nabierać sił, gdy w życiu siłą się już nie zaznacza.",
+      "positions": {
+        "before": {
+          "pdfPage": 25,
+          "printedPage": 19,
+          "blockType": "text",
+          "top": 844,
+          "bottom": 887,
+          "pageHeight": 1023
+        },
+        "after": {
+          "pdfPage": 26,
+          "printedPage": 20,
+          "blockType": "text",
+          "top": 133,
+          "bottom": 171,
+          "pageHeight": 1021
+        }
+      }
+    },
+    {
+      "document": "rozdzialy/10-warunek",
+      "pdfPages": [
+        26,
+        27
+      ],
+      "printedPages": [
+        20,
+        21
+      ],
+      "rule": "page-boundary-hyphenated-word",
+      "confidence": "high",
+      "action": "auto-joined",
+      "before": "…awie. W wieku zuchowym, gdzie indywidualności są mało wyrobione, a dominuje u chłopca zamiłowanie do zabaw w dużej grupie, harcerstwo prze-",
+      "after": "widuje gromady liczne, od kilkunastu do kilkudziesięciu zuchów.",
+      "positions": {
+        "before": {
+          "pdfPage": 26,
+          "printedPage": 20,
+          "blockType": "text",
+          "top": 793,
+          "bottom": 869,
+          "pageHeight": 1021
+        },
+        "after": {
+          "pdfPage": 27,
+          "printedPage": 21,
+          "blockType": "text",
+          "top": 131,
+          "bottom": 171,
+          "pageHeight": 1022
+        }
+      }
+    },
+    {
+      "document": "rozdzialy/12-swiatopoglad",
+      "pdfPages": [
+        29,
+        30
+      ],
+      "printedPages": [
+        23,
+        24
+      ],
+      "rule": "page-boundary-lowercase",
+      "confidence": "high",
+      "action": "auto-joined",
+      "before": "Widnokręgi działania harcerstwa nie ograniczają się do jakichś wybranych dziedzin życia, przeciwnie,",
+      "after": "obejmują i muszą w myśl swoich głównych założeń obejmować wszelkie dziedziny życia współczesnego, odpowiadającego zainteresowaniom harcerzy…",
+      "positions": {
+        "before": {
+          "pdfPage": 29,
+          "printedPage": 23,
+          "blockType": "text",
+          "top": 835,
+          "bottom": 875,
+          "pageHeight": 1019
+        },
+        "after": {
+          "pdfPage": 30,
+          "printedPage": 24,
+          "blockType": "text",
+          "top": 123,
+          "bottom": 240,
+          "pageHeight": 1018
+        }
+      }
+    },
+    {
+      "document": "rozdzialy/13-technika",
+      "pdfPages": [
+        30,
+        31
+      ],
+      "printedPages": [
+        24,
+        25
+      ],
+      "rule": "page-boundary-lowercase",
+      "confidence": "high",
+      "action": "auto-joined",
+      "before": "…yrody, a tworem jej jest sam potok, woda, jeżeli potok ten jest przeszkodą na drodze harcerza, to harcerz przeciwstawia siłę przyrody swoją",
+      "after": "własną, a więc spryt, pomysłowość, siłę mięśni i sprawność potrzebną do zbudowania własnego tworu: kładki, przy równoczesnem wykorzystaniu …",
+      "positions": {
+        "before": {
+          "pdfPage": 30,
+          "printedPage": 24,
+          "blockType": "text",
+          "top": 789,
+          "bottom": 867,
+          "pageHeight": 1018
+        },
+        "after": {
+          "pdfPage": 31,
+          "printedPage": 25,
+          "blockType": "text",
+          "top": 122,
+          "bottom": 219,
+          "pageHeight": 1024
+        }
+      }
+    },
+    {
+      "document": "rozdzialy/13-technika",
+      "pdfPages": [
+        32
+      ],
+      "printedPages": [
+        26
+      ],
+      "rule": "ocr-block-nonterminal-uppercase",
+      "confidence": "medium",
+      "action": "review",
+      "before": "Konkluzja:",
+      "after": "Dzielność techniczna musi być w harcerstwie zdobywana tylko przez próby sił w przygodzie.",
+      "positions": {
+        "before": {
+          "pdfPage": 32,
+          "printedPage": 26,
+          "blockType": "text",
+          "top": 482,
+          "bottom": 502,
+          "pageHeight": 1019
+        },
+        "after": {
+          "pdfPage": 32,
+          "printedPage": 26,
+          "blockType": "text",
+          "top": 496,
+          "bottom": 541,
+          "pageHeight": 1019
+        }
+      },
+      "manualReview": {
+        "reviewed": true,
+        "decision": "preserve",
+        "reason": "Zdanie pozostaje osobnym akapitem po wyróżnionej zapowiedzi „Konkluzja”."
+      }
+    },
+    {
+      "document": "rozdzialy/15-spirala-pracy",
+      "pdfPages": [
+        35
+      ],
+      "printedPages": [
+        29
+      ],
+      "rule": "ocr-block-lowercase",
+      "confidence": "high",
+      "action": "auto-joined",
+      "before": "Widzimy zatem (rys. 5), że etapy te tworzą cykl któryby się z pewnością zamknął, gdyby nie to, że",
+      "after": "inicjatywa oparta na doświadczeniu i przeżyciu dźwiga daną akcję na wyższy poziom, prowadzi do lepszego planu a temsamem na morowsze harce.",
+      "positions": {
+        "before": {
+          "pdfPage": 35,
+          "printedPage": 29,
+          "blockType": "text",
+          "top": 548,
+          "bottom": 593,
+          "pageHeight": 1020
+        },
+        "after": {
+          "pdfPage": 35,
+          "printedPage": 29,
+          "blockType": "text",
+          "top": 821,
+          "bottom": 881,
+          "pageHeight": 1020
+        }
+      }
+    },
+    {
+      "document": "rozdzialy/15-spirala-pracy",
+      "pdfPages": [
+        36
+      ],
+      "printedPages": [
+        30
+      ],
+      "rule": "ocr-block-roman-enumeration",
+      "confidence": "high",
+      "action": "auto-joined",
+      "before": "…szkicu 6. Przedstawia ona spiralę. Wychodząc od punktu I (plan), przez II (organizowanie), III (podział pracy), IV (wykonanie) V (uznanie),",
+      "after": "VI (inicjatywa), dochodzimy do punktu I' (plan wyższego rzędu i tak dalej i dalej.",
+      "positions": {
+        "before": {
+          "pdfPage": 36,
+          "printedPage": 30,
+          "blockType": "text",
+          "top": 430,
+          "bottom": 513,
+          "pageHeight": 1018
+        },
+        "after": {
+          "pdfPage": 36,
+          "printedPage": 30,
+          "blockType": "text",
+          "top": 795,
+          "bottom": 842,
+          "pageHeight": 1018
+        }
+      }
+    },
+    {
+      "document": "rozdzialy/15-spirala-pracy",
+      "pdfPages": [
+        36,
+        37
+      ],
+      "printedPages": [
+        30,
+        31
+      ],
+      "rule": "page-boundary-hyphenated-word",
+      "confidence": "high",
+      "action": "auto-joined",
+      "before": "W ewolucyjnym rozwoju organizacji jakiejś akcji, w tym przykładzie obozów naszego zastępu, cho-",
+      "after": "dzić będzie zastępowemu o to, aby każdy następny cykl etapów był możliwie najkrótszy, aby zatem organizacja była jaknajsprawniejsza.",
+      "positions": {
+        "before": {
+          "pdfPage": 36,
+          "printedPage": 30,
+          "blockType": "text",
+          "top": 836,
+          "bottom": 882,
+          "pageHeight": 1018
+        },
+        "after": {
+          "pdfPage": 37,
+          "printedPage": 31,
+          "blockType": "text",
+          "top": 136,
+          "bottom": 194,
+          "pageHeight": 1018
+        }
+      }
+    },
+    {
+      "document": "rozdzialy/16-pomysly",
+      "pdfPages": [
+        37,
+        38
+      ],
+      "printedPages": [
+        31,
+        32
+      ],
+      "rule": "page-boundary-hyphenated-word",
+      "confidence": "high",
+      "action": "auto-joined",
+      "before": "Przyjmijmy, że zastęp układa plan na jeden rok, powiedzmy kalendarzowy. Plan taki zrobimy w for-",
+      "after": "mie kieszonkowej kartoteki. Każdy pomysł, który zastępowy złowi w zastępstwie i każdy jego własny pomysł ma swoją kartkę, na której jest bl…",
+      "positions": {
+        "before": {
+          "pdfPage": 37,
+          "printedPage": 31,
+          "blockType": "text",
+          "top": 842,
+          "bottom": 882,
+          "pageHeight": 1018
+        },
+        "after": {
+          "pdfPage": 38,
+          "printedPage": 32,
+          "blockType": "text",
+          "top": 141,
+          "bottom": 235,
+          "pageHeight": 1018
+        }
+      }
+    },
+    {
+      "document": "rozdzialy/16-pomysly",
+      "pdfPages": [
+        38,
+        39
+      ],
+      "printedPages": [
+        32,
+        33
+      ],
+      "rule": "page-boundary-hyphenated-word",
+      "confidence": "high",
+      "action": "auto-joined",
+      "before": "Zastępowy często przegląda swój plan i odpowied-",
+      "after": "nio do aktualności, warunków, potrzebnych możliwości, swojej idei — przesuwa kartki. W planie tym panuje ciągły ruch. Nowe pomysły napływaj…",
+      "positions": {
+        "before": {
+          "pdfPage": 38,
+          "printedPage": 32,
+          "blockType": "text",
+          "top": 850,
+          "bottom": 871,
+          "pageHeight": 1018
+        },
+        "after": {
+          "pdfPage": 39,
+          "printedPage": 33,
+          "blockType": "text",
+          "top": 133,
+          "bottom": 271,
+          "pageHeight": 1022
+        }
+      }
+    },
+    {
+      "document": "rozdzialy/16-pomysly",
+      "pdfPages": [
+        39
+      ],
+      "printedPages": [
+        33
+      ],
+      "rule": "ocr-block-lowercase",
+      "confidence": "high",
+      "action": "auto-joined",
+      "before": "…iu idą do kroniki do opisania w księdze harców. Plan pracy ruchomy technicznie wygląda jak na rysunku 9. W tekturowej okładce są napełnione",
+      "after": "odpowiedniemi kartkami — pomysłami trzy przegródki, z, p, s, odpowiadające części planu zmiennej, półstałej i stałej.",
+      "positions": {
+        "before": {
+          "pdfPage": 39,
+          "printedPage": 33,
+          "blockType": "text",
+          "top": 264,
+          "bottom": 365,
+          "pageHeight": 1022
+        },
+        "after": {
+          "pdfPage": 39,
+          "printedPage": 33,
+          "blockType": "text",
+          "top": 670,
+          "bottom": 732,
+          "pageHeight": 1022
+        }
+      }
+    },
+    {
+      "document": "rozdzialy/18-bogu",
+      "pdfPages": [
+        41,
+        42
+      ],
+      "printedPages": [
+        35,
+        36
+      ],
+      "rule": "page-boundary-hyphenated-word",
+      "confidence": "high",
+      "action": "auto-joined",
+      "before": "… dopatrzysz się ścisłości w tych określeniach. Pojęcie Boga nie jest rzeczą rozumu, ale wyczucia. Serce Ci tylko powie o Bożych mocach. Tę-",
+      "after": "sknota jaźni Twojej za tajemniczym, nieodgadnionym ideałem absolutu — oto stosunek Twój do Boga.",
+      "positions": {
+        "before": {
+          "pdfPage": 41,
+          "printedPage": 35,
+          "blockType": "text",
+          "top": 829,
+          "bottom": 889,
+          "pageHeight": 1024
+        },
+        "after": {
+          "pdfPage": 42,
+          "printedPage": 36,
+          "blockType": "text",
+          "top": 139,
+          "bottom": 182,
+          "pageHeight": 1023
+        }
+      }
+    },
+    {
+      "document": "rozdzialy/20-bliznim",
+      "pdfPages": [
+        43,
+        44
+      ],
+      "printedPages": [
+        37,
+        38
+      ],
+      "rule": "page-boundary-nonterminal-uppercase",
+      "confidence": "medium",
+      "action": "review",
+      "before": "…pólnego zorganizowania środków do osiągnięcia takich czy innych celów (ogólnie biorąc szczęścia) łączą się ludzie w pewne społeczności jak:",
+      "after": "Państwo, naród, organizacja, wyznanie, stowarzyszenie, partja, i t. p.",
+      "positions": {
+        "before": {
+          "pdfPage": 43,
+          "printedPage": 37,
+          "blockType": "text",
+          "top": 816,
+          "bottom": 875,
+          "pageHeight": 1017
+        },
+        "after": {
+          "pdfPage": 44,
+          "printedPage": 38,
+          "blockType": "text",
+          "top": 130,
+          "bottom": 171,
+          "pageHeight": 1024
+        }
+      },
+      "manualReview": {
+        "reviewed": true,
+        "decision": "preserve",
+        "reason": "Wyliczenie rozpoczyna się po dwukropku na nowej stronie skanu."
+      }
+    },
+    {
+      "document": "rozdzialy/21-sobie",
+      "pdfPages": [
+        44,
+        45
+      ],
+      "printedPages": [
+        38,
+        39
+      ],
+      "rule": "page-boundary-hyphenated-word",
+      "confidence": "high",
+      "action": "auto-joined",
+      "before": "…tki jest elementem szczęścia całości. Każda społeczność jest ośrodkiem organizującym szczęście jednostek w szczęśliwość ogólną, dorobki po-",
+      "after": "szczególnych obywateli w dobro powszechne, czynnikiem koordynującym poszczególne wysiłki, umożliwiającym postęp.",
+      "positions": {
+        "before": {
+          "pdfPage": 44,
+          "printedPage": 38,
+          "blockType": "text",
+          "top": 819,
+          "bottom": 877,
+          "pageHeight": 1024
+        },
+        "after": {
+          "pdfPage": 45,
+          "printedPage": 39,
+          "blockType": "text",
+          "top": 123,
+          "bottom": 184,
+          "pageHeight": 1017
+        }
+      }
+    },
+    {
+      "document": "rozdzialy/21-sobie",
+      "pdfPages": [
+        45
+      ],
+      "printedPages": [
+        39
+      ],
+      "rule": "ocr-block-nonterminal-uppercase",
+      "confidence": "medium",
+      "action": "review",
+      "before": "… dla budowania mocy własnej, będącej zresztą podstawą jego szczęścia osobistego, oraz najważniejszą dyspozycją wodzowską i tak przepowiada:",
+      "after": "Zaczniesz nowe życie:",
+      "positions": {
+        "before": {
+          "pdfPage": 45,
+          "printedPage": 39,
+          "blockType": "text",
+          "top": 503,
+          "bottom": 602,
+          "pageHeight": 1017
+        },
+        "after": {
+          "pdfPage": 45,
+          "printedPage": 39,
+          "blockType": "text",
+          "top": 602,
+          "bottom": 622,
+          "pageHeight": 1017
+        }
+      },
+      "manualReview": {
+        "reviewed": true,
+        "decision": "preserve",
+        "reason": "Źródło wyróżnia tę zapowiedź jako osobny akapit."
+      }
+    },
+    {
+      "document": "rozdzialy/21-sobie",
+      "pdfPages": [
+        45
+      ],
+      "printedPages": [
+        39
+      ],
+      "rule": "ocr-block-nonterminal-uppercase",
+      "confidence": "medium",
+      "action": "review",
+      "before": "Zaczniesz nowe życie:",
+      "after": "Zburzysz w sobie stare przesądy o wartościach ludzi i rzeczy — zdobędziesz własny pogląd na te sprawy.",
+      "positions": {
+        "before": {
+          "pdfPage": 45,
+          "printedPage": 39,
+          "blockType": "text",
+          "top": 602,
+          "bottom": 622,
+          "pageHeight": 1017
+        },
+        "after": {
+          "pdfPage": 45,
+          "printedPage": 39,
+          "blockType": "text",
+          "top": 618,
+          "bottom": 661,
+          "pageHeight": 1017
+        }
+      },
+      "manualReview": {
+        "reviewed": true,
+        "decision": "preserve",
+        "reason": "To początek osobnego ustępu następującego po zapowiedzi."
+      }
+    },
+    {
+      "document": "rozdzialy/22-puszczanstwo",
+      "pdfPages": [
+        46
+      ],
+      "printedPages": [
+        40
+      ],
+      "rule": "ocr-block-lowercase",
+      "confidence": "high",
+      "action": "auto-joined",
+      "before": "Cechami charakteryzującemi bytowanie puszczańskie będą: odosobnienie",
+      "after": "walka",
+      "positions": {
+        "before": {
+          "pdfPage": 46,
+          "printedPage": 40,
+          "blockType": "text",
+          "top": 643,
+          "bottom": 684,
+          "pageHeight": 1023
+        },
+        "after": {
+          "pdfPage": 46,
+          "printedPage": 40,
+          "blockType": "text",
+          "top": 688,
+          "bottom": 706,
+          "pageHeight": 1023
+        }
+      }
+    },
+    {
+      "document": "rozdzialy/22-puszczanstwo",
+      "pdfPages": [
+        46,
+        47
+      ],
+      "printedPages": [
+        40,
+        41
+      ],
+      "rule": "page-boundary-hyphenated-word",
+      "confidence": "high",
+      "action": "auto-joined",
+      "before": "…wanych wpływów codziennego życia miejskiego. Zjawiska i siły elementarne przyrody, pobudzają również elementarne siły nasze w sposób przej-",
+      "after": "rzysty dla naszej świadomości i korelują potrzebne siły pozwalając na akty woli i czyn.",
+      "positions": {
+        "before": {
+          "pdfPage": 46,
+          "printedPage": 40,
+          "blockType": "text",
+          "top": 741,
+          "bottom": 876,
+          "pageHeight": 1023
+        },
+        "after": {
+          "pdfPage": 47,
+          "printedPage": 41,
+          "blockType": "text",
+          "top": 130,
+          "bottom": 171,
+          "pageHeight": 1018
+        }
+      }
+    },
+    {
+      "document": "rozdzialy/22-puszczanstwo",
+      "pdfPages": [
+        47,
+        48
+      ],
+      "printedPages": [
+        41,
+        42
+      ],
+      "rule": "page-boundary-lowercase",
+      "confidence": "high",
+      "action": "auto-joined",
+      "before": "…jeżeli w czasie słotnym zechcesz się przy ogniu ogrzać, może jakieś naczynie sam sobie będziesz zmuszony wykonać, może trzeba będzie z łyka",
+      "after": "zrobić linę? — jakich na to użyjesz materiałów? a jak sobie szałas, ale naprawdę niecieknący szałas zbudować — gdzie lawina grozić może? — …",
+      "positions": {
+        "before": {
+          "pdfPage": 47,
+          "printedPage": 41,
+          "blockType": "text",
+          "top": 668,
+          "bottom": 874,
+          "pageHeight": 1018
+        },
+        "after": {
+          "pdfPage": 48,
+          "printedPage": 42,
+          "blockType": "text",
+          "top": 133,
+          "bottom": 284,
+          "pageHeight": 1023
+        }
+      }
+    },
+    {
+      "document": "rozdzialy/22-puszczanstwo",
+      "pdfPages": [
+        49
+      ],
+      "printedPages": [
+        43
+      ],
+      "rule": "ocr-block-lowercase",
+      "confidence": "high",
+      "action": "auto-joined",
+      "before": "Przyroda nie cierpi snobów i intruzów, stać się może dla nich",
+      "after": "bardzo przykrą, i prędzej czy później da im się dobrze we znaki. Przyrodę trzeba chcieć zrozumieć, poznać i umiłować. Przemówi wtedy do Cie…",
+      "positions": {
+        "before": {
+          "pdfPage": 49,
+          "printedPage": 43,
+          "blockType": "text",
+          "top": 125,
+          "bottom": 165,
+          "pageHeight": 1018
+        },
+        "after": {
+          "pdfPage": 49,
+          "printedPage": 43,
+          "blockType": "text",
+          "top": 163,
+          "bottom": 277,
+          "pageHeight": 1018
+        }
+      }
+    },
+    {
+      "document": "rozdzialy/22-puszczanstwo",
+      "pdfPages": [
+        49
+      ],
+      "printedPages": [
+        43
+      ],
+      "rule": "ocr-block-duplicate-word-fragment",
+      "confidence": "high",
+      "action": "auto-joined",
+      "before": "…awet rzeczach i zjawiskach. W tych przejawach odnajdziesz potęgę Ducha Tworzącego, tajemnicę wszechżycia, której nigdy profan nie odgadnie.",
+      "after": "Nie wolno jednak zapominać, że dzielność wodza musi być hartowna nie tylko przeciw wpływom przyrody i jej tworom, dzielność wodza musi prow…",
+      "positions": {
+        "before": {
+          "pdfPage": 49,
+          "printedPage": 43,
+          "blockType": "text",
+          "top": 329,
+          "bottom": 536,
+          "pageHeight": 1018
+        },
+        "after": {
+          "pdfPage": 49,
+          "printedPage": 43,
+          "blockType": "text",
+          "top": 583,
+          "bottom": 673,
+          "pageHeight": 1018
+        }
+      }
+    },
+    {
+      "document": "rozdzialy/25-obrzedy",
+      "pdfPages": [
+        67,
+        68
+      ],
+      "printedPages": [
+        61,
+        62
+      ],
+      "rule": "page-boundary-hyphenated-word",
+      "confidence": "high",
+      "action": "auto-joined",
+      "before": "…W kręgu tym dzieją się najważniejsze obrzędy harcerskie: przyrzeczenie i nadanie miana wodzowi. Do kręgu nie wejdzie nikt do tego nieupraw-",
+      "after": "niony. Do ognia nikt śmieci dorzucać nie będzie, nie wolno tam także podgrzewać strawy. Przy ogniu tym zagrzewa się uroczyście narzędzia „r…",
+      "positions": {
+        "before": {
+          "pdfPage": 67,
+          "printedPage": 61,
+          "blockType": "text",
+          "top": 707,
+          "bottom": 877,
+          "pageHeight": 1024
+        },
+        "after": {
+          "pdfPage": 68,
+          "printedPage": 62,
+          "blockType": "text",
+          "top": 132,
+          "bottom": 283,
+          "pageHeight": 1019
+        }
+      }
+    },
+    {
+      "document": "rozdzialy/25-obrzedy",
+      "pdfPages": [
+        68,
+        69
+      ],
+      "printedPages": [
+        62,
+        63
+      ],
+      "rule": "page-boundary-hyphenated-word",
+      "confidence": "high",
+      "action": "auto-joined",
+      "before": "…ręką czy palem swoim i powiada: „otwieram radę u ogniska”. Przy bardziej uroczystem ognisku obrzędowem, w czasie, gdy wódz je zapala, śpie-",
+      "after": "wa się przepisaną „pieśń ognia” utrzymywaną zwykle w formie oratorjum wzgl. recytacji zbiorowej.",
+      "positions": {
+        "before": {
+          "pdfPage": 68,
+          "printedPage": 62,
+          "blockType": "text",
+          "top": 686,
+          "bottom": 875,
+          "pageHeight": 1019
+        },
+        "after": {
+          "pdfPage": 69,
+          "printedPage": 63,
+          "blockType": "text",
+          "top": 128,
+          "bottom": 169,
+          "pageHeight": 1023
+        }
+      }
+    },
+    {
+      "document": "rozdzialy/25-obrzedy",
+      "pdfPages": [
+        69,
+        70
+      ],
+      "printedPages": [
+        63,
+        64
+      ],
+      "rule": "page-boundary-lowercase",
+      "confidence": "high",
+      "action": "auto-joined",
+      "before": "Wtedy to harcmistrz — drużynowy sprawdzi w „próbach dzielności” wyrobienie Twoje, — gdy",
+      "after": "wyrobienie to wykażesz, w ostatnią noc próby, w noc czuwania, nawiedzi Cię zastęp wodzów twojej drużyny, a harcmistrz za zgodą tej gromady …",
+      "positions": {
+        "before": {
+          "pdfPage": 69,
+          "printedPage": 63,
+          "blockType": "text",
+          "top": 826,
+          "bottom": 866,
+          "pageHeight": 1023
+        },
+        "after": {
+          "pdfPage": 70,
+          "printedPage": 64,
+          "blockType": "text",
+          "top": 124,
+          "bottom": 220,
+          "pageHeight": 1022
+        }
+      }
+    },
+    {
+      "document": "rozdzialy/26-zbiorka",
+      "pdfPages": [
+        71,
+        72
+      ],
+      "printedPages": [
+        65,
+        66
+      ],
+      "rule": "page-boundary-lowercase",
+      "confidence": "high",
+      "action": "auto-joined",
+      "before": "Jeżeli zastępowy bardziej litościwy, to zrobi to samo z zastępem, ale na świeżem powietrzu, co się",
+      "after": "jednak rzadziej zdarza, bo przecież wygodniej oglądać mapę w izbie.",
+      "positions": {
+        "before": {
+          "pdfPage": 71,
+          "printedPage": 65,
+          "blockType": "text",
+          "top": 834,
+          "bottom": 873,
+          "pageHeight": 1023
+        },
+        "after": {
+          "pdfPage": 72,
+          "printedPage": 66,
+          "blockType": "text",
+          "top": 132,
+          "bottom": 174,
+          "pageHeight": 1018
+        }
+      }
+    },
+    {
+      "document": "rozdzialy/26-zbiorka",
+      "pdfPages": [
+        72,
+        73
+      ],
+      "printedPages": [
+        66,
+        67
+      ],
+      "rule": "page-boundary-lowercase",
+      "confidence": "high",
+      "action": "auto-joined",
+      "before": "…na mapie, czytali, orjentowali, studjowali ją. Jeśli nie dadzą sobie sami rady, to zwrócą się do Ciebie jako do wprawniejszego o poradę czy",
+      "after": "wskazówkę, a wtedy ty im wspaniałomyślnie i po bratersku to i owo pokażesz, wyjaśnisz. Sądzę, że taka zbiórka będzie o wiele ciekawsza.",
+      "positions": {
+        "before": {
+          "pdfPage": 72,
+          "printedPage": 66,
+          "blockType": "text",
+          "top": 782,
+          "bottom": 877,
+          "pageHeight": 1018
+        },
+        "after": {
+          "pdfPage": 73,
+          "printedPage": 67,
+          "blockType": "text",
+          "top": 129,
+          "bottom": 188,
+          "pageHeight": 1023
+        }
+      }
+    },
+    {
+      "document": "rozdzialy/27-elita",
+      "pdfPages": [
+        73,
+        74
+      ],
+      "printedPages": [
+        67,
+        68
+      ],
+      "rule": "page-boundary-hyphenated-word",
+      "confidence": "high",
+      "action": "auto-joined",
+      "before": "…ocy. Następnie harcerstwo a specjalnie zastęp harcerski jako zasadnicza komórka ruchu zdobywać będzie dla każdej jednostki jej człowieczeń-",
+      "after": "stwo, osobowość i dzielność, wykuje z niej harcerza — wodza.",
+      "positions": {
+        "before": {
+          "pdfPage": 73,
+          "printedPage": 67,
+          "blockType": "text",
+          "top": 665,
+          "bottom": 872,
+          "pageHeight": 1023
+        },
+        "after": {
+          "pdfPage": 74,
+          "printedPage": 68,
+          "blockType": "text",
+          "top": 129,
+          "bottom": 166,
+          "pageHeight": 1020
+        }
+      }
+    },
+    {
+      "document": "rozdzialy/28-wodz",
+      "pdfPages": [
+        74,
+        75
+      ],
+      "printedPages": [
+        68,
+        69
+      ],
+      "rule": "page-boundary-lowercase",
+      "confidence": "high",
+      "action": "auto-joined",
+      "before": "**Władza** wodza musi pochodzić z siły jego, z jego",
+      "after": "dzielności, potem z woli zastępu czy gromady, a wreszcie z woli drużynowego.",
+      "positions": {
+        "before": {
+          "pdfPage": 74,
+          "printedPage": 68,
+          "blockType": "text",
+          "top": 852,
+          "bottom": 872,
+          "pageHeight": 1020
+        },
+        "after": {
+          "pdfPage": 75,
+          "printedPage": 69,
+          "blockType": "text",
+          "top": 124,
+          "bottom": 169,
+          "pageHeight": 1023
+        }
+      }
+    },
+    {
+      "document": "rozdzialy/28-wodz",
+      "pdfPages": [
+        76
+      ],
+      "printedPages": [
+        70
+      ],
+      "rule": "ocr-block-lowercase",
+      "confidence": "high",
+      "action": "auto-joined",
+      "before": "Wychowanie nowego pokolenia wodzów harcerskich będzie oparte na takich zasadach:",
+      "after": "**a)** Wychowanie wodzów jest problemem dla życia drużyny i zastępów najważniejszym.",
+      "positions": {
+        "before": {
+          "pdfPage": 76,
+          "printedPage": 70,
+          "blockType": "text",
+          "top": 595,
+          "bottom": 634,
+          "pageHeight": 1019
+        },
+        "after": {
+          "pdfPage": 76,
+          "printedPage": 70,
+          "blockType": "list",
+          "top": 642,
+          "bottom": 681,
+          "pageHeight": 1019
+        }
+      }
+    },
+    {
+      "document": "rozdzialy/28-wodz",
+      "pdfPages": [
+        76,
+        77
+      ],
+      "printedPages": [
+        70,
+        71
+      ],
+      "rule": "page-boundary-lowercase",
+      "confidence": "high",
+      "action": "auto-joined",
+      "before": "…adz harcerskich. Drużynowy wychowuje drużynie zastępowych conajmniej na 3 lata pracy naprzód. Wychowanie to nie może być dorywcze, musi być",
+      "after": "ciągle. Dokształcanie zastępowych na doraźnych kursach wtedy, gdy się już widzi, że robota w zastępach się rwie, że nie idzie, jest do nicz…",
+      "positions": {
+        "before": {
+          "pdfPage": 76,
+          "printedPage": 70,
+          "blockType": "text",
+          "top": 780,
+          "bottom": 875,
+          "pageHeight": 1019
+        },
+        "after": {
+          "pdfPage": 77,
+          "printedPage": 71,
+          "blockType": "text",
+          "top": 114,
+          "bottom": 293,
+          "pageHeight": 1024
+        }
+      }
+    },
+    {
+      "document": "rozdzialy/28-wodz",
+      "pdfPages": [
+        77,
+        78
+      ],
+      "printedPages": [
+        71,
+        72
+      ],
+      "rule": "page-boundary-hyphenated-word",
+      "confidence": "high",
+      "action": "auto-joined",
+      "before": "…rcach zastępu przeżywa wszystkie potrzebne jego wyrobieniu radości i udręki, by ostatecznie wyjść zwycięsko i sprecyzować swoją indywidual-",
+      "after": "ność. Jeżeli wtedy budzi się instynkt dowodzenia, to indywidualność jego zaznacza się mocno w życiu jego zastępu. Harcmistrz — drużynowy mu…",
+      "positions": {
+        "before": {
+          "pdfPage": 77,
+          "printedPage": 71,
+          "blockType": "text",
+          "top": 672,
+          "bottom": 867,
+          "pageHeight": 1024
+        },
+        "after": {
+          "pdfPage": 78,
+          "printedPage": 72,
+          "blockType": "text",
+          "top": 125,
+          "bottom": 298,
+          "pageHeight": 1020
+        }
+      }
+    },
+    {
+      "document": "rozdzialy/29-proby-wodzow/034-wywiad-druzyny",
+      "pdfPages": [
+        89
+      ],
+      "printedPages": [
+        83
+      ],
+      "rule": "ocr-block-lowercase",
+      "confidence": "high",
+      "action": "auto-joined",
+      "before": "Dowiesz się sprytnie o zastępie „Orłów” sąsiedniej drużyny:",
+      "after": "kiedy Orły mają zbiórki, gdzie, co się na ostatniej zbiórce działo, co chcą robić na następnej zbiórce, ilu ich jest w zastępie, jaką ma o …",
+      "positions": {
+        "before": {
+          "pdfPage": 89,
+          "printedPage": 83,
+          "blockType": "text",
+          "top": 481,
+          "bottom": 517,
+          "pageHeight": 1018
+        },
+        "after": {
+          "pdfPage": 89,
+          "printedPage": 83,
+          "blockType": "text",
+          "top": 513,
+          "bottom": 677,
+          "pageHeight": 1018
+        }
+      }
+    }
+  ]
+}

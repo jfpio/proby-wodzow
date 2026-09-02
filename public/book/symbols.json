@@ -1,0 +1,732 @@
+{
+  "status": "verified",
+  "count": 39,
+  "sourcePdfPages": [
+    51,
+    52,
+    53,
+    54
+  ],
+  "sourcePrintedPages": [
+    45,
+    46,
+    47,
+    48
+  ],
+  "symbols": [
+    {
+      "id": "kult",
+      "label": "kult",
+      "sourceCaption": "koło życia; krąg doskonałości",
+      "number": 1,
+      "aliases": [],
+      "asset": "/proby-wodzow/book/assets/symbols/01-kult.webp",
+      "pdfPage": 51,
+      "printedPage": 45,
+      "bbox": [
+        113.0,
+        216.0,
+        260.67,
+        362.5
+      ],
+      "verified": true
+    },
+    {
+      "id": "religijnosc",
+      "label": "religijność",
+      "sourceCaption": "koło życia; krzyż wiary",
+      "number": 2,
+      "aliases": [],
+      "asset": "/proby-wodzow/book/assets/symbols/02-religijnosc.webp",
+      "pdfPage": 51,
+      "printedPage": 45,
+      "bbox": [
+        260.67,
+        216.0,
+        408.33,
+        362.5
+      ],
+      "verified": true
+    },
+    {
+      "id": "milosc-blizniego",
+      "label": "miłość bliźniego, poczucie dobra",
+      "sourceCaption": "koło życia; symbol",
+      "number": 3,
+      "aliases": [
+        "poczucie dobra"
+      ],
+      "asset": "/proby-wodzow/book/assets/symbols/03-milosc-blizniego.webp",
+      "pdfPage": 51,
+      "printedPage": 45,
+      "bbox": [
+        408.33,
+        216.0,
+        556.0,
+        362.5
+      ],
+      "verified": true
+    },
+    {
+      "id": "poczucie-piekna",
+      "label": "poczucie piękna",
+      "sourceCaption": "koło życia; gwiazda puszczańska",
+      "number": 4,
+      "aliases": [
+        "poczucie piękna przyrody"
+      ],
+      "asset": "/proby-wodzow/book/assets/symbols/04-poczucie-piekna.webp",
+      "pdfPage": 51,
+      "printedPage": 45,
+      "bbox": [
+        113.0,
+        362.5,
+        260.67,
+        509.0
+      ],
+      "verified": true
+    },
+    {
+      "id": "poczucie-prawdy",
+      "label": "poczucie prawdy",
+      "sourceCaption": "koło życia; waga",
+      "number": 5,
+      "aliases": [],
+      "asset": "/proby-wodzow/book/assets/symbols/05-poczucie-prawdy.webp",
+      "pdfPage": 51,
+      "printedPage": 45,
+      "bbox": [
+        260.67,
+        362.5,
+        408.33,
+        509.0
+      ],
+      "verified": true
+    },
+    {
+      "id": "kult-pracy",
+      "label": "kult pracy",
+      "sourceCaption": "koło życia; lemiesz",
+      "number": 6,
+      "aliases": [],
+      "asset": "/proby-wodzow/book/assets/symbols/06-kult-pracy.webp",
+      "pdfPage": 51,
+      "printedPage": 45,
+      "bbox": [
+        408.33,
+        362.5,
+        556.0,
+        509.0
+      ],
+      "verified": true
+    },
+    {
+      "id": "rzetelnosc",
+      "label": "rzetelność",
+      "sourceCaption": "znak harcerski",
+      "number": 7,
+      "aliases": [
+        "szczerość, rzetelność"
+      ],
+      "asset": "/proby-wodzow/book/assets/symbols/07-rzetelnosc.webp",
+      "pdfPage": 51,
+      "printedPage": 45,
+      "bbox": [
+        113.0,
+        509.0,
+        260.67,
+        655.5
+      ],
+      "verified": true
+    },
+    {
+      "id": "wiernosc",
+      "label": "wierność",
+      "sourceCaption": "krzyż",
+      "number": 8,
+      "aliases": [],
+      "asset": "/proby-wodzow/book/assets/symbols/08-wiernosc.webp",
+      "pdfPage": 51,
+      "printedPage": 45,
+      "bbox": [
+        260.67,
+        509.0,
+        408.33,
+        655.5
+      ],
+      "verified": true
+    },
+    {
+      "id": "odwaga",
+      "label": "odwaga",
+      "sourceCaption": "czaszka",
+      "number": 9,
+      "aliases": [],
+      "asset": "/proby-wodzow/book/assets/symbols/09-odwaga.webp",
+      "pdfPage": 51,
+      "printedPage": 45,
+      "bbox": [
+        408.33,
+        509.0,
+        556.0,
+        655.5
+      ],
+      "verified": true
+    },
+    {
+      "id": "sila-woli",
+      "label": "siła woli",
+      "sourceCaption": "owoc dębu",
+      "number": 10,
+      "aliases": [],
+      "asset": "/proby-wodzow/book/assets/symbols/10-sila-woli.webp",
+      "pdfPage": 51,
+      "printedPage": 45,
+      "bbox": [
+        113.0,
+        655.5,
+        260.67,
+        802.0
+      ],
+      "verified": true
+    },
+    {
+      "id": "pogoda-ducha",
+      "label": "pogoda ducha",
+      "sourceCaption": "tęcza",
+      "number": 11,
+      "aliases": [],
+      "asset": "/proby-wodzow/book/assets/symbols/11-pogoda-ducha.webp",
+      "pdfPage": 51,
+      "printedPage": 45,
+      "bbox": [
+        260.67,
+        655.5,
+        408.33,
+        802.0
+      ],
+      "verified": true
+    },
+    {
+      "id": "rycerskosc",
+      "label": "rycerskość",
+      "sourceCaption": "miecz",
+      "number": 12,
+      "aliases": [
+        "rycerskość względem rówieśników",
+        "taktowność, rycerskość"
+      ],
+      "asset": "/proby-wodzow/book/assets/symbols/12-rycerskosc.webp",
+      "pdfPage": 51,
+      "printedPage": 45,
+      "bbox": [
+        408.33,
+        655.5,
+        556.0,
+        802.0
+      ],
+      "verified": true
+    },
+    {
+      "id": "sprawiedliwosc",
+      "label": "sprawiedliwość",
+      "sourceCaption": "waga",
+      "number": 13,
+      "aliases": [],
+      "asset": "/proby-wodzow/book/assets/symbols/13-sprawiedliwosc.webp",
+      "pdfPage": 52,
+      "printedPage": 46,
+      "bbox": [
+        184.0,
+        224.0,
+        332.0,
+        368.75
+      ],
+      "verified": true
+    },
+    {
+      "id": "odpowiedzialnosc",
+      "label": "odpowiedzialność",
+      "sourceCaption": "topór",
+      "number": 14,
+      "aliases": [],
+      "asset": "/proby-wodzow/book/assets/symbols/14-odpowiedzialnosc.webp",
+      "pdfPage": 52,
+      "printedPage": 46,
+      "bbox": [
+        332.0,
+        224.0,
+        480.0,
+        368.75
+      ],
+      "verified": true
+    },
+    {
+      "id": "honorowosc",
+      "label": "honorowość",
+      "sourceCaption": "tarcza",
+      "number": 15,
+      "aliases": [
+        "honor"
+      ],
+      "asset": "/proby-wodzow/book/assets/symbols/15-honorowosc.webp",
+      "pdfPage": 52,
+      "printedPage": 46,
+      "bbox": [
+        480.0,
+        224.0,
+        628.0,
+        368.75
+      ],
+      "verified": true
+    },
+    {
+      "id": "ambicja-pracy",
+      "label": "ambicja pracy, pracowitość",
+      "sourceCaption": "lemiesz",
+      "number": 16,
+      "aliases": [
+        "ambicja grupy",
+        "ambicja pracy"
+      ],
+      "asset": "/proby-wodzow/book/assets/symbols/16-ambicja-pracy.webp",
+      "pdfPage": 52,
+      "printedPage": 46,
+      "bbox": [
+        184.0,
+        368.75,
+        332.0,
+        513.5
+      ],
+      "verified": true
+    },
+    {
+      "id": "karnosc",
+      "label": "karność",
+      "sourceCaption": "symbol",
+      "number": 17,
+      "aliases": [],
+      "asset": "/proby-wodzow/book/assets/symbols/17-karnosc.webp",
+      "pdfPage": 52,
+      "printedPage": 46,
+      "bbox": [
+        332.0,
+        368.75,
+        480.0,
+        513.5
+      ],
+      "verified": true
+    },
+    {
+      "id": "karnosc-spoleczna",
+      "label": "instynkt społeczny, karność społeczna",
+      "sourceCaption": "symbol",
+      "number": 18,
+      "aliases": [
+        "karność społeczna"
+      ],
+      "asset": "/proby-wodzow/book/assets/symbols/18-karnosc-spoleczna.webp",
+      "pdfPage": 52,
+      "printedPage": 46,
+      "bbox": [
+        480.0,
+        368.75,
+        628.0,
+        513.5
+      ],
+      "verified": true
+    },
+    {
+      "id": "stanowczosc",
+      "label": "stanowczość",
+      "sourceCaption": "symbol",
+      "number": 19,
+      "aliases": [],
+      "asset": "/proby-wodzow/book/assets/symbols/19-stanowczosc.webp",
+      "pdfPage": 52,
+      "printedPage": 46,
+      "bbox": [
+        184.0,
+        513.5,
+        332.0,
+        658.25
+      ],
+      "verified": true
+    },
+    {
+      "id": "szybkosc-decyzji",
+      "label": "szybkość decyzji",
+      "sourceCaption": "symbol",
+      "number": 20,
+      "aliases": [],
+      "asset": "/proby-wodzow/book/assets/symbols/20-szybkosc-decyzji.webp",
+      "pdfPage": 52,
+      "printedPage": 46,
+      "bbox": [
+        332.0,
+        513.5,
+        480.0,
+        658.25
+      ],
+      "verified": true
+    },
+    {
+      "id": "panowanie",
+      "label": "panowanie",
+      "sourceCaption": "symbol",
+      "number": 21,
+      "aliases": [
+        "opanowanie",
+        "panowanie nad sobą"
+      ],
+      "asset": "/proby-wodzow/book/assets/symbols/21-panowanie.webp",
+      "pdfPage": 52,
+      "printedPage": 46,
+      "bbox": [
+        480.0,
+        513.5,
+        628.0,
+        658.25
+      ],
+      "verified": true
+    },
+    {
+      "id": "lojalnosc-takt",
+      "label": "lojalność, takt",
+      "sourceCaption": "symbol",
+      "number": 22,
+      "aliases": [
+        "lojalność"
+      ],
+      "asset": "/proby-wodzow/book/assets/symbols/22-lojalnosc-takt.webp",
+      "pdfPage": 52,
+      "printedPage": 46,
+      "bbox": [
+        184.0,
+        658.25,
+        332.0,
+        803.0
+      ],
+      "verified": true
+    },
+    {
+      "id": "samodzielnosc",
+      "label": "samodzielność",
+      "sourceCaption": "symbol",
+      "number": 23,
+      "aliases": [
+        "skupienie uwagi"
+      ],
+      "asset": "/proby-wodzow/book/assets/symbols/23-samodzielnosc.webp",
+      "pdfPage": 52,
+      "printedPage": 46,
+      "bbox": [
+        332.0,
+        658.25,
+        480.0,
+        803.0
+      ],
+      "verified": true
+    },
+    {
+      "id": "szybkosc-orientacji",
+      "label": "szybkość orjentacji",
+      "sourceCaption": "symbol",
+      "number": 24,
+      "aliases": [],
+      "asset": "/proby-wodzow/book/assets/symbols/24-szybkosc-orientacji.webp",
+      "pdfPage": 52,
+      "printedPage": 46,
+      "bbox": [
+        480.0,
+        658.25,
+        628.0,
+        803.0
+      ],
+      "verified": true
+    },
+    {
+      "id": "pamiec",
+      "label": "pamięć",
+      "sourceCaption": "piętno",
+      "number": 25,
+      "aliases": [
+        "uwaga, skupienie"
+      ],
+      "asset": "/proby-wodzow/book/assets/symbols/25-pamiec.webp",
+      "pdfPage": 53,
+      "printedPage": 47,
+      "bbox": [
+        96.0,
+        214.0,
+        242.0,
+        359.75
+      ],
+      "verified": true
+    },
+    {
+      "id": "wspoldzialanie",
+      "label": "współdziałanie",
+      "sourceCaption": "dwie drogi",
+      "number": 26,
+      "aliases": [],
+      "asset": "/proby-wodzow/book/assets/symbols/26-wspoldzialanie.webp",
+      "pdfPage": 53,
+      "printedPage": 47,
+      "bbox": [
+        242.0,
+        214.0,
+        388.0,
+        359.75
+      ],
+      "verified": true
+    },
+    {
+      "id": "wnioskowanie",
+      "label": "wnioskowanie",
+      "sourceCaption": "symbol",
+      "number": 27,
+      "aliases": [],
+      "asset": "/proby-wodzow/book/assets/symbols/27-wnioskowanie.webp",
+      "pdfPage": 53,
+      "printedPage": 47,
+      "bbox": [
+        388.0,
+        214.0,
+        534.0,
+        359.75
+      ],
+      "verified": true
+    },
+    {
+      "id": "oszczednosc",
+      "label": "oszczędność",
+      "sourceCaption": "obol",
+      "number": 28,
+      "aliases": [],
+      "asset": "/proby-wodzow/book/assets/symbols/28-oszczednosc.webp",
+      "pdfPage": 53,
+      "printedPage": 47,
+      "bbox": [
+        96.0,
+        359.75,
+        242.0,
+        505.5
+      ],
+      "verified": true
+    },
+    {
+      "id": "pomyslowosc-spryt",
+      "label": "pomysłowość, spryt",
+      "sourceCaption": "klin",
+      "number": 29,
+      "aliases": [
+        "pomysłowość",
+        "spryt",
+        "wprawa",
+        "zaradność"
+      ],
+      "asset": "/proby-wodzow/book/assets/symbols/29-pomyslowosc-spryt.webp",
+      "pdfPage": 53,
+      "printedPage": 47,
+      "bbox": [
+        242.0,
+        359.75,
+        388.0,
+        505.5
+      ],
+      "verified": true
+    },
+    {
+      "id": "spostrzegawczosc",
+      "label": "spostrzegawczość",
+      "sourceCaption": "oko",
+      "number": 30,
+      "aliases": [
+        "bystrość",
+        "bystrość umysłu"
+      ],
+      "asset": "/proby-wodzow/book/assets/symbols/30-spostrzegawczosc.webp",
+      "pdfPage": 53,
+      "printedPage": 47,
+      "bbox": [
+        388.0,
+        359.75,
+        534.0,
+        505.5
+      ],
+      "verified": true
+    },
+    {
+      "id": "bystrosc-zmyslow",
+      "label": "bystrość zmysłów",
+      "sourceCaption": "symbol",
+      "number": 31,
+      "aliases": [
+        "bystrość",
+        "czujność"
+      ],
+      "asset": "/proby-wodzow/book/assets/symbols/31-bystrosc-zmyslow.webp",
+      "pdfPage": 53,
+      "printedPage": 47,
+      "bbox": [
+        96.0,
+        505.5,
+        242.0,
+        651.25
+      ],
+      "verified": true
+    },
+    {
+      "id": "wytrwalosc",
+      "label": "wytrwałość",
+      "sourceCaption": "droga po kole",
+      "number": 32,
+      "aliases": [],
+      "asset": "/proby-wodzow/book/assets/symbols/32-wytrwalosc.webp",
+      "pdfPage": 53,
+      "printedPage": 47,
+      "bbox": [
+        242.0,
+        505.5,
+        388.0,
+        651.25
+      ],
+      "verified": true
+    },
+    {
+      "id": "sila-kultura-ciala",
+      "label": "siła - kultura ciała",
+      "sourceCaption": "róg siły",
+      "number": 33,
+      "aliases": [
+        "kultura fizyczna",
+        "siła ciała",
+        "siła fizyczna"
+      ],
+      "asset": "/proby-wodzow/book/assets/symbols/33-sila-kultura-ciala.webp",
+      "pdfPage": 53,
+      "printedPage": 47,
+      "bbox": [
+        388.0,
+        505.5,
+        534.0,
+        651.25
+      ],
+      "verified": true
+    },
+    {
+      "id": "wytrzymalosc",
+      "label": "wytrzymałość",
+      "sourceCaption": "gałąź kosodrzewiu",
+      "number": 34,
+      "aliases": [
+        "wytrzymałość na trud"
+      ],
+      "asset": "/proby-wodzow/book/assets/symbols/34-wytrzymalosc.webp",
+      "pdfPage": 53,
+      "printedPage": 47,
+      "bbox": [
+        96.0,
+        651.25,
+        242.0,
+        797.0
+      ],
+      "verified": true
+    },
+    {
+      "id": "hart",
+      "label": "hart",
+      "sourceCaption": "korzeń",
+      "number": 35,
+      "aliases": [],
+      "asset": "/proby-wodzow/book/assets/symbols/35-hart.webp",
+      "pdfPage": 53,
+      "printedPage": 47,
+      "bbox": [
+        242.0,
+        651.25,
+        388.0,
+        797.0
+      ],
+      "verified": true
+    },
+    {
+      "id": "szybkosc-pewnosc-ruchow",
+      "label": "szybkość-pewność ruchów",
+      "sourceCaption": "symbol",
+      "number": 36,
+      "aliases": [
+        "szybkość ruchów",
+        "wprawa"
+      ],
+      "asset": "/proby-wodzow/book/assets/symbols/36-szybkosc-pewnosc-ruchow.webp",
+      "pdfPage": 53,
+      "printedPage": 47,
+      "bbox": [
+        388.0,
+        651.25,
+        534.0,
+        797.0
+      ],
+      "verified": true
+    },
+    {
+      "id": "zwinnosc",
+      "label": "zwinność",
+      "sourceCaption": "wąż",
+      "number": 37,
+      "aliases": [],
+      "asset": "/proby-wodzow/book/assets/symbols/37-zwinnosc.webp",
+      "pdfPage": 54,
+      "printedPage": 48,
+      "bbox": [
+        215.0,
+        152.0,
+        364.0,
+        279.0
+      ],
+      "verified": true
+    },
+    {
+      "id": "rownowaznosc",
+      "label": "równoważność",
+      "sourceCaption": "symbol",
+      "number": 38,
+      "aliases": [
+        "opanowanie ruchów",
+        "opanowanie ruchów ciała"
+      ],
+      "asset": "/proby-wodzow/book/assets/symbols/38-rownowaznosc.webp",
+      "pdfPage": 54,
+      "printedPage": 48,
+      "bbox": [
+        364.0,
+        152.0,
+        513.0,
+        279.0
+      ],
+      "verified": true
+    },
+    {
+      "id": "celnosc",
+      "label": "celność",
+      "sourceCaption": "tarcza celu",
+      "number": 39,
+      "aliases": [
+        "celność ciosów",
+        "dokładność"
+      ],
+      "asset": "/proby-wodzow/book/assets/symbols/39-celnosc.webp",
+      "pdfPage": 54,
+      "printedPage": 48,
+      "bbox": [
+        513.0,
+        152.0,
+        662.0,
+        279.0
+      ],
+      "verified": true
+    }
+  ]
+}

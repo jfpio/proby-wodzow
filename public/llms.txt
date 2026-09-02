@@ -1,0 +1,11 @@
+# Próby wodzów
+
+Cyfrowa transkrypcja książki L. Ungeheuera z 1935 roku.
+
+- Pełny tekst: https://jfpio.github.io/proby-wodzow/llms-full.txt
+- Markdown: https://jfpio.github.io/proby-wodzow/book/proby-wodzow.md
+- TXT: https://jfpio.github.io/proby-wodzow/book/proby-wodzow.txt
+- Indeks 85 prób: https://jfpio.github.io/proby-wodzow/book/trials.json
+- Słownik 39 znaków: https://jfpio.github.io/proby-wodzow/book/symbols.json
+- Źródło: https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0
+- Prawa: Domena Publiczna według rekordu Polony

@@ -1,0 +1,1699 @@
+{
+  "status": "ocr-beta",
+  "pages": 108,
+  "chapters": 29,
+  "harcExamples": 13,
+  "symbols": 39,
+  "trials": 85,
+  "lineBreaks": {
+    "detected": 41,
+    "autoJoined": 37,
+    "review": 4,
+    "manuallyReviewed": 4,
+    "unresolved": 0
+  },
+  "pageSummary": [
+    {
+      "pdfPage": 1,
+      "averageConfidence": 0.541805634600549,
+      "markdownCharacters": 56,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 5
+    },
+    {
+      "pdfPage": 2,
+      "averageConfidence": 0.9985848058938334,
+      "markdownCharacters": 24,
+      "images": 0,
+      "tables": 1,
+      "weakWords": 0
+    },
+    {
+      "pdfPage": 3,
+      "averageConfidence": 0.8835562134138158,
+      "markdownCharacters": 25,
+      "images": 1,
+      "tables": 0,
+      "weakWords": 0
+    },
+    {
+      "pdfPage": 4,
+      "averageConfidence": 0.9986104441457739,
+      "markdownCharacters": 24,
+      "images": 0,
+      "tables": 1,
+      "weakWords": 0
+    },
+    {
+      "pdfPage": 5,
+      "averageConfidence": 0.7156173589163424,
+      "markdownCharacters": 89,
+      "images": 1,
+      "tables": 0,
+      "weakWords": 4
+    },
+    {
+      "pdfPage": 6,
+      "averageConfidence": 0.7787270843188977,
+      "markdownCharacters": 25,
+      "images": 1,
+      "tables": 0,
+      "weakWords": 0
+    },
+    {
+      "pdfPage": 7,
+      "averageConfidence": 0.9815451513515084,
+      "markdownCharacters": 51,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 0
+    },
+    {
+      "pdfPage": 8,
+      "averageConfidence": 0.9510211390145695,
+      "markdownCharacters": 148,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 2
+    },
+    {
+      "pdfPage": 9,
+      "averageConfidence": 0.9696871071241883,
+      "markdownCharacters": 88,
+      "images": 1,
+      "tables": 0,
+      "weakWords": 0
+    },
+    {
+      "pdfPage": 10,
+      "averageConfidence": 0.8528427019447754,
+      "markdownCharacters": 183,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 4
+    },
+    {
+      "pdfPage": 11,
+      "averageConfidence": 0.9795187376075307,
+      "markdownCharacters": 174,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 1
+    },
+    {
+      "pdfPage": 12,
+      "averageConfidence": 0.9960914769967886,
+      "markdownCharacters": 24,
+      "images": 0,
+      "tables": 1,
+      "weakWords": 0
+    },
+    {
+      "pdfPage": 13,
+      "averageConfidence": 0.9943926582508648,
+      "markdownCharacters": 1445,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 2
+    },
+    {
+      "pdfPage": 14,
+      "averageConfidence": 0.9951995827950809,
+      "markdownCharacters": 1712,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 2
+    },
+    {
+      "pdfPage": 15,
+      "averageConfidence": 0.9929351819457508,
+      "markdownCharacters": 1427,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 2
+    },
+    {
+      "pdfPage": 16,
+      "averageConfidence": 0.9927722890742755,
+      "markdownCharacters": 1379,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 1
+    },
+    {
+      "pdfPage": 17,
+      "averageConfidence": 0.9935680747795094,
+      "markdownCharacters": 1312,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 1
+    },
+    {
+      "pdfPage": 18,
+      "averageConfidence": 0.9897036101966336,
+      "markdownCharacters": 1297,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 3
+    },
+    {
+      "pdfPage": 19,
+      "averageConfidence": 0.9969891352044692,
+      "markdownCharacters": 1337,
+      "images": 1,
+      "tables": 0,
+      "weakWords": 0
+    },
+    {
+      "pdfPage": 20,
+      "averageConfidence": 0.9933574082824177,
+      "markdownCharacters": 1645,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 1
+    },
+    {
+      "pdfPage": 21,
+      "averageConfidence": 0.9913500493501886,
+      "markdownCharacters": 1340,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 1
+    },
+    {
+      "pdfPage": 22,
+      "averageConfidence": 0.9908268350518419,
+      "markdownCharacters": 1190,
+      "images": 1,
+      "tables": 0,
+      "weakWords": 2
+    },
+    {
+      "pdfPage": 23,
+      "averageConfidence": 0.9999437369108926,
+      "markdownCharacters": 79,
+      "images": 3,
+      "tables": 0,
+      "weakWords": 0
+    },
+    {
+      "pdfPage": 24,
+      "averageConfidence": 0.9942490416286157,
+      "markdownCharacters": 1467,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 0
+    },
+    {
+      "pdfPage": 25,
+      "averageConfidence": 0.9949972352595585,
+      "markdownCharacters": 1624,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 0
+    },
+    {
+      "pdfPage": 26,
+      "averageConfidence": 0.9940727394738852,
+      "markdownCharacters": 1451,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 1
+    },
+    {
+      "pdfPage": 27,
+      "averageConfidence": 0.9975296883172112,
+      "markdownCharacters": 1899,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 0
+    },
+    {
+      "pdfPage": 28,
+      "averageConfidence": 0.992829462577311,
+      "markdownCharacters": 1559,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 2
+    },
+    {
+      "pdfPage": 29,
+      "averageConfidence": 0.9941105564619256,
+      "markdownCharacters": 1563,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 2
+    },
+    {
+      "pdfPage": 30,
+      "averageConfidence": 0.9891454095369308,
+      "markdownCharacters": 1638,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 4
+    },
+    {
+      "pdfPage": 31,
+      "averageConfidence": 0.9951193693917606,
+      "markdownCharacters": 1820,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 0
+    },
+    {
+      "pdfPage": 32,
+      "averageConfidence": 0.9954408126840084,
+      "markdownCharacters": 1495,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 1
+    },
+    {
+      "pdfPage": 33,
+      "averageConfidence": 0.9944004316933892,
+      "markdownCharacters": 1608,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 2
+    },
+    {
+      "pdfPage": 34,
+      "averageConfidence": 0.9937525000198946,
+      "markdownCharacters": 1603,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 1
+    },
+    {
+      "pdfPage": 35,
+      "averageConfidence": 0.9960136956438049,
+      "markdownCharacters": 1128,
+      "images": 1,
+      "tables": 0,
+      "weakWords": 0
+    },
+    {
+      "pdfPage": 36,
+      "averageConfidence": 0.9892401596834015,
+      "markdownCharacters": 459,
+      "images": 2,
+      "tables": 0,
+      "weakWords": 1
+    },
+    {
+      "pdfPage": 37,
+      "averageConfidence": 0.9972052496879454,
+      "markdownCharacters": 1507,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 0
+    },
+    {
+      "pdfPage": 38,
+      "averageConfidence": 0.9956611332931248,
+      "markdownCharacters": 1158,
+      "images": 1,
+      "tables": 0,
+      "weakWords": 1
+    },
+    {
+      "pdfPage": 39,
+      "averageConfidence": 0.9936723401221241,
+      "markdownCharacters": 1029,
+      "images": 1,
+      "tables": 0,
+      "weakWords": 0
+    },
+    {
+      "pdfPage": 40,
+      "averageConfidence": 0.9963688118717822,
+      "markdownCharacters": 1666,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 0
+    },
+    {
+      "pdfPage": 41,
+      "averageConfidence": 0.9932167296654231,
+      "markdownCharacters": 1372,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 2
+    },
+    {
+      "pdfPage": 42,
+      "averageConfidence": 0.9948656146425796,
+      "markdownCharacters": 1209,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 1
+    },
+    {
+      "pdfPage": 43,
+      "averageConfidence": 0.9967685857404363,
+      "markdownCharacters": 1560,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 1
+    },
+    {
+      "pdfPage": 44,
+      "averageConfidence": 0.9953279249347265,
+      "markdownCharacters": 1503,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 0
+    },
+    {
+      "pdfPage": 45,
+      "averageConfidence": 0.9967026167833641,
+      "markdownCharacters": 1679,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 0
+    },
+    {
+      "pdfPage": 46,
+      "averageConfidence": 0.9918115932670241,
+      "markdownCharacters": 1224,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 1
+    },
+    {
+      "pdfPage": 47,
+      "averageConfidence": 0.995856721273742,
+      "markdownCharacters": 1857,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 0
+    },
+    {
+      "pdfPage": 48,
+      "averageConfidence": 0.9871675704726339,
+      "markdownCharacters": 1593,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 3
+    },
+    {
+      "pdfPage": 49,
+      "averageConfidence": 0.992226391044044,
+      "markdownCharacters": 1469,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 3
+    },
+    {
+      "pdfPage": 50,
+      "averageConfidence": 0.9932211267852575,
+      "markdownCharacters": 1458,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 2
+    },
+    {
+      "pdfPage": 51,
+      "averageConfidence": 0.9770801396626623,
+      "markdownCharacters": 24,
+      "images": 0,
+      "tables": 1,
+      "weakWords": 0
+    },
+    {
+      "pdfPage": 52,
+      "averageConfidence": 0.9516083915610871,
+      "markdownCharacters": 24,
+      "images": 0,
+      "tables": 1,
+      "weakWords": 0
+    },
+    {
+      "pdfPage": 53,
+      "averageConfidence": 0.860289178961138,
+      "markdownCharacters": 24,
+      "images": 0,
+      "tables": 1,
+      "weakWords": 1
+    },
+    {
+      "pdfPage": 54,
+      "averageConfidence": 0.9893529817932315,
+      "markdownCharacters": 550,
+      "images": 0,
+      "tables": 2,
+      "weakWords": 1
+    },
+    {
+      "pdfPage": 55,
+      "averageConfidence": 0.9929659731648748,
+      "markdownCharacters": 584,
+      "images": 2,
+      "tables": 0,
+      "weakWords": 1
+    },
+    {
+      "pdfPage": 56,
+      "averageConfidence": 0.9932528863748894,
+      "markdownCharacters": 506,
+      "images": 0,
+      "tables": 1,
+      "weakWords": 1
+    },
+    {
+      "pdfPage": 57,
+      "averageConfidence": 0.9943215402533412,
+      "markdownCharacters": 447,
+      "images": 1,
+      "tables": 0,
+      "weakWords": 0
+    },
+    {
+      "pdfPage": 58,
+      "averageConfidence": 0.997255539683071,
+      "markdownCharacters": 496,
+      "images": 1,
+      "tables": 0,
+      "weakWords": 0
+    },
+    {
+      "pdfPage": 59,
+      "averageConfidence": 0.9890838359194805,
+      "markdownCharacters": 436,
+      "images": 1,
+      "tables": 0,
+      "weakWords": 1
+    },
+    {
+      "pdfPage": 60,
+      "averageConfidence": 0.9917234371593759,
+      "markdownCharacters": 380,
+      "images": 0,
+      "tables": 1,
+      "weakWords": 0
+    },
+    {
+      "pdfPage": 61,
+      "averageConfidence": 0.9959153551216572,
+      "markdownCharacters": 537,
+      "images": 0,
+      "tables": 1,
+      "weakWords": 0
+    },
+    {
+      "pdfPage": 62,
+      "averageConfidence": 0.9963315180335004,
+      "markdownCharacters": 507,
+      "images": 0,
+      "tables": 1,
+      "weakWords": 0
+    },
+    {
+      "pdfPage": 63,
+      "averageConfidence": 0.995880390806639,
+      "markdownCharacters": 486,
+      "images": 0,
+      "tables": 1,
+      "weakWords": 0
+    },
+    {
+      "pdfPage": 64,
+      "averageConfidence": 0.9978498190932837,
+      "markdownCharacters": 579,
+      "images": 1,
+      "tables": 0,
+      "weakWords": 0
+    },
+    {
+      "pdfPage": 65,
+      "averageConfidence": 0.9950049882350979,
+      "markdownCharacters": 1231,
+      "images": 0,
+      "tables": 1,
+      "weakWords": 1
+    },
+    {
+      "pdfPage": 66,
+      "averageConfidence": 0.992476674496533,
+      "markdownCharacters": 1534,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 3
+    },
+    {
+      "pdfPage": 67,
+      "averageConfidence": 0.994526097333749,
+      "markdownCharacters": 1554,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 1
+    },
+    {
+      "pdfPage": 68,
+      "averageConfidence": 0.9951529830902976,
+      "markdownCharacters": 1903,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 0
+    },
+    {
+      "pdfPage": 69,
+      "averageConfidence": 0.9937666150735323,
+      "markdownCharacters": 1781,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 1
+    },
+    {
+      "pdfPage": 70,
+      "averageConfidence": 0.9884525598699443,
+      "markdownCharacters": 730,
+      "images": 1,
+      "tables": 0,
+      "weakWords": 1
+    },
+    {
+      "pdfPage": 71,
+      "averageConfidence": 0.9935985004189721,
+      "markdownCharacters": 1603,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 2
+    },
+    {
+      "pdfPage": 72,
+      "averageConfidence": 0.991982195976994,
+      "markdownCharacters": 1934,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 2
+    },
+    {
+      "pdfPage": 73,
+      "averageConfidence": 0.9959103187375297,
+      "markdownCharacters": 1469,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 0
+    },
+    {
+      "pdfPage": 74,
+      "averageConfidence": 0.9924175801329826,
+      "markdownCharacters": 1528,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 2
+    },
+    {
+      "pdfPage": 75,
+      "averageConfidence": 0.9855753292586181,
+      "markdownCharacters": 1687,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 4
+    },
+    {
+      "pdfPage": 76,
+      "averageConfidence": 0.9953997087508172,
+      "markdownCharacters": 1693,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 2
+    },
+    {
+      "pdfPage": 77,
+      "averageConfidence": 0.9942118335392881,
+      "markdownCharacters": 1907,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 1
+    },
+    {
+      "pdfPage": 78,
+      "averageConfidence": 0.9941679487142959,
+      "markdownCharacters": 1780,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 1
+    },
+    {
+      "pdfPage": 79,
+      "averageConfidence": 0.9963196466550469,
+      "markdownCharacters": 1570,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 0
+    },
+    {
+      "pdfPage": 80,
+      "averageConfidence": 0.9969867630541164,
+      "markdownCharacters": 1309,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 0
+    },
+    {
+      "pdfPage": 81,
+      "averageConfidence": 0.9939137500485621,
+      "markdownCharacters": 1485,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 1
+    },
+    {
+      "pdfPage": 82,
+      "averageConfidence": 0.9956188130412127,
+      "markdownCharacters": 1619,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 2
+    },
+    {
+      "pdfPage": 83,
+      "averageConfidence": 0.9912027422235128,
+      "markdownCharacters": 1359,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 0
+    },
+    {
+      "pdfPage": 84,
+      "averageConfidence": 0.9940134535017554,
+      "markdownCharacters": 1513,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 1
+    },
+    {
+      "pdfPage": 85,
+      "averageConfidence": 0.9953566439586681,
+      "markdownCharacters": 1314,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 0
+    },
+    {
+      "pdfPage": 86,
+      "averageConfidence": 0.9891714633378792,
+      "markdownCharacters": 1363,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 2
+    },
+    {
+      "pdfPage": 87,
+      "averageConfidence": 0.9925077216706919,
+      "markdownCharacters": 1250,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 2
+    },
+    {
+      "pdfPage": 88,
+      "averageConfidence": 0.9934401657114361,
+      "markdownCharacters": 1492,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 2
+    },
+    {
+      "pdfPage": 89,
+      "averageConfidence": 0.9907372803655968,
+      "markdownCharacters": 1510,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 4
+    },
+    {
+      "pdfPage": 90,
+      "averageConfidence": 0.9940788912409136,
+      "markdownCharacters": 1292,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 2
+    },
+    {
+      "pdfPage": 91,
+      "averageConfidence": 0.9911027570649462,
+      "markdownCharacters": 1108,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 3
+    },
+    {
+      "pdfPage": 92,
+      "averageConfidence": 0.9920027238073507,
+      "markdownCharacters": 1239,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 2
+    },
+    {
+      "pdfPage": 93,
+      "averageConfidence": 0.9871774677710382,
+      "markdownCharacters": 1230,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 5
+    },
+    {
+      "pdfPage": 94,
+      "averageConfidence": 0.9869891446667143,
+      "markdownCharacters": 1266,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 3
+    },
+    {
+      "pdfPage": 95,
+      "averageConfidence": 0.9909370805284226,
+      "markdownCharacters": 1085,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 1
+    },
+    {
+      "pdfPage": 96,
+      "averageConfidence": 0.9933386892653345,
+      "markdownCharacters": 1158,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 0
+    },
+    {
+      "pdfPage": 97,
+      "averageConfidence": 0.9864264664603192,
+      "markdownCharacters": 1135,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 4
+    },
+    {
+      "pdfPage": 98,
+      "averageConfidence": 0.9912235808176417,
+      "markdownCharacters": 541,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 0
+    },
+    {
+      "pdfPage": 99,
+      "averageConfidence": 0.8965812493076171,
+      "markdownCharacters": 66,
+      "images": 1,
+      "tables": 1,
+      "weakWords": 1
+    },
+    {
+      "pdfPage": 100,
+      "averageConfidence": 0.9370885533517193,
+      "markdownCharacters": 25,
+      "images": 1,
+      "tables": 0,
+      "weakWords": 0
+    },
+    {
+      "pdfPage": 101,
+      "averageConfidence": 0.9847339074622073,
+      "markdownCharacters": 681,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 0
+    },
+    {
+      "pdfPage": 102,
+      "averageConfidence": 0.9742685876476812,
+      "markdownCharacters": 434,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 1
+    },
+    {
+      "pdfPage": 103,
+      "averageConfidence": 0.7836517491341964,
+      "markdownCharacters": 41,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 3
+    },
+    {
+      "pdfPage": 104,
+      "averageConfidence": 0.9102792392540887,
+      "markdownCharacters": 25,
+      "images": 1,
+      "tables": 0,
+      "weakWords": 0
+    },
+    {
+      "pdfPage": 105,
+      "averageConfidence": 0.6896376388809171,
+      "markdownCharacters": 0,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 0
+    },
+    {
+      "pdfPage": 106,
+      "averageConfidence": 0.8440918958296878,
+      "markdownCharacters": 0,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 0
+    },
+    {
+      "pdfPage": 107,
+      "averageConfidence": 0.843696014478913,
+      "markdownCharacters": 0,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 0
+    },
+    {
+      "pdfPage": 108,
+      "averageConfidence": 0.9998087819231191,
+      "markdownCharacters": 6,
+      "images": 0,
+      "tables": 0,
+      "weakWords": 0
+    }
+  ],
+  "lowConfidence": [
+    {
+      "pdfPage": 1,
+      "words": [
+        {
+          "text": "The",
+          "confidence": 0.11424173415930626
+        },
+        {
+          "text": " following",
+          "confidence": 0.06616787552238304
+        },
+        {
+          "text": " table",
+          "confidence": 0.2819919456379316
+        },
+        {
+          "text": " information",
+          "confidence": 0.6186926007254733
+        },
+        {
+          "text": " English:",
+          "confidence": 0.5339518610379307
+        }
+      ]
+    },
+    {
+      "pdfPage": 5,
+      "words": [
+        {
+          "text": " പാഠ്യവാർത്ത",
+          "confidence": 0.22595895693702853
+        },
+        {
+          "text": "സുഹൃത്ത്",
+          "confidence": 0.3513645351179002
+        },
+        {
+          "text": "സുഹൃത്ത്",
+          "confidence": 0.7110080391162884
+        },
+        {
+          "text": "സുഹൃത്ത്",
+          "confidence": 0.7927313842470901
+        }
+      ]
+    },
+    {
+      "pdfPage": 8,
+      "words": [
+        {
+          "text": "#",
+          "confidence": 0.622437848495439
+        },
+        {
+          "text": " Usarz:",
+          "confidence": 0.6885911080331223
+        }
+      ]
+    },
+    {
+      "pdfPage": 10,
+      "words": [
+        {
+          "text": "UNIVERSITÄT",
+          "confidence": 0.25311422152624424
+        },
+        {
+          "text": "BUNDES",
+          "confidence": 0.2510738063174243
+        },
+        {
+          "text": "BUNDES",
+          "confidence": 0.33130625525931096
+        },
+        {
+          "text": "PRODO",
+          "confidence": 0.4140426419123051
+        }
+      ]
+    },
+    {
+      "pdfPage": 11,
+      "words": [
+        {
+          "text": " tym",
+          "confidence": 0.7289877635230528
+        }
+      ]
+    },
+    {
+      "pdfPage": 13,
+      "words": [
+        {
+          "text": "#",
+          "confidence": 0.7549145397951689
+        },
+        {
+          "text": " zatraca,",
+          "confidence": 0.7801876527392966
+        }
+      ]
+    },
+    {
+      "pdfPage": 14,
+      "words": [
+        {
+          "text": " ¹).",
+          "confidence": 0.7844278744664985
+        },
+        {
+          "text": "Harmistrz",
+          "confidence": 0.7862532850880772
+        }
+      ]
+    },
+    {
+      "pdfPage": 15,
+      "words": [
+        {
+          "text": "#",
+          "confidence": 0.5312009086782427
+        },
+        {
+          "text": " opinii",
+          "confidence": 0.6324750966308784
+        }
+      ]
+    },
+    {
+      "pdfPage": 16,
+      "words": [
+        {
+          "text": " Tworzy",
+          "confidence": 0.7605390546226678
+        }
+      ]
+    },
+    {
+      "pdfPage": 17,
+      "words": [
+        {
+          "text": " Ideał",
+          "confidence": 0.615283967046269
+        }
+      ]
+    },
+    {
+      "pdfPage": 18,
+      "words": [
+        {
+          "text": "#",
+          "confidence": 0.6513542193683156
+        },
+        {
+          "text": " którym",
+          "confidence": 0.41564853402807256
+        },
+        {
+          "text": " posłuszni.",
+          "confidence": 0.7155346549905214
+        }
+      ]
+    },
+    {
+      "pdfPage": 20,
+      "words": [
+        {
+          "text": " opinią",
+          "confidence": 0.6823411238783896
+        }
+      ]
+    },
+    {
+      "pdfPage": 21,
+      "words": [
+        {
+          "text": " ducha",
+          "confidence": 0.3318623010552049
+        }
+      ]
+    },
+    {
+      "pdfPage": 22,
+      "words": [
+        {
+          "text": " α",
+          "confidence": 0.6265044187853102
+        },
+        {
+          "text": " e.",
+          "confidence": 0.6915530368090248
+        }
+      ]
+    },
+    {
+      "pdfPage": 26,
+      "words": [
+        {
+          "text": " harcech.",
+          "confidence": 0.5894570581981057
+        }
+      ]
+    },
+    {
+      "pdfPage": 28,
+      "words": [
+        {
+          "text": " głądzeniem,",
+          "confidence": 0.7459009651183298
+        },
+        {
+          "text": " polotu",
+          "confidence": 0.61753894808756
+        }
+      ]
+    },
+    {
+      "pdfPage": 29,
+      "words": [
+        {
+          "text": " haro",
+          "confidence": 0.6316924130796117
+        },
+        {
+          "text": " harcach",
+          "confidence": 0.7405989722447579
+        }
+      ]
+    },
+    {
+      "pdfPage": 30,
+      "words": [
+        {
+          "text": " za-",
+          "confidence": 0.4949068525852949
+        },
+        {
+          "text": " ich",
+          "confidence": 0.5156471964364463
+        },
+        {
+          "text": " reflektywnej",
+          "confidence": 0.701320382741976
+        },
+        {
+          "text": " wartkość",
+          "confidence": 0.7217684487997866
+        }
+      ]
+    },
+    {
+      "pdfPage": 32,
+      "words": [
+        {
+          "text": " kwestją",
+          "confidence": 0.7847483439705388
+        }
+      ]
+    },
+    {
+      "pdfPage": 33,
+      "words": [
+        {
+          "text": " technika",
+          "confidence": 0.7866164483762099
+        },
+        {
+          "text": " innemi",
+          "confidence": 0.7614144186356906
+        }
+      ]
+    },
+    {
+      "pdfPage": 34,
+      "words": [
+        {
+          "text": " Etap",
+          "confidence": 0.6809504148081791
+        }
+      ]
+    },
+    {
+      "pdfPage": 36,
+      "words": [
+        {
+          "text": "szkic",
+          "confidence": 0.7767117325684285
+        }
+      ]
+    },
+    {
+      "pdfPage": 38,
+      "words": [
+        {
+          "text": "izkic",
+          "confidence": 0.6887026097620259
+        }
+      ]
+    },
+    {
+      "pdfPage": 41,
+      "words": [
+        {
+          "text": " przejawia",
+          "confidence": 0.7921077576643782
+        },
+        {
+          "text": " pełnem",
+          "confidence": 0.7176729863914515
+        }
+      ]
+    },
+    {
+      "pdfPage": 42,
+      "words": [
+        {
+          "text": " i",
+          "confidence": 0.5304617664467066
+        }
+      ]
+    },
+    {
+      "pdfPage": 43,
+      "words": [
+        {
+          "text": " walka",
+          "confidence": 0.7614680500492423
+        }
+      ]
+    },
+    {
+      "pdfPage": 46,
+      "words": [
+        {
+          "text": " którym",
+          "confidence": 0.45590510017034613
+        }
+      ]
+    },
+    {
+      "pdfPage": 48,
+      "words": [
+        {
+          "text": " materiałów?",
+          "confidence": 0.7382549585547895
+        },
+        {
+          "text": " zwierzynę",
+          "confidence": 0.7908586978538588
+        },
+        {
+          "text": " mil",
+          "confidence": 0.5434598195198425
+        }
+      ]
+    },
+    {
+      "pdfPage": 49,
+      "words": [
+        {
+          "text": "##",
+          "confidence": 0.7548434038180472
+        },
+        {
+          "text": " intruzów,",
+          "confidence": 0.766210889765411
+        },
+        {
+          "text": "Duszę",
+          "confidence": 0.7205752843627882
+        }
+      ]
+    },
+    {
+      "pdfPage": 50,
+      "words": [
+        {
+          "text": " przymacie",
+          "confidence": 0.6733446193420263
+        },
+        {
+          "text": " ),",
+          "confidence": 0.6765153251447646
+        }
+      ]
+    },
+    {
+      "pdfPage": 53,
+      "words": [
+        {
+          "text": "-",
+          "confidence": 0.7605768926701619
+        }
+      ]
+    },
+    {
+      "pdfPage": 54,
+      "words": [
+        {
+          "text": " zapalkę,",
+          "confidence": 0.7242989230471318
+        }
+      ]
+    },
+    {
+      "pdfPage": 55,
+      "words": [
+        {
+          "text": " l.",
+          "confidence": 0.6698558236998736
+        }
+      ]
+    },
+    {
+      "pdfPage": 56,
+      "words": [
+        {
+          "text": " opinię",
+          "confidence": 0.7572388446580798
+        }
+      ]
+    },
+    {
+      "pdfPage": 59,
+      "words": [
+        {
+          "text": " harc",
+          "confidence": 0.5598395432061958
+        }
+      ]
+    },
+    {
+      "pdfPage": 65,
+      "words": [
+        {
+          "text": " harecem",
+          "confidence": 0.6056992449970542
+        }
+      ]
+    },
+    {
+      "pdfPage": 66,
+      "words": [
+        {
+          "text": "-",
+          "confidence": 0.6223132785348863
+        },
+        {
+          "text": " harcach,",
+          "confidence": 0.6850011145608784
+        },
+        {
+          "text": " ideologja",
+          "confidence": 0.7361907451835199
+        }
+      ]
+    },
+    {
+      "pdfPage": 67,
+      "words": [
+        {
+          "text": " Krąg",
+          "confidence": 0.6739050407845208
+        }
+      ]
+    },
+    {
+      "pdfPage": 69,
+      "words": [
+        {
+          "text": " którem",
+          "confidence": 0.7383074512822363
+        }
+      ]
+    },
+    {
+      "pdfPage": 70,
+      "words": [
+        {
+          "text": " twej",
+          "confidence": 0.5354095172726736
+        }
+      ]
+    },
+    {
+      "pdfPage": 71,
+      "words": [
+        {
+          "text": " w",
+          "confidence": 0.7896748679666661
+        },
+        {
+          "text": " samo",
+          "confidence": 0.7794305411265241
+        }
+      ]
+    },
+    {
+      "pdfPage": 72,
+      "words": [
+        {
+          "text": " to",
+          "confidence": 0.6601539066498178
+        },
+        {
+          "text": " zakuć",
+          "confidence": 0.7588306153352568
+        }
+      ]
+    },
+    {
+      "pdfPage": 74,
+      "words": [
+        {
+          "text": " ideałem",
+          "confidence": 0.6716047155261925
+        },
+        {
+          "text": " elitą",
+          "confidence": 0.6932625219224832
+        }
+      ]
+    },
+    {
+      "pdfPage": 75,
+      "words": [
+        {
+          "text": " z",
+          "confidence": 0.7291241256910971
+        },
+        {
+          "text": " opinję",
+          "confidence": 0.5997063850299982
+        },
+        {
+          "text": " rację",
+          "confidence": 0.6794142331430022
+        },
+        {
+          "text": " stanu",
+          "confidence": 0.7780192483349031
+        }
+      ]
+    },
+    {
+      "pdfPage": 76,
+      "words": [
+        {
+          "text": " hersztów",
+          "confidence": 0.7622757673491776
+        },
+        {
+          "text": "**a)**",
+          "confidence": 0.6917732450958409
+        }
+      ]
+    },
+    {
+      "pdfPage": 77,
+      "words": [
+        {
+          "text": " harcach",
+          "confidence": 0.7638535543379662
+        }
+      ]
+    },
+    {
+      "pdfPage": 78,
+      "words": [
+        {
+          "text": " ujednoczenia",
+          "confidence": 0.6518310965410371
+        }
+      ]
+    },
+    {
+      "pdfPage": 81,
+      "words": [
+        {
+          "text": " harc",
+          "confidence": 0.5919056789876586
+        }
+      ]
+    },
+    {
+      "pdfPage": 82,
+      "words": [
+        {
+          "text": " -",
+          "confidence": 0.7193907822552505
+        },
+        {
+          "text": " materiałach",
+          "confidence": 0.7689392716203236
+        }
+      ]
+    },
+    {
+      "pdfPage": 84,
+      "words": [
+        {
+          "text": "##",
+          "confidence": 0.6224069448069902
+        }
+      ]
+    },
+    {
+      "pdfPage": 86,
+      "words": [
+        {
+          "text": "###",
+          "confidence": 0.5926446630089703
+        },
+        {
+          "text": " ile",
+          "confidence": 0.4205375323269152
+        }
+      ]
+    },
+    {
+      "pdfPage": 87,
+      "words": [
+        {
+          "text": "###",
+          "confidence": 0.6790700509451749
+        },
+        {
+          "text": " inę",
+          "confidence": 0.5677945826932406
+        }
+      ]
+    },
+    {
+      "pdfPage": 88,
+      "words": [
+        {
+          "text": "###",
+          "confidence": 0.705698351891086
+        },
+        {
+          "text": " Zubrów",
+          "confidence": 0.7423001121596755
+        }
+      ]
+    },
+    {
+      "pdfPage": 89,
+      "words": [
+        {
+          "text": "###",
+          "confidence": 0.7057263032413938
+        },
+        {
+          "text": " w",
+          "confidence": 0.7961433359559776
+        },
+        {
+          "text": " rozpal",
+          "confidence": 0.7737819596367115
+        },
+        {
+          "text": " opinję",
+          "confidence": 0.7924791695577739
+        }
+      ]
+    },
+    {
+      "pdfPage": 90,
+      "words": [
+        {
+          "text": "###",
+          "confidence": 0.7772725318535252
+        },
+        {
+          "text": " starego",
+          "confidence": 0.7911974521246217
+        }
+      ]
+    },
+    {
+      "pdfPage": 91,
+      "words": [
+        {
+          "text": "##",
+          "confidence": 0.5620368571930641
+        },
+        {
+          "text": " O",
+          "confidence": 0.6758881427548108
+        },
+        {
+          "text": " przezemnie",
+          "confidence": 0.7601425264590407
+        }
+      ]
+    },
+    {
+      "pdfPage": 92,
+      "words": [
+        {
+          "text": "###",
+          "confidence": 0.6791533348646525
+        },
+        {
+          "text": " siennika.",
+          "confidence": 0.6677104250922046
+        }
+      ]
+    },
+    {
+      "pdfPage": 93,
+      "words": [
+        {
+          "text": "###",
+          "confidence": 0.7973373861200969
+        },
+        {
+          "text": " **Nikt",
+          "confidence": 0.7592490616930144
+        },
+        {
+          "text": " czu-",
+          "confidence": 0.6340193606775013
+        },
+        {
+          "text": " cegów",
+          "confidence": 0.7846909751063605
+        },
+        {
+          "text": " nic",
+          "confidence": 0.7513698586557147
+        }
+      ]
+    },
+    {
+      "pdfPage": 94,
+      "words": [
+        {
+          "text": "###",
+          "confidence": 0.7981599928687597
+        },
+        {
+          "text": " czempredzej",
+          "confidence": 0.5547785642462298
+        },
+        {
+          "text": " łanie",
+          "confidence": 0.7960174459276316
+        }
+      ]
+    },
+    {
+      "pdfPage": 95,
+      "words": [
+        {
+          "text": " zapołon",
+          "confidence": 0.636261962546037
+        }
+      ]
+    },
+    {
+      "pdfPage": 97,
+      "words": [
+        {
+          "text": " But",
+          "confidence": 0.6757507812070176
+        },
+        {
+          "text": " czempredzej.",
+          "confidence": 0.669195428529215
+        },
+        {
+          "text": " płyń",
+          "confidence": 0.7924652264271592
+        },
+        {
+          "text": " wiosel.",
+          "confidence": 0.7548306389786615
+        }
+      ]
+    },
+    {
+      "pdfPage": 99,
+      "words": [
+        {
+          "text": "#",
+          "confidence": 0.592627283671489
+        }
+      ]
+    },
+    {
+      "pdfPage": 102,
+      "words": [
+        {
+          "text": "#",
+          "confidence": 0.551382092077318
+        }
+      ]
+    },
+    {
+      "pdfPage": 103,
+      "words": [
+        {
+          "text": " Dushanowski",
+          "confidence": 0.2644275951557139
+        },
+        {
+          "text": "Kralon,",
+          "confidence": 0.6247948289420842
+        },
+        {
+          "text": " 60.25,",
+          "confidence": 0.717799903024625
+        }
+      ]
+    }
+  ]
+}

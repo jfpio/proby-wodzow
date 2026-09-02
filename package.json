@@ -1,0 +1,21 @@
+{
+  "name": "proby-wodzow",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "ASTRO_TELEMETRY_DISABLED=1 astro dev",
+    "build": "ASTRO_TELEMETRY_DISABLED=1 astro build",
+    "preview": "ASTRO_TELEMETRY_DISABLED=1 astro preview",
+    "ocr": "python3 scripts/ocr_book.py 'Próby wodzów.pdf'",
+    "assets": "python3 scripts/render_assets.py",
+    "content": "python3 scripts/build_content.py",
+    "test": "python3 -m unittest scripts/test_line_breaks.py",
+    "qa": "python3 scripts/qa_content.py"
+  },
+  "dependencies": {
+    "@astrojs/starlight": "0.41.10",
+    "astro": "7.2.9",
+    "sharp": "0.35.4"
+  }
+}

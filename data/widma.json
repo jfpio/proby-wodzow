@@ -1,0 +1,1202 @@
+{
+  "status": "verified",
+  "count": 13,
+  "examples": [
+    {
+      "number": 1,
+      "title": "Puszczański obóz zastępu",
+      "pdfPage": 54,
+      "printedPage": 48,
+      "symbols": [
+        {
+          "label": "religijność",
+          "symbolId": "religijnosc",
+          "asset": "/proby-wodzow/book/assets/widma/01-01.webp",
+          "bbox": [
+            302,
+            607.0,
+            344,
+            642.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "poczucie dobra",
+          "symbolId": "milosc-blizniego",
+          "asset": "/proby-wodzow/book/assets/widma/01-02.webp",
+          "bbox": [
+            302,
+            642.0,
+            344,
+            677.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "poczucie piękna",
+          "symbolId": "poczucie-piekna",
+          "asset": "/proby-wodzow/book/assets/widma/01-03.webp",
+          "bbox": [
+            302,
+            677.0,
+            344,
+            712.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "hart",
+          "symbolId": "hart",
+          "asset": "/proby-wodzow/book/assets/widma/01-04.webp",
+          "bbox": [
+            302,
+            712.0,
+            344,
+            747.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "siła woli",
+          "symbolId": "sila-woli",
+          "asset": "/proby-wodzow/book/assets/widma/01-05.webp",
+          "bbox": [
+            302,
+            747.0,
+            344,
+            782.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "pogoda ducha",
+          "symbolId": "pogoda-ducha",
+          "asset": "/proby-wodzow/book/assets/widma/01-06.webp",
+          "bbox": [
+            302,
+            782.0,
+            344,
+            817.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "samodzielność",
+          "symbolId": "samodzielnosc",
+          "asset": "/proby-wodzow/book/assets/widma/01-07.webp",
+          "bbox": [
+            302,
+            817.0,
+            344,
+            852.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "pomysłowość",
+          "symbolId": "pomyslowosc-spryt",
+          "asset": "/proby-wodzow/book/assets/widma/01-08.webp",
+          "bbox": [
+            302,
+            852.0,
+            344,
+            887.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Bójka",
+      "pdfPage": 55,
+      "printedPage": 49,
+      "symbols": [
+        {
+          "label": "odwaga",
+          "symbolId": "odwaga",
+          "asset": "/proby-wodzow/book/assets/widma/02-01.webp",
+          "bbox": [
+            194,
+            265.0,
+            235,
+            300.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "szybkość orjentacji",
+          "symbolId": "szybkosc-orientacji",
+          "asset": "/proby-wodzow/book/assets/widma/02-02.webp",
+          "bbox": [
+            194,
+            300.0,
+            235,
+            335.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "szybkość decyzji",
+          "symbolId": "szybkosc-decyzji",
+          "asset": "/proby-wodzow/book/assets/widma/02-03.webp",
+          "bbox": [
+            194,
+            335.0,
+            235,
+            370.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "szybkość ruchów",
+          "symbolId": "szybkosc-pewnosc-ruchow",
+          "asset": "/proby-wodzow/book/assets/widma/02-04.webp",
+          "bbox": [
+            194,
+            370.0,
+            235,
+            405.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "celność ciosów",
+          "symbolId": "celnosc",
+          "asset": "/proby-wodzow/book/assets/widma/02-05.webp",
+          "bbox": [
+            194,
+            405.0,
+            235,
+            440.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "siła fizyczna",
+          "symbolId": "sila-kultura-ciala",
+          "asset": "/proby-wodzow/book/assets/widma/02-06.webp",
+          "bbox": [
+            194,
+            440.0,
+            235,
+            475.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Wycieczka z przeprawą",
+      "pdfPage": 55,
+      "printedPage": 49,
+      "symbols": [
+        {
+          "label": "poczucie piękna przyrody",
+          "symbolId": "poczucie-piekna",
+          "asset": "/proby-wodzow/book/assets/widma/03-01.webp",
+          "bbox": [
+            192,
+            697.0,
+            232,
+            732.2
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "współdziałanie",
+          "symbolId": "wspoldzialanie",
+          "asset": "/proby-wodzow/book/assets/widma/03-02.webp",
+          "bbox": [
+            192,
+            732.2,
+            232,
+            767.4
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "karność",
+          "symbolId": "karnosc",
+          "asset": "/proby-wodzow/book/assets/widma/03-03.webp",
+          "bbox": [
+            192,
+            767.4,
+            232,
+            802.6
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "zaradność",
+          "symbolId": "pomyslowosc-spryt",
+          "asset": "/proby-wodzow/book/assets/widma/03-04.webp",
+          "bbox": [
+            192,
+            802.6,
+            232,
+            837.8
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "wprawa",
+          "symbolId": "pomyslowosc-spryt",
+          "asset": "/proby-wodzow/book/assets/widma/03-05.webp",
+          "bbox": [
+            192,
+            837.8,
+            232,
+            873.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Gawęda",
+      "pdfPage": 56,
+      "printedPage": 50,
+      "symbols": [
+        {
+          "label": "bystrość umysłu",
+          "symbolId": "spostrzegawczosc",
+          "asset": "/proby-wodzow/book/assets/widma/04-01.webp",
+          "bbox": [
+            307,
+            395.0,
+            349,
+            430.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "szczerość, rzetelność",
+          "symbolId": "rzetelnosc",
+          "asset": "/proby-wodzow/book/assets/widma/04-02.webp",
+          "bbox": [
+            307,
+            430.0,
+            349,
+            465.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "taktowność, rycerskość",
+          "symbolId": "rycerskosc",
+          "asset": "/proby-wodzow/book/assets/widma/04-03.webp",
+          "bbox": [
+            307,
+            465.0,
+            349,
+            500.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "uwaga, skupienie",
+          "symbolId": "pamiec",
+          "asset": "/proby-wodzow/book/assets/widma/04-04.webp",
+          "bbox": [
+            307,
+            500.0,
+            349,
+            535.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "lojalność",
+          "symbolId": "lojalnosc-takt",
+          "asset": "/proby-wodzow/book/assets/widma/04-05.webp",
+          "bbox": [
+            307,
+            535.0,
+            349,
+            570.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "stanowczość",
+          "symbolId": "stanowczosc",
+          "asset": "/proby-wodzow/book/assets/widma/04-06.webp",
+          "bbox": [
+            307,
+            570.0,
+            349,
+            605.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "sprawiedliwość",
+          "symbolId": "sprawiedliwosc",
+          "asset": "/proby-wodzow/book/assets/widma/04-07.webp",
+          "bbox": [
+            307,
+            605.0,
+            349,
+            640.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Wieczornica - kulig",
+      "pdfPage": 57,
+      "printedPage": 51,
+      "symbols": [
+        {
+          "label": "poczucie piękna",
+          "symbolId": "poczucie-piekna",
+          "asset": "/proby-wodzow/book/assets/widma/05-01.webp",
+          "bbox": [
+            205,
+            380.0,
+            246,
+            415.2
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "pogoda ducha",
+          "symbolId": "pogoda-ducha",
+          "asset": "/proby-wodzow/book/assets/widma/05-02.webp",
+          "bbox": [
+            205,
+            415.2,
+            246,
+            450.4
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "honor",
+          "symbolId": "honorowosc",
+          "asset": "/proby-wodzow/book/assets/widma/05-03.webp",
+          "bbox": [
+            205,
+            450.4,
+            246,
+            485.6
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "taktowność, rycerskość",
+          "symbolId": "rycerskosc",
+          "asset": "/proby-wodzow/book/assets/widma/05-04.webp",
+          "bbox": [
+            205,
+            485.6,
+            246,
+            520.8
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "współdziałanie",
+          "symbolId": "wspoldzialanie",
+          "asset": "/proby-wodzow/book/assets/widma/05-05.webp",
+          "bbox": [
+            205,
+            520.8,
+            246,
+            556.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Wyprawa wysokogórska",
+      "pdfPage": 58,
+      "printedPage": 52,
+      "symbols": [
+        {
+          "label": "odwaga",
+          "symbolId": "odwaga",
+          "asset": "/proby-wodzow/book/assets/widma/06-01.webp",
+          "bbox": [
+            307,
+            395.0,
+            349,
+            430.17
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "panowanie nad sobą",
+          "symbolId": "panowanie",
+          "asset": "/proby-wodzow/book/assets/widma/06-02.webp",
+          "bbox": [
+            307,
+            430.17,
+            349,
+            465.33
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "wytrzymałość na trud",
+          "symbolId": "wytrzymalosc",
+          "asset": "/proby-wodzow/book/assets/widma/06-03.webp",
+          "bbox": [
+            307,
+            465.33,
+            349,
+            500.5
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "siła ciała",
+          "symbolId": "sila-kultura-ciala",
+          "asset": "/proby-wodzow/book/assets/widma/06-04.webp",
+          "bbox": [
+            307,
+            500.5,
+            349,
+            535.67
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "zaradność",
+          "symbolId": "pomyslowosc-spryt",
+          "asset": "/proby-wodzow/book/assets/widma/06-05.webp",
+          "bbox": [
+            307,
+            535.67,
+            349,
+            570.83
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "bystrość",
+          "symbolId": "spostrzegawczosc",
+          "asset": "/proby-wodzow/book/assets/widma/06-06.webp",
+          "bbox": [
+            307,
+            570.83,
+            349,
+            606.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Górska wyprawa narciarska",
+      "pdfPage": 59,
+      "printedPage": 53,
+      "symbols": [
+        {
+          "label": "wytrzymałość na trud",
+          "symbolId": "wytrzymalosc",
+          "asset": "/proby-wodzow/book/assets/widma/07-01.webp",
+          "bbox": [
+            209,
+            377.0,
+            247,
+            411.8
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "siła ciała",
+          "symbolId": "sila-kultura-ciala",
+          "asset": "/proby-wodzow/book/assets/widma/07-02.webp",
+          "bbox": [
+            209,
+            411.8,
+            247,
+            446.6
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "opanowanie ruchów",
+          "symbolId": "rownowaznosc",
+          "asset": "/proby-wodzow/book/assets/widma/07-03.webp",
+          "bbox": [
+            209,
+            446.6,
+            247,
+            481.4
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "odwaga",
+          "symbolId": "odwaga",
+          "asset": "/proby-wodzow/book/assets/widma/07-04.webp",
+          "bbox": [
+            209,
+            481.4,
+            247,
+            516.2
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "zaradność",
+          "symbolId": "pomyslowosc-spryt",
+          "asset": "/proby-wodzow/book/assets/widma/07-05.webp",
+          "bbox": [
+            209,
+            516.2,
+            247,
+            551.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Siatkówka",
+      "pdfPage": 60,
+      "printedPage": 54,
+      "symbols": [
+        {
+          "label": "karność społeczna",
+          "symbolId": "karnosc-spoleczna",
+          "asset": "/proby-wodzow/book/assets/widma/08-01.webp",
+          "bbox": [
+            315,
+            342.0,
+            354,
+            377.5
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "sprawiedliwość",
+          "symbolId": "sprawiedliwosc",
+          "asset": "/proby-wodzow/book/assets/widma/08-02.webp",
+          "bbox": [
+            315,
+            377.5,
+            354,
+            413.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "współdziałanie",
+          "symbolId": "wspoldzialanie",
+          "asset": "/proby-wodzow/book/assets/widma/08-03.webp",
+          "bbox": [
+            315,
+            413.0,
+            354,
+            448.5
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "rycerskość względem rówieśników",
+          "symbolId": "rycerskosc",
+          "asset": "/proby-wodzow/book/assets/widma/08-04.webp",
+          "bbox": [
+            315,
+            448.5,
+            354,
+            484.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "opanowanie ruchów ciała",
+          "symbolId": "rownowaznosc",
+          "asset": "/proby-wodzow/book/assets/widma/08-05.webp",
+          "bbox": [
+            315,
+            484.0,
+            354,
+            519.5
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "bystrość",
+          "symbolId": "bystrosc-zmyslow",
+          "asset": "/proby-wodzow/book/assets/widma/08-06.webp",
+          "bbox": [
+            315,
+            519.5,
+            354,
+            555.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "zwinność",
+          "symbolId": "zwinnosc",
+          "asset": "/proby-wodzow/book/assets/widma/08-07.webp",
+          "bbox": [
+            315,
+            555.0,
+            354,
+            590.5
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "rzetelność",
+          "symbolId": "rzetelnosc",
+          "asset": "/proby-wodzow/book/assets/widma/08-08.webp",
+          "bbox": [
+            315,
+            590.5,
+            354,
+            626.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Budowa obozu zastępu",
+      "pdfPage": 61,
+      "printedPage": 55,
+      "symbols": [
+        {
+          "label": "kult pracy",
+          "symbolId": "kult-pracy",
+          "asset": "/proby-wodzow/book/assets/widma/09-01.webp",
+          "bbox": [
+            210,
+            391.0,
+            248,
+            426.25
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "współdziałanie",
+          "symbolId": "wspoldzialanie",
+          "asset": "/proby-wodzow/book/assets/widma/09-02.webp",
+          "bbox": [
+            210,
+            426.25,
+            248,
+            461.5
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "karność",
+          "symbolId": "karnosc",
+          "asset": "/proby-wodzow/book/assets/widma/09-03.webp",
+          "bbox": [
+            210,
+            461.5,
+            248,
+            496.75
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "pomysłowość",
+          "symbolId": "pomyslowosc-spryt",
+          "asset": "/proby-wodzow/book/assets/widma/09-04.webp",
+          "bbox": [
+            210,
+            496.75,
+            248,
+            532.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "kultura fizyczna",
+          "symbolId": "sila-kultura-ciala",
+          "asset": "/proby-wodzow/book/assets/widma/09-05.webp",
+          "bbox": [
+            210,
+            532.0,
+            248,
+            567.25
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "ambicja pracy",
+          "symbolId": "ambicja-pracy",
+          "asset": "/proby-wodzow/book/assets/widma/09-06.webp",
+          "bbox": [
+            210,
+            567.25,
+            248,
+            602.5
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "samodzielność",
+          "symbolId": "samodzielnosc",
+          "asset": "/proby-wodzow/book/assets/widma/09-07.webp",
+          "bbox": [
+            210,
+            602.5,
+            248,
+            637.75
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "wytrzymałość na trud",
+          "symbolId": "wytrzymalosc",
+          "asset": "/proby-wodzow/book/assets/widma/09-08.webp",
+          "bbox": [
+            210,
+            637.75,
+            248,
+            673.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "title": "Budowa szybowca",
+      "pdfPage": 62,
+      "printedPage": 56,
+      "symbols": [
+        {
+          "label": "odpowiedzialność",
+          "symbolId": "odpowiedzialnosc",
+          "asset": "/proby-wodzow/book/assets/widma/10-01.webp",
+          "bbox": [
+            301,
+            435.0,
+            343,
+            470.12
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "współdziałanie",
+          "symbolId": "wspoldzialanie",
+          "asset": "/proby-wodzow/book/assets/widma/10-02.webp",
+          "bbox": [
+            301,
+            470.12,
+            343,
+            505.25
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "kult pracy",
+          "symbolId": "kult-pracy",
+          "asset": "/proby-wodzow/book/assets/widma/10-03.webp",
+          "bbox": [
+            301,
+            505.25,
+            343,
+            540.38
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "dokładność",
+          "symbolId": "celnosc",
+          "asset": "/proby-wodzow/book/assets/widma/10-04.webp",
+          "bbox": [
+            301,
+            540.38,
+            343,
+            575.5
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "wprawa",
+          "symbolId": "szybkosc-pewnosc-ruchow",
+          "asset": "/proby-wodzow/book/assets/widma/10-05.webp",
+          "bbox": [
+            301,
+            575.5,
+            343,
+            610.62
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "spryt",
+          "symbolId": "pomyslowosc-spryt",
+          "asset": "/proby-wodzow/book/assets/widma/10-06.webp",
+          "bbox": [
+            301,
+            610.62,
+            343,
+            645.75
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "wytrwałość",
+          "symbolId": "wytrwalosc",
+          "asset": "/proby-wodzow/book/assets/widma/10-07.webp",
+          "bbox": [
+            301,
+            645.75,
+            343,
+            680.88
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "pomysłowość",
+          "symbolId": "pomyslowosc-spryt",
+          "asset": "/proby-wodzow/book/assets/widma/10-08.webp",
+          "bbox": [
+            301,
+            680.88,
+            343,
+            716.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "title": "Zdobycie fortecy",
+      "pdfPage": 63,
+      "printedPage": 57,
+      "symbols": [
+        {
+          "label": "ambicja grupy",
+          "symbolId": "ambicja-pracy",
+          "asset": "/proby-wodzow/book/assets/widma/11-01.webp",
+          "bbox": [
+            212,
+            399.0,
+            252,
+            434.5
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "spryt",
+          "symbolId": "pomyslowosc-spryt",
+          "asset": "/proby-wodzow/book/assets/widma/11-02.webp",
+          "bbox": [
+            212,
+            434.5,
+            252,
+            470.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "czujność",
+          "symbolId": "bystrosc-zmyslow",
+          "asset": "/proby-wodzow/book/assets/widma/11-03.webp",
+          "bbox": [
+            212,
+            470.0,
+            252,
+            505.5
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "opanowanie ruchów",
+          "symbolId": "rownowaznosc",
+          "asset": "/proby-wodzow/book/assets/widma/11-04.webp",
+          "bbox": [
+            212,
+            505.5,
+            252,
+            541.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "karność",
+          "symbolId": "karnosc",
+          "asset": "/proby-wodzow/book/assets/widma/11-05.webp",
+          "bbox": [
+            212,
+            541.0,
+            252,
+            576.5
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "spostrzegawczość",
+          "symbolId": "spostrzegawczosc",
+          "asset": "/proby-wodzow/book/assets/widma/11-06.webp",
+          "bbox": [
+            212,
+            576.5,
+            252,
+            612.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "sprawiedliwość",
+          "symbolId": "sprawiedliwosc",
+          "asset": "/proby-wodzow/book/assets/widma/11-07.webp",
+          "bbox": [
+            212,
+            612.0,
+            252,
+            647.5
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "wnioskowanie",
+          "symbolId": "wnioskowanie",
+          "asset": "/proby-wodzow/book/assets/widma/11-08.webp",
+          "bbox": [
+            212,
+            647.5,
+            252,
+            683.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "title": "Gra świetlicowa",
+      "pdfPage": 64,
+      "printedPage": 58,
+      "symbols": [
+        {
+          "label": "siła woli",
+          "symbolId": "sila-woli",
+          "asset": "/proby-wodzow/book/assets/widma/12-01.webp",
+          "bbox": [
+            302,
+            435.0,
+            342,
+            470.4
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "opanowanie",
+          "symbolId": "panowanie",
+          "asset": "/proby-wodzow/book/assets/widma/12-02.webp",
+          "bbox": [
+            302,
+            470.4,
+            342,
+            505.8
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "skupienie uwagi",
+          "symbolId": "samodzielnosc",
+          "asset": "/proby-wodzow/book/assets/widma/12-03.webp",
+          "bbox": [
+            302,
+            505.8,
+            342,
+            541.2
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "równoważność",
+          "symbolId": "rownowaznosc",
+          "asset": "/proby-wodzow/book/assets/widma/12-04.webp",
+          "bbox": [
+            302,
+            541.2,
+            342,
+            576.6
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "zwinność",
+          "symbolId": "zwinnosc",
+          "asset": "/proby-wodzow/book/assets/widma/12-05.webp",
+          "bbox": [
+            302,
+            576.6,
+            342,
+            612.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "title": "Wywiad terenu",
+      "pdfPage": 65,
+      "printedPage": 59,
+      "symbols": [
+        {
+          "label": "spostrzegawczość",
+          "symbolId": "spostrzegawczosc",
+          "asset": "/proby-wodzow/book/assets/widma/13-01.webp",
+          "bbox": [
+            200,
+            403.0,
+            239,
+            438.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "bystrość",
+          "symbolId": "bystrosc-zmyslow",
+          "asset": "/proby-wodzow/book/assets/widma/13-02.webp",
+          "bbox": [
+            200,
+            438.0,
+            239,
+            473.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "wnioskowanie",
+          "symbolId": "wnioskowanie",
+          "asset": "/proby-wodzow/book/assets/widma/13-03.webp",
+          "bbox": [
+            200,
+            473.0,
+            239,
+            508.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "współdziałanie",
+          "symbolId": "wspoldzialanie",
+          "asset": "/proby-wodzow/book/assets/widma/13-04.webp",
+          "bbox": [
+            200,
+            508.0,
+            239,
+            543.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        },
+        {
+          "label": "odpowiedzialność",
+          "symbolId": "odpowiedzialnosc",
+          "asset": "/proby-wodzow/book/assets/widma/13-05.webp",
+          "bbox": [
+            200,
+            543.0,
+            239,
+            578.0
+          ],
+          "decision": "verified",
+          "mappingBasis": "source-caption-and-manual-glyph-check"
+        }
+      ]
+    }
+  ]
+}
