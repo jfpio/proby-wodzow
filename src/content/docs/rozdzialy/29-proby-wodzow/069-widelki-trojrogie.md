@@ -5,6 +5,7 @@ contentType: trial
 order: 69
 trialNumber: 69
 traits: ["Odwaga"]
+traitCategories: ["odwaga"]
 printedPages: [89]
 pdfPages: [95]
 status: ocr-beta

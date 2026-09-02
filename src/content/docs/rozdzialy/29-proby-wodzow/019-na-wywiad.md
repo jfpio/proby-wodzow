@@ -5,6 +5,7 @@ contentType: trial
 order: 19
 trialNumber: 19
 traits: ["Spryt", "spostrzegawczość", "wywiad", "rzetelność", "wnioskowanie", "tropienie"]
+traitCategories: ["pomyslowosc", "obserwacja", "teren", "odpowiedzialnosc"]
 printedPages: [80]
 pdfPages: [86]
 status: ocr-beta

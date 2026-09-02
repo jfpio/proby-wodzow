@@ -5,6 +5,7 @@ contentType: trial
 order: 33
 trialNumber: 33
 traits: ["Szukanie północy", "orjentowanie się w terenie", "zwinność", "ambicja", "obrona"]
+traitCategories: ["sprawnosc", "teren", "odpowiedzialnosc"]
 printedPages: [83]
 pdfPages: [89]
 status: ocr-beta

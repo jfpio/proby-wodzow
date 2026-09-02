@@ -5,6 +5,7 @@ contentType: trial
 order: 37
 trialNumber: 37
 traits: ["Znajomość ptaków", "tropienie ich życia. Znajomość drzew i przyrody martwej"]
+traitCategories: ["teren"]
 printedPages: [84]
 pdfPages: [90]
 status: ocr-beta

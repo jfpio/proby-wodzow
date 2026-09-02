@@ -5,6 +5,7 @@ contentType: trial
 order: 64
 trialNumber: 64
 traits: ["Gotowość", "opanowanie się", "szybkość decyzji", "zaradność"]
+traitCategories: ["zaradnosc", "odwaga", "samodyscyplina", "sprawnosc", "planowanie"]
 printedPages: [88]
 pdfPages: [94]
 status: ocr-beta

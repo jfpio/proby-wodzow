@@ -5,6 +5,7 @@ contentType: trial
 order: 60
 trialNumber: 60
 traits: ["Cierpliwość", "wytrzymałość na trud", "odwaga"]
+traitCategories: ["odwaga", "samodyscyplina", "sprawnosc"]
 printedPages: [88]
 pdfPages: [94]
 status: ocr-beta

@@ -5,6 +5,7 @@ contentType: trial
 order: 65
 trialNumber: 65
 traits: ["Zręczność siła mięśni"]
+traitCategories: ["sprawnosc", "zrecznosc"]
 printedPages: [89]
 pdfPages: [95]
 status: ocr-beta

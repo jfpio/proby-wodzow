@@ -5,6 +5,7 @@ contentType: trial
 order: 32
 trialNumber: 32
 traits: ["Wyrobienie fizyczne", "wywiad rzeczy nieznanej", "węzły praktycznie"]
+traitCategories: ["zaradnosc", "sprawnosc", "teren"]
 printedPages: [83]
 pdfPages: [89]
 status: ocr-beta

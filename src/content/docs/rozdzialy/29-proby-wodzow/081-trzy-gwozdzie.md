@@ -5,6 +5,7 @@ contentType: trial
 order: 81
 trialNumber: 81
 traits: ["Spryt", "siła mięśni", "siła woli"]
+traitCategories: ["pomyslowosc", "samodyscyplina", "sprawnosc"]
 printedPages: [91]
 pdfPages: [97]
 status: ocr-beta

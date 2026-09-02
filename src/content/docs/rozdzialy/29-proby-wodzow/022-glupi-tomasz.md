@@ -5,6 +5,7 @@ contentType: trial
 order: 22
 trialNumber: 22
 traits: ["Spryt", "zaradność"]
+traitCategories: ["pomyslowosc", "zaradnosc"]
 printedPages: [81]
 pdfPages: [87]
 status: ocr-beta

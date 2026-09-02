@@ -5,6 +5,7 @@ contentType: trial
 order: 6
 trialNumber: 6
 traits: ["Celność", "umiejętność gotowania", "spryt"]
+traitCategories: ["pomyslowosc", "zaradnosc", "zrecznosc"]
 printedPages: [78]
 pdfPages: [84]
 status: ocr-beta

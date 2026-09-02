@@ -5,6 +5,7 @@ contentType: trial
 order: 71
 trialNumber: 71
 traits: ["Siła mięśni", "wytrzymałość"]
+traitCategories: ["sprawnosc"]
 printedPages: [90]
 pdfPages: [96]
 status: ocr-beta

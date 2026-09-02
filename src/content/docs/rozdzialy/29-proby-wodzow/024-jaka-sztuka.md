@@ -5,6 +5,7 @@ contentType: trial
 order: 24
 trialNumber: 24
 traits: ["Pomysłowość", "siła rąk i nóg"]
+traitCategories: ["pomyslowosc", "sprawnosc"]
 printedPages: [81]
 pdfPages: [87]
 status: ocr-beta

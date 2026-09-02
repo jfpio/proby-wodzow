@@ -5,6 +5,7 @@ contentType: trial
 order: 82
 trialNumber: 82
 traits: ["Celność", "pewność ręki"]
+traitCategories: ["zrecznosc"]
 printedPages: [91]
 pdfPages: [97]
 status: ocr-beta

@@ -5,6 +5,7 @@ contentType: trial
 order: 23
 trialNumber: 23
 traits: ["Spostrzegawczość", "ocena czasu"]
+traitCategories: ["obserwacja", "planowanie"]
 printedPages: [81]
 pdfPages: [87]
 status: ocr-beta

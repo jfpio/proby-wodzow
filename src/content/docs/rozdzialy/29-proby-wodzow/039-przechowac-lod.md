@@ -5,6 +5,7 @@ contentType: trial
 order: 39
 trialNumber: 39
 traits: ["Pomysłowość", "cierpliwość"]
+traitCategories: ["pomyslowosc", "samodyscyplina"]
 printedPages: [84]
 pdfPages: [90]
 status: ocr-beta

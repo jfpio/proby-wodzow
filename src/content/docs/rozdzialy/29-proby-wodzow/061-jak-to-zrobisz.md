@@ -5,6 +5,7 @@ contentType: trial
 order: 61
 trialNumber: 61
 traits: ["Inteligencja", "pomysłowość", "dowcip"]
+traitCategories: ["pomyslowosc"]
 printedPages: [88]
 pdfPages: [94]
 status: ocr-beta

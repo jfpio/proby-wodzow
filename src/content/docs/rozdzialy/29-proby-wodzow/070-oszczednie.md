@@ -5,6 +5,7 @@ contentType: trial
 order: 70
 trialNumber: 70
 traits: ["Oszczędność", "planowanie", "roztropność"]
+traitCategories: ["planowanie"]
 printedPages: [89]
 pdfPages: [95]
 status: ocr-beta

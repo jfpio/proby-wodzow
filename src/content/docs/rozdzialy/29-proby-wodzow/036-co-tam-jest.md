@@ -5,6 +5,7 @@ contentType: trial
 order: 36
 trialNumber: 36
 traits: ["Celność", "ocena odległość", "mierzenie odległości", "zaradność", "spryt"]
+traitCategories: ["pomyslowosc", "zaradnosc", "zrecznosc", "obserwacja"]
 printedPages: [84]
 pdfPages: [90]
 status: ocr-beta

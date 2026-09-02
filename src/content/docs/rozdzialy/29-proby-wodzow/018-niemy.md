@@ -5,6 +5,7 @@ contentType: trial
 order: 18
 trialNumber: 18
 traits: []
+traitCategories: []
 printedPages: [80]
 pdfPages: [86]
 status: ocr-beta

@@ -10,7 +10,7 @@ export default defineConfig({
   integrations: [
     starlight({
       title: 'Próby wodzów',
-      description: 'Cyfrowa transkrypcja książki L. Ungeheuera „Próby wodzów” z 1935 roku.',
+      description: 'Wyszukaj i filtruj 85 prób dzielności według ćwiczonych cech.',
       favicon: '/book/favicon.png',
       customCss: ['./src/styles/book.css'],
       locales: { root: { label: 'Polski', lang: 'pl' } },
@@ -45,9 +45,15 @@ export default defineConfig({
         },
       ],
       sidebar: [
-        { label: 'Start', slug: 'index' },
-        { label: 'Spis treści', slug: 'spis-tresci' },
-        { label: 'Książka', items: [{ autogenerate: { directory: 'rozdzialy' } }] },
+        { label: 'Znajdź próbę', slug: 'index' },
+        {
+          label: 'Kontekst historyczny',
+          collapsed: true,
+          items: [
+            { label: 'Spis treści', slug: 'spis-tresci' },
+            { autogenerate: { directory: 'rozdzialy' } },
+          ],
+        },
         { label: 'O wydaniu cyfrowym', slug: 'o-wydaniu' },
       ],
     }),

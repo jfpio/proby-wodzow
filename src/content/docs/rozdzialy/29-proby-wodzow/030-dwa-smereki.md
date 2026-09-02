@@ -5,6 +5,7 @@ contentType: trial
 order: 30
 trialNumber: 30
 traits: ["Siła mięśni", "ocena odległości", "zaradność"]
+traitCategories: ["zaradnosc", "sprawnosc", "obserwacja"]
 printedPages: [82]
 pdfPages: [88]
 status: ocr-beta

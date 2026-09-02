@@ -5,6 +5,7 @@ contentType: trial
 order: 27
 trialNumber: 27
 traits: ["Siła woli", "przedsiębiorczość", "spryt"]
+traitCategories: ["pomyslowosc", "samodyscyplina", "sprawnosc", "planowanie"]
 printedPages: [82]
 pdfPages: [88]
 status: ocr-beta

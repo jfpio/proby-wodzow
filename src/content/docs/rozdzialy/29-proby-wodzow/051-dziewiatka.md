@@ -5,6 +5,7 @@ contentType: trial
 order: 51
 trialNumber: 51
 traits: ["Wytrzymałość", "opanowanie się"]
+traitCategories: ["samodyscyplina", "sprawnosc"]
 printedPages: [86]
 pdfPages: [92]
 status: ocr-beta

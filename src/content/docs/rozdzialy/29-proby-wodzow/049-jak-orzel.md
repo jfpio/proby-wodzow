@@ -5,6 +5,7 @@ contentType: trial
 order: 49
 trialNumber: 49
 traits: ["Zręczność", "pomysłowość", "wytrzymałość na trud"]
+traitCategories: ["pomyslowosc", "sprawnosc", "zrecznosc"]
 printedPages: [86]
 pdfPages: [92]
 status: ocr-beta

@@ -5,6 +5,7 @@ contentType: trial
 order: 15
 trialNumber: 15
 traits: ["Wytrzymałość na zimno"]
+traitCategories: ["sprawnosc"]
 printedPages: [79]
 pdfPages: [85]
 status: ocr-beta

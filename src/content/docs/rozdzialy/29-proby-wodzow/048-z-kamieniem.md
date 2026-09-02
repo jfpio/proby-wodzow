@@ -5,6 +5,7 @@ contentType: trial
 order: 48
 trialNumber: 48
 traits: ["Cierpliwość", "wytrzymałość na trud", "orjentowanie się"]
+traitCategories: ["samodyscyplina", "sprawnosc", "teren"]
 printedPages: [86]
 pdfPages: [92]
 status: ocr-beta

@@ -5,6 +5,7 @@ contentType: trial
 order: 54
 trialNumber: 54
 traits: ["Siła mięśni", "pomysłowość", "siła woli"]
+traitCategories: ["pomyslowosc", "samodyscyplina", "sprawnosc"]
 printedPages: [87]
 pdfPages: [93]
 status: ocr-beta

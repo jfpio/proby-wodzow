@@ -5,6 +5,7 @@ contentType: trial
 order: 45
 trialNumber: 45
 traits: ["Odwaga", "opanowanie się", "ocena odległości i czasu", "spryt", "siła mięśni"]
+traitCategories: ["pomyslowosc", "odwaga", "samodyscyplina", "sprawnosc", "obserwacja"]
 printedPages: [85]
 pdfPages: [91]
 status: ocr-beta

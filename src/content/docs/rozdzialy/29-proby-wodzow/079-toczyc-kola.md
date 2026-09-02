@@ -5,6 +5,7 @@ contentType: trial
 order: 79
 trialNumber: 79
 traits: ["Opanowanie ruchów", "podzielność uwagi", "bystrość"]
+traitCategories: ["pomyslowosc", "samodyscyplina", "zrecznosc", "obserwacja"]
 printedPages: [91]
 pdfPages: [97]
 status: ocr-beta

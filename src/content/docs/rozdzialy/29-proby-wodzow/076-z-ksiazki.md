@@ -5,6 +5,7 @@ contentType: trial
 order: 76
 trialNumber: 76
 traits: ["Bystrość", "wnioskowanie", "inteligencja"]
+traitCategories: ["pomyslowosc"]
 printedPages: [90]
 pdfPages: [96]
 status: ocr-beta

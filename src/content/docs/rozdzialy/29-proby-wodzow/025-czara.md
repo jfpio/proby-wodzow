@@ -5,6 +5,7 @@ contentType: trial
 order: 25
 trialNumber: 25
 traits: ["Zaradność", "cierpliwość", "siła woli", "pomysłowość"]
+traitCategories: ["pomyslowosc", "zaradnosc", "samodyscyplina", "sprawnosc"]
 printedPages: [81]
 pdfPages: [87]
 status: ocr-beta

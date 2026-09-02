@@ -5,6 +5,7 @@ contentType: trial
 order: 83
 trialNumber: 83
 traits: ["Zaradność", "siła mięśni"]
+traitCategories: ["zaradnosc", "sprawnosc"]
 printedPages: [92]
 pdfPages: [98]
 status: ocr-beta

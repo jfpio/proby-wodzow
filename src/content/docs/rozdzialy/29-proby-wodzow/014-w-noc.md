@@ -5,6 +5,7 @@ contentType: trial
 order: 14
 trialNumber: 14
 traits: ["Odwaga", "opanowanie się"]
+traitCategories: ["odwaga", "samodyscyplina"]
 printedPages: [79]
 pdfPages: [85]
 status: ocr-beta

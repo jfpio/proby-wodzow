@@ -5,6 +5,7 @@ contentType: trial
 order: 40
 trialNumber: 40
 traits: ["Moment obrzędowości", "pal", "zręczność", "pismo obrazkowe", "zebranie wrażeń z odbytej próby"]
+traitCategories: ["zrecznosc", "tworczosc"]
 printedPages: [84]
 pdfPages: [90]
 status: ocr-beta

@@ -5,6 +5,7 @@ contentType: trial
 order: 62
 trialNumber: 62
 traits: ["Pomysłowość", "cierpliwość"]
+traitCategories: ["pomyslowosc", "samodyscyplina"]
 printedPages: [88]
 pdfPages: [94]
 status: ocr-beta

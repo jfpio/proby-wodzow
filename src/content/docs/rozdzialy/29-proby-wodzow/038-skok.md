@@ -5,6 +5,7 @@ contentType: trial
 order: 38
 trialNumber: 38
 traits: ["Gotowość", "skok w dal", "szybka decyzja"]
+traitCategories: ["odwaga", "sprawnosc", "planowanie"]
 printedPages: [84]
 pdfPages: [90]
 status: ocr-beta

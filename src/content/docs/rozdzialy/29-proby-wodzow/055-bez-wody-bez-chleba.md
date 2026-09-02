@@ -5,6 +5,7 @@ contentType: trial
 order: 55
 trialNumber: 55
 traits: ["Siła woli", "rzetelność", "wytrzymałość na niedostatek"]
+traitCategories: ["samodyscyplina", "sprawnosc", "odpowiedzialnosc"]
 printedPages: [87]
 pdfPages: [93]
 status: ocr-beta

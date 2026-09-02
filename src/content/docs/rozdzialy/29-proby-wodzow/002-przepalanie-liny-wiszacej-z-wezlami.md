@@ -5,6 +5,7 @@ contentType: trial
 order: 2
 trialNumber: 2
 traits: ["Spryt", "cierpliwość", "pomysłowość"]
+traitCategories: ["pomyslowosc", "samodyscyplina"]
 printedPages: [77]
 pdfPages: [83]
 status: ocr-beta

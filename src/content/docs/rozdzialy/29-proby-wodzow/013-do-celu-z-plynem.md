@@ -5,6 +5,7 @@ contentType: trial
 order: 13
 trialNumber: 13
 traits: ["Celność", "zaradność", "przeprawa", "próba powonienia"]
+traitCategories: ["zaradnosc", "zrecznosc", "obserwacja"]
 printedPages: [79]
 pdfPages: [85]
 status: ocr-beta

@@ -5,6 +5,7 @@ contentType: trial
 order: 7
 trialNumber: 7
 traits: ["Siła", "równowaga"]
+traitCategories: ["sprawnosc", "zrecznosc"]
 printedPages: [78]
 pdfPages: [84]
 status: ocr-beta

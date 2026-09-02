@@ -20,6 +20,8 @@ Skan przetworzono modelem **Mistral OCR 4.1**. Zachowano surowe odpowiedzi OCR, 
 
 Słownik znaków i wszystkie zestawienia „widm” wykorzystują wycinki z oryginalnego skanu wraz z dostępnymi podpisami tekstowymi. Techniczne numery 85 prób zostały dodane tylko dla nawigacji i nie występują w oryginale.
 
+Na stronie głównej próby można filtrować według 11 kategorii redakcyjnych. Porządkują one 123 warianty i złożone określenia cech występujące w źródle, ale nie zastępują ich: zapis autora pozostaje widoczny na kafelkach, stronach prób i w indeksie JSON.
+
 ## Proweniencja pliku
 
 - Strony PDF: 108

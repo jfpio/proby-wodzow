@@ -5,6 +5,7 @@ contentType: trial
 order: 3
 trialNumber: 3
 traits: ["Rzetelność", "tropienie", "pomysłowość w sporządzaniu prymitywu", "wytrzymałość na trud", "cierpliwość"]
+traitCategories: ["pomyslowosc", "samodyscyplina", "sprawnosc", "teren", "odpowiedzialnosc"]
 printedPages: [77]
 pdfPages: [83]
 status: ocr-beta

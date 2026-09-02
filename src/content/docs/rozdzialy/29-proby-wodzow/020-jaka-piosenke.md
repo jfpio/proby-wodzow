@@ -5,6 +5,7 @@ contentType: trial
 order: 20
 trialNumber: 20
 traits: ["Muzykalność", "zręczność", "spryt"]
+traitCategories: ["pomyslowosc", "zrecznosc", "tworczosc"]
 printedPages: [80]
 pdfPages: [86]
 status: ocr-beta

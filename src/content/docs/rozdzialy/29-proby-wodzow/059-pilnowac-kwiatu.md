@@ -5,6 +5,7 @@ contentType: trial
 order: 59
 trialNumber: 59
 traits: ["Spryt", "miłowanie przyrody"]
+traitCategories: ["pomyslowosc", "teren"]
 printedPages: [88]
 pdfPages: [94]
 status: ocr-beta

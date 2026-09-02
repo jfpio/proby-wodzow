@@ -5,6 +5,7 @@ contentType: trial
 order: 77
 trialNumber: 77
 traits: ["Wytrzymałość na trud", "spryt"]
+traitCategories: ["pomyslowosc", "sprawnosc"]
 printedPages: [91]
 pdfPages: [97]
 status: ocr-beta

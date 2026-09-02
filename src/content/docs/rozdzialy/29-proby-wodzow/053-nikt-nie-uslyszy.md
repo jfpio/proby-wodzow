@@ -5,6 +5,7 @@ contentType: trial
 order: 53
 trialNumber: 53
 traits: ["Siła woli", "rzetelność"]
+traitCategories: ["samodyscyplina", "sprawnosc", "odpowiedzialnosc"]
 printedPages: [87]
 pdfPages: [93]
 status: ocr-beta

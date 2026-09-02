@@ -5,6 +5,7 @@ contentType: trial
 order: 26
 trialNumber: 26
 traits: ["Siła mięśni", "cierpliwość", "siła woli", "opanowanie się pomysłowość"]
+traitCategories: ["pomyslowosc", "samodyscyplina", "sprawnosc"]
 printedPages: [81]
 pdfPages: [87]
 status: ocr-beta

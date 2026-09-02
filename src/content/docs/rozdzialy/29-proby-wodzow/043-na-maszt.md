@@ -5,6 +5,7 @@ contentType: trial
 order: 43
 trialNumber: 43
 traits: ["Siła mięśni", "pomysłowość"]
+traitCategories: ["pomyslowosc", "sprawnosc"]
 printedPages: [85]
 pdfPages: [91]
 status: ocr-beta

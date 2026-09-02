@@ -5,6 +5,7 @@ contentType: trial
 order: 4
 trialNumber: 4
 traits: ["Wytrzymałość na gorąco", "zaradność", "siła", "wytrwałość"]
+traitCategories: ["zaradnosc", "samodyscyplina", "sprawnosc"]
 printedPages: [77]
 pdfPages: [83]
 status: ocr-beta

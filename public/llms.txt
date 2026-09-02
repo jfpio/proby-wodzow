@@ -1,11 +1,22 @@
-# Próby wodzów
+# Próby wodzów — indeks dla modeli językowych
 
-Cyfrowa transkrypcja książki L. Ungeheuera z 1935 roku.
+Cyfrowa transkrypcja książki L. Ungeheuera z 1935 roku. Głównym zastosowaniem strony jest dobieranie krótkich prób dzielności do cech, które drużynowy chce ćwiczyć.
+
+## Zalecane źródło do dopasowania
+
+- Ustrukturyzowany indeks 85 prób: https://jfpio.github.io/proby-wodzow/book/trials.json
+- Pole `traits` zachowuje określenia cech z książki, łącznie z historyczną pisownią.
+- Pole `traitCategories` zawiera współczesne kategorie redakcyjne służące wyłącznie do wyszukiwania.
+- Pole `text` zawiera pełną treść próby, a `url` prowadzi do strony czytelnej dla człowieka.
+- Obiekt `facets` na początku pliku opisuje wszystkie kategorie redakcyjne i liczbę przypisanych prób.
+
+Przy doborze najpierw dopasuj potrzeby opisanego harcerza do `traitCategories`, następnie sprawdź `traits` i `text`. Zwróć tytuł, krótkie uzasadnienie i pole `url`. Nie traktuj kategorii redakcyjnych jako słów autora. Uwzględnij wiek, warunki i współczesne zasady bezpieczeństwa; opis historyczny nie jest sam w sobie instrukcją bezpiecznego przeprowadzenia zajęć.
+
+## Pozostałe zasoby
 
 - Pełny tekst: https://jfpio.github.io/proby-wodzow/llms-full.txt
 - Markdown: https://jfpio.github.io/proby-wodzow/book/proby-wodzow.md
 - TXT: https://jfpio.github.io/proby-wodzow/book/proby-wodzow.txt
-- Indeks 85 prób: https://jfpio.github.io/proby-wodzow/book/trials.json
 - Słownik 39 znaków: https://jfpio.github.io/proby-wodzow/book/symbols.json
 - Źródło: https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0
 - Prawa: Domena Publiczna według rekordu Polony

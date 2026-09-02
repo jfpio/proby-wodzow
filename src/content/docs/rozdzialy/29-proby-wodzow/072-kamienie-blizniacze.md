@@ -5,6 +5,7 @@ contentType: trial
 order: 72
 trialNumber: 72
 traits: ["Odwaga", "spryt", "spostrzegawczość"]
+traitCategories: ["pomyslowosc", "odwaga", "obserwacja"]
 printedPages: [90]
 pdfPages: [96]
 status: ocr-beta

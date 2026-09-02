@@ -5,6 +5,7 @@ contentType: trial
 order: 10
 trialNumber: 10
 traits: ["Charakteryzacja", "tropienie", "rzetelność", "pewność siebie"]
+traitCategories: ["odwaga", "teren", "odpowiedzialnosc", "tworczosc"]
 printedPages: [79]
 pdfPages: [85]
 status: ocr-beta

@@ -10,7 +10,7 @@
     "ocr": "python3 scripts/ocr_book.py 'Próby wodzów.pdf'",
     "assets": "python3 scripts/render_assets.py",
     "content": "python3 scripts/build_content.py",
-    "test": "python3 -m unittest scripts/test_line_breaks.py",
+    "test": "python3 -m unittest discover -s scripts -p 'test_*.py'",
     "qa": "python3 scripts/qa_content.py"
   },
   "dependencies": {

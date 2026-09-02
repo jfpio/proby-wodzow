@@ -5,6 +5,7 @@ contentType: trial
 order: 57
 trialNumber: 57
 traits: ["Celność", "zaradność", "rzetelność"]
+traitCategories: ["zaradnosc", "zrecznosc", "odpowiedzialnosc"]
 printedPages: [87]
 pdfPages: [93]
 status: ocr-beta

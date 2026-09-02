@@ -5,6 +5,7 @@ contentType: trial
 order: 74
 trialNumber: 74
 traits: ["Pomysłowość", "spryt"]
+traitCategories: ["pomyslowosc"]
 printedPages: [90]
 pdfPages: [96]
 status: ocr-beta

@@ -5,6 +5,7 @@ contentType: trial
 order: 78
 trialNumber: 78
 traits: ["Odwaga", "siła woli", "orjentowanie się", "siła mięśni"]
+traitCategories: ["odwaga", "samodyscyplina", "sprawnosc", "teren"]
 printedPages: [91]
 pdfPages: [97]
 status: ocr-beta

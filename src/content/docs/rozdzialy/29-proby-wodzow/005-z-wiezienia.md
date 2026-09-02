@@ -5,6 +5,7 @@ contentType: trial
 order: 5
 trialNumber: 5
 traits: ["Siła", "zręczność", "zaradność", "spryt", "karność", "poczucie odpowiedzialności", "spostrzegawczość", "wprawa", "inteligencja"]
+traitCategories: ["pomyslowosc", "zaradnosc", "samodyscyplina", "sprawnosc", "zrecznosc", "obserwacja", "odpowiedzialnosc"]
 printedPages: [78]
 pdfPages: [84]
 status: ocr-beta

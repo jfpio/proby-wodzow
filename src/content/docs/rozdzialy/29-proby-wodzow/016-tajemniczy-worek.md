@@ -5,6 +5,7 @@ contentType: trial
 order: 16
 trialNumber: 16
 traits: ["Tajemniczość", "zaciekawienie", "zaradność", "opanowanie się przed strachem", "odwaga", "poczucie obowiązku", "rzetelność"]
+traitCategories: ["zaradnosc", "odwaga", "samodyscyplina", "obserwacja", "odpowiedzialnosc"]
 printedPages: [80]
 pdfPages: [86]
 status: ocr-beta

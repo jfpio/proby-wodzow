@@ -5,6 +5,7 @@ contentType: trial
 order: 63
 trialNumber: 63
 traits: ["Opanowanie się", "bystrość", "siła woli"]
+traitCategories: ["pomyslowosc", "samodyscyplina", "sprawnosc"]
 printedPages: [88]
 pdfPages: [94]
 status: ocr-beta

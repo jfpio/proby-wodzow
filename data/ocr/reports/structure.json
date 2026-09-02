@@ -1880,43 +1880,65 @@
       "number": 1,
       "title": "Wykrzesać ogień",
       "route": "rozdzialy/29-proby-wodzow/001-wykrzesac-ogien",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/001-wykrzesac-ogien/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/001-wykrzesac-ogien/",
       "traits": [
         "Rzetelność",
         "spryt",
         "zaradność",
         "cierpliwość"
       ],
+      "traitCategories": [
+        "pomyslowosc",
+        "zaradnosc",
+        "samodyscyplina",
+        "odpowiedzialnosc"
+      ],
+      "text": "Zamykam Cię w tej izbie na jedną godzinę. W tym kawałku drzewa wypalisz pierwszą literę swojego imienia. (Znak twego totemu, godło Twego zastępu itp.). — Zapałek, ani zapalniczek nie użyjesz. Wrócę za godzinę. Czuwaj!",
       "printedPages": [
         77
       ],
       "pdfPages": [
         83
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=83",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 2,
       "title": "Przepalanie liny wiszącej z węzłami",
       "route": "rozdzialy/29-proby-wodzow/002-przepalanie-liny-wiszacej-z-wezlami",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/002-przepalanie-liny-wiszacej-z-wezlami/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/002-przepalanie-liny-wiszacej-z-wezlami/",
       "traits": [
         "Spryt",
         "cierpliwość",
         "pomysłowość"
       ],
+      "traitCategories": [
+        "pomyslowosc",
+        "samodyscyplina"
+      ],
+      "text": "Masz tu jedną zapałkę i tę oto grubą linę, którą obciążam kamieniem i zawieszam na drzewie. Przepał tę linę w tem miejscu między temi dwoma węzełkami (których odległość od siebie 1 cm.). Liny rękoma nie dotykaj. Węzły ogniem zostawisz nietknięte. Czekam tam, pod tym wielkim dębem aż do zachodu słońca.",
       "printedPages": [
         77
       ],
       "pdfPages": [
         83
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=83",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 3,
       "title": "Szukanie źródła",
       "route": "rozdzialy/29-proby-wodzow/003-szukanie-zrodla",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/003-szukanie-zrodla/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/003-szukanie-zrodla/",
       "traits": [
         "Rzetelność",
         "tropienie",
@@ -1924,38 +1946,60 @@
         "wytrzymałość na trud",
         "cierpliwość"
       ],
+      "traitCategories": [
+        "pomyslowosc",
+        "samodyscyplina",
+        "sprawnosc",
+        "teren",
+        "odpowiedzialnosc"
+      ],
+      "text": "Masz przy sobie jakieś naczynie? — nie? to nic. Odszukaj źródło tego strumyka, i przynieś do tamtej groty ze źródła tego wody sześć garści. Czekam — do zobaczenia!",
       "printedPages": [
         77
       ],
       "pdfPages": [
         83
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=83",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 4,
       "title": "Łamanie podkowy",
       "route": "rozdzialy/29-proby-wodzow/004-lamanie-podkowy",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/004-lamanie-podkowy/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/004-lamanie-podkowy/",
       "traits": [
         "Wytrzymałość na gorąco",
         "zaradność",
         "siła",
         "wytrwałość"
       ],
+      "traitCategories": [
+        "zaradnosc",
+        "samodyscyplina",
+        "sprawnosc"
+      ],
+      "text": "Tę oto podkowę złamiesz, a każdą z tych części wyprostujesz. Co? ognia? owszem możesz używać. Czekam na Cię u Twego zastępu, który tam opodal harce wyprawia, tam przy potoku.",
       "printedPages": [
         77
       ],
       "pdfPages": [
         83
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=83",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 5,
       "title": "Z więzienia",
       "route": "rozdzialy/29-proby-wodzow/005-z-wiezienia",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/005-z-wiezienia/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/005-z-wiezienia/",
       "traits": [
         "Siła",
         "zręczność",
@@ -1967,110 +2011,175 @@
         "wprawa",
         "inteligencja"
       ],
+      "traitCategories": [
+        "pomyslowosc",
+        "zaradnosc",
+        "samodyscyplina",
+        "sprawnosc",
+        "zrecznosc",
+        "obserwacja",
+        "odpowiedzialnosc"
+      ],
+      "text": "Harcerz z zastępu np. Żbików porwany, związany i wniesiony do izby drużyny (położonej na parterze) — przez inny zastęp Wilków — i zamknięty.\n\nPod drzwiami wsuwa harcmistrz kartkę z napisem: Bądź u mnie za godzinę, jesteś mi potrzebny, baczność, bo wilki czyhają. Narzędzia znajdziesz. Czuwaj!",
       "printedPages": [
         78
       ],
       "pdfPages": [
         84
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=84",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 6,
       "title": "Ustrzelone naczynie",
       "route": "rozdzialy/29-proby-wodzow/006-ustrzelone-naczynie",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/006-ustrzelone-naczynie/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/006-ustrzelone-naczynie/",
       "traits": [
         "Celność",
         "umiejętność gotowania",
         "spryt"
       ],
+      "traitCategories": [
+        "pomyslowosc",
+        "zaradnosc",
+        "zrecznosc"
+      ],
+      "text": "Jesteś głodny?\n\n— Na tej gałęzi nad potokiem wisi moja menażka, o tu o 3 kroki od ciebie — nie dostaniesz? Weź ten karabinek i naboje, zestrzeł ją i ugotuj śniadanie, reszta w moim plecaku.",
       "printedPages": [
         78
       ],
       "pdfPages": [
         84
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=84",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 7,
       "title": "Złaz z góry z kamieniem",
       "route": "rozdzialy/29-proby-wodzow/007-zlaz-z-gory-z-kamieniem",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/007-zlaz-z-gory-z-kamieniem/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/007-zlaz-z-gory-z-kamieniem/",
       "traits": [
         "Siła",
         "równowaga"
       ],
+      "traitCategories": [
+        "sprawnosc",
+        "zrecznosc"
+      ],
+      "text": "Kamień ten znacznie cięższy (a droga trudniejsza, niż przypuszczasz) leży Ci na karku, zejdź z nim z tej góry nie tknąwszy go rękoma. Nie lekceważ, bo kamień jest ciężki a droga trudna.",
       "printedPages": [
         78
       ],
       "pdfPages": [
         84
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=84",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 8,
       "title": "Cień krąży",
       "route": "rozdzialy/29-proby-wodzow/008-cien-krazy",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/008-cien-krazy/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/008-cien-krazy/",
       "traits": [
         "Dokładność",
         "technika",
         "orjentacja czasu",
         "spryt"
       ],
+      "traitCategories": [
+        "pomyslowosc",
+        "zaradnosc",
+        "obserwacja",
+        "teren",
+        "planowanie"
+      ],
+      "text": "Pamiętasz drogę, którą uszedłeś? — oto mapa naszych okolic. Punktualnie za godzinę i minut 30 zgłoś się do mnie to powiem, co masz czynić dalej! — Bez zegarka — słońce wystarczy!",
       "printedPages": [
         78
       ],
       "pdfPages": [
         84
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=84",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 9,
       "title": "Rozbity garnek",
       "route": "rozdzialy/29-proby-wodzow/009-rozbity-garnek",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/009-rozbity-garnek/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/009-rozbity-garnek/",
       "traits": [
         "Zaradność",
         "tajemniczość",
         "cierpliwość"
       ],
+      "traitCategories": [
+        "zaradnosc",
+        "samodyscyplina"
+      ],
+      "text": "Ostrzegam: tu wody niema wkoło, wyjm z tego worka czerepy starego garnka. Napraw garnek i przechowaj w nim tę wodę z mojej manierki do jutra, przybory znajdziesz we worku. Radź prędko, bo czas nam na dalszą drogę.\n\n(W worku: gliniany garnek rozbity na 2—3 części, drut, obcęgi, młotek.)",
       "printedPages": [
         78
       ],
       "pdfPages": [
         84
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=84",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 10,
       "title": "Niepoznany",
       "route": "rozdzialy/29-proby-wodzow/010-niepoznany",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/010-niepoznany/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/010-niepoznany/",
       "traits": [
         "Charakteryzacja",
         "tropienie",
         "rzetelność",
         "pewność siebie"
       ],
+      "traitCategories": [
+        "odwaga",
+        "teren",
+        "odpowiedzialnosc",
+        "tworczosc"
+      ],
+      "text": "W stroju jakim chcesz, nie poznany przez drużynowego (zastępowego, ojca, matkę, brata itp.) zamienisz z nim conajmniej 3 zdania na ciekawy temat, masz 3 godziny czasu.",
       "printedPages": [
         79
       ],
       "pdfPages": [
         85
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=85",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 11,
       "title": "Na zarobek",
       "route": "rozdzialy/29-proby-wodzow/011-na-zarobek",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/011-na-zarobek/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/011-na-zarobek/",
       "traits": [
         "Zarobkowanie",
         "uczciwość",
@@ -2078,89 +2187,136 @@
         "ofiarność",
         "Stanica Harc. dobro sprawy"
       ],
+      "traitCategories": [
+        "zaradnosc",
+        "odpowiedzialnosc"
+      ],
+      "text": "Idź i zarób godziwie w przeciągu 6 godzin 50 gr. — dobrze, a teraz złóż je na Stanicę Harcerską we Lwowie (lub inny cel).",
       "printedPages": [
         79
       ],
       "pdfPages": [
         85
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=85",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 12,
       "title": "Gaz",
       "route": "rozdzialy/29-proby-wodzow/012-gaz",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/012-gaz/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/012-gaz/",
       "traits": [
         "Obrona przeciwgazowa",
         "ocena objętości",
         "odwaga"
       ],
+      "traitCategories": [
+        "zaradnosc",
+        "odwaga",
+        "obserwacja",
+        "odpowiedzialnosc"
+      ],
+      "text": "W piwnicy tej jest gaz, który wcale zdrowiu nie służy, a łzy wyciska. Idź i oblicz, ile ton węgla zmieści ta piwnica. Oto maska.",
       "printedPages": [
         79
       ],
       "pdfPages": [
         85
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=85",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 13,
       "title": "Do celu z płynem",
       "route": "rozdzialy/29-proby-wodzow/013-do-celu-z-plynem",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/013-do-celu-z-plynem/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/013-do-celu-z-plynem/",
       "traits": [
         "Celność",
         "zaradność",
         "przeprawa",
         "próba powonienia"
       ],
+      "traitCategories": [
+        "zaradnosc",
+        "zrecznosc",
+        "obserwacja"
+      ],
+      "text": "Po drugiej stronie potoku, w odległości 25 kroków od nas postawiłem flaszkę z płynem. Otwórz tę flaszkę stojąc tutaj, a potem nie zamoczywszy stóp zbadaj co za płyn w niej się znajdował.",
       "printedPages": [
         79
       ],
       "pdfPages": [
         85
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=85",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 14,
       "title": "W noc",
       "route": "rozdzialy/29-proby-wodzow/014-w-noc",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/014-w-noc/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/014-w-noc/",
       "traits": [
         "Odwaga",
         "opanowanie się"
       ],
+      "traitCategories": [
+        "odwaga",
+        "samodyscyplina"
+      ],
+      "text": "Tam gdzie się drogi krzyżują stoi samotna olcha. Pod olchą tą leży kamień, a pod nim znak jakiś albo list. Idź tam o północy i zrób jak każe znak. (Treść listu jest drugorzędna, może być jakieś hasło życiowe).",
       "printedPages": [
         79
       ],
       "pdfPages": [
         85
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=85",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 15,
       "title": "Kawał lodu",
       "route": "rozdzialy/29-proby-wodzow/015-kawal-lodu",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/015-kawal-lodu/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/015-kawal-lodu/",
       "traits": [
         "Wytrzymałość na zimno"
       ],
+      "traitCategories": [
+        "sprawnosc"
+      ],
+      "text": "Ten oto kawałek lodu kładę ci na dłoń. Wytrzymaj tak długo, aż lód się stopi.\n\nMożesz przełożyć na drugą dłoń.",
       "printedPages": [
         79
       ],
       "pdfPages": [
         85
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=85",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 16,
       "title": "Tajemniczy worek",
       "route": "rozdzialy/29-proby-wodzow/016-tajemniczy-worek",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/016-tajemniczy-worek/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/016-tajemniczy-worek/",
       "traits": [
         "Tajemniczość",
         "zaciekawienie",
@@ -2170,49 +2326,75 @@
         "poczucie obowiązku",
         "rzetelność"
       ],
+      "traitCategories": [
+        "zaradnosc",
+        "odwaga",
+        "samodyscyplina",
+        "obserwacja",
+        "odpowiedzialnosc"
+      ],
+      "text": "Znasz ten strumyk przy grotach?\n\n— Gdy północ nadejdzie usiądziesz nad nim i worek, który Ci daję rozwiążesz. Jest tam wszystko co potrzebne, aby nam, którzy nad ranem przyjdziemy urządzić biesiadę. Garnek, uprzedzam, dziurawy. Herbata ma być gorąca.\n\n(W worku: dziurawy garnek, 3 gwoździe, obcegi, kawał blachy, herbata, cukier, chleb, ser, jaja itp.)",
       "printedPages": [
         80
       ],
       "pdfPages": [
         86
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=86",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 17,
       "title": "Na dalsze czuwanie",
       "route": "rozdzialy/29-proby-wodzow/017-na-dalsze-czuwanie",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/017-na-dalsze-czuwanie/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/017-na-dalsze-czuwanie/",
       "traits": [
         "Wprawa"
       ],
+      "traitCategories": [
+        "zaradnosc"
+      ],
+      "text": "Idzie noc...\n\nStać będziesz na czacie obozu naszego zastępu. Niebo czyste gwiazdziste, niech ci czas mierzy.\n\nZbudzisz mnie na dalsze czuwanie.",
       "printedPages": [
         80
       ],
       "pdfPages": [
         86
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=86",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 18,
       "title": "Niemy",
       "route": "rozdzialy/29-proby-wodzow/018-niemy",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/018-niemy/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/018-niemy/",
       "traits": [],
+      "traitCategories": [],
+      "text": "Taśmą zamykam Ci usta. Zastęp Twój jest blisko. On tylko może Cię z taśmy uwolnić. Zwabić go może tylko głos sztuką dobyty, nie pomogą wołania. Weź odemnie ten nóż i polano! Sztuką dobądź głos, sztuką znak!",
       "printedPages": [
         80
       ],
       "pdfPages": [
         86
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=86",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 19,
       "title": "Na wywiad",
       "route": "rozdzialy/29-proby-wodzow/019-na-wywiad",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/019-na-wywiad/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/019-na-wywiad/",
       "traits": [
         "Spryt",
         "spostrzegawczość",
@@ -2221,216 +2403,334 @@
         "wnioskowanie",
         "tropienie"
       ],
+      "traitCategories": [
+        "pomyslowosc",
+        "obserwacja",
+        "teren",
+        "odpowiedzialnosc"
+      ],
+      "text": "Idź na miasto i znajdź człowieka rudego. Dowiedz się o nim:\n\n1) ile ma lat\n2) czy jest żonaty\n3) jaki jego zawód\n4) Co zamierza dzisiaj robić\n5) gdzie mieszka.\n\n— odpowiedź za 3 godziny.",
       "printedPages": [
         80
       ],
       "pdfPages": [
         86
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=86",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 20,
       "title": "Jaką piosenkę",
       "route": "rozdzialy/29-proby-wodzow/020-jaka-piosenke",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/020-jaka-piosenke/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/020-jaka-piosenke/",
       "traits": [
         "Muzykalność",
         "zręczność",
         "spryt"
       ],
+      "traitCategories": [
+        "pomyslowosc",
+        "zrecznosc",
+        "tworczosc"
+      ],
+      "text": "Zagraj mi piosenkę, którą najczęściej śpiewasz. Nie masz na czem? Na czemkolwiek, zrób sam instrument, flet, cymbały, co chcesz, ale zagraj.",
       "printedPages": [
         80
       ],
       "pdfPages": [
         86
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=86",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 21,
       "title": "Łowy",
       "route": "rozdzialy/29-proby-wodzow/021-lowy",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/021-lowy/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/021-lowy/",
       "traits": [
         "Tropienie",
         "spryt",
         "pomysłowość"
       ],
+      "traitCategories": [
+        "pomyslowosc",
+        "teren"
+      ],
+      "text": "Zrób zdjęcie swego drużynowego (fotografja, szkic, karykatura) ale tak, aby tego nie zauważył.",
       "printedPages": [
         81
       ],
       "pdfPages": [
         87
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=87",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 22,
       "title": "Głupi Tomasz",
       "route": "rozdzialy/29-proby-wodzow/022-glupi-tomasz",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/022-glupi-tomasz/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/022-glupi-tomasz/",
       "traits": [
         "Spryt",
         "zaradność"
       ],
+      "traitCategories": [
+        "pomyslowosc",
+        "zaradnosc"
+      ],
+      "text": "...a teraz uwolnij się z tych więzów i powiedz jakim Ci węzłem ręce skrępowałem.",
       "printedPages": [
         81
       ],
       "pdfPages": [
         87
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=87",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 23,
       "title": "Omyłka",
       "route": "rozdzialy/29-proby-wodzow/023-omylka",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/023-omylka/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/023-omylka/",
       "traits": [
         "Spostrzegawczość",
         "ocena czasu"
       ],
+      "traitCategories": [
+        "obserwacja",
+        "planowanie"
+      ],
+      "text": "Na tej kartce gazety jest omyłka druku. Znajdź ją i podaj w minutach jak długo szukałeś. — Naturalnie bez zegarka. — Zaczynamy.",
       "printedPages": [
         81
       ],
       "pdfPages": [
         87
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=87",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 24,
       "title": "Jaką sztuką?",
       "route": "rozdzialy/29-proby-wodzow/024-jaka-sztuka",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/024-jaka-sztuka/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/024-jaka-sztuka/",
       "traits": [
         "Pomysłowość",
         "siła rąk i nóg"
       ],
+      "traitCategories": [
+        "pomyslowosc",
+        "sprawnosc"
+      ],
+      "text": "Masz tu oto linę 25 metrową. Po ziemi chodzić nie wolno. Z gałęzi na gałąź też nie, tylko po linie. Z tego oto drzewa przedostaniesz się na to trzecie.\n\nJaką to zrobisz sztuką? — Zobaczę!\n\nOdstęp tych drzew najwyżej 2 metry.",
       "printedPages": [
         81
       ],
       "pdfPages": [
         87
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=87",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 25,
       "title": "Czara",
       "route": "rozdzialy/29-proby-wodzow/025-czara",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/025-czara/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/025-czara/",
       "traits": [
         "Zaradność",
         "cierpliwość",
         "siła woli",
         "pomysłowość"
       ],
+      "traitCategories": [
+        "pomyslowosc",
+        "zaradnosc",
+        "samodyscyplina",
+        "sprawnosc"
+      ],
+      "text": "Z tej bryły gliny zrobisz, trwałą czarkę, by z niej gościć swoją gromadę w noc twego czuwania.",
       "printedPages": [
         81
       ],
       "pdfPages": [
         87
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=87",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 26,
       "title": "Pod ziemię",
       "route": "rozdzialy/29-proby-wodzow/026-pod-ziemie",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/026-pod-ziemie/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/026-pod-ziemie/",
       "traits": [
         "Siła mięśni",
         "cierpliwość",
         "siła woli",
         "opanowanie się pomysłowość"
       ],
+      "traitCategories": [
+        "pomyslowosc",
+        "samodyscyplina",
+        "sprawnosc"
+      ],
+      "text": "Na polankę, której szkic Ci daję, przyjdę punktualnie o 3 pop. wraz z Twoim zastępowym, który w ciągu jednej minuty zechce cię znaleźć. Zadanie twoje: o godz. 3'01 zwabisz głosem zastępowego w twoją stronę na odległość mniejszą niż 20 kroków. Masz 3 godz. czasu, łopatkę i siekierkę — żegnaj.",
       "printedPages": [
         81
       ],
       "pdfPages": [
         87
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=87",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 27,
       "title": "Przeszkodzić w zbiórce",
       "route": "rozdzialy/29-proby-wodzow/027-przeszkodzic-w-zbiorce",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/027-przeszkodzic-w-zbiorce/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/027-przeszkodzic-w-zbiorce/",
       "traits": [
         "Siła woli",
         "przedsiębiorczość",
         "spryt"
       ],
+      "traitCategories": [
+        "pomyslowosc",
+        "samodyscyplina",
+        "sprawnosc",
+        "planowanie"
+      ],
+      "text": "Dziś wieczorem o godz. 6 ma mieć zbiórkę zastęp Zubrów twojej drużyny. Nie robiąc żadnemu z Zubrów najmniejszej krzywdy, postarasz się, aby zbiórka miała zupełnie inny program, aniżeli pierwotnie zamierzono.",
       "printedPages": [
         82
       ],
       "pdfPages": [
         88
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=88",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 28,
       "title": "Kot",
       "route": "rozdzialy/29-proby-wodzow/028-kot",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/028-kot/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/028-kot/",
       "traits": [
         "Tropienie",
         "szybkość",
         "bystrość"
       ],
+      "traitCategories": [
+        "pomyslowosc",
+        "sprawnosc",
+        "teren"
+      ],
+      "text": "Czy masz w domu kota? nie? — to tem lepiej, bo jest mi właśnie potrzebny kot na krótką chwilę. Przynieś mi skąd chcesz kota, nie robiąc mu żadnej krzywdy.\n\nPrzyniosłeś! No zuch z ciebie, a teraz uważaj, bo puszczam go na wolność, a ty prędko narysuj mi szkic drogi jaką on teraz przebywa, zdążając do domu.",
       "printedPages": [
         82
       ],
       "pdfPages": [
         88
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=88",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 29,
       "title": "Uschnięte konary",
       "route": "rozdzialy/29-proby-wodzow/029-uschniete-konary",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/029-uschniete-konary/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/029-uschniete-konary/",
       "traits": [
         "Samowystarczalność. Zaradność",
         "pewność ręki",
         "celność"
       ],
+      "traitCategories": [
+        "zaradnosc",
+        "zrecznosc"
+      ],
+      "text": "Na północ stąd znajdziesz starą sosnę. Prowadź do niej. — Tak to ona. Widzisz te dolne konary uschnięte? — rozbij pod nią swój biwak. Drew na ogień i wszystko inne mieć pędziesz z tych starych konarów, ale pnia się tknąć nie wolno. Lina ta jest całkiem mocna, a ma około 20 metrów.",
       "printedPages": [
         82
       ],
       "pdfPages": [
         88
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=88",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 30,
       "title": "Dwa smereki",
       "route": "rozdzialy/29-proby-wodzow/030-dwa-smereki",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/030-dwa-smereki/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/030-dwa-smereki/",
       "traits": [
         "Siła mięśni",
         "ocena odległości",
         "zaradność"
       ],
+      "traitCategories": [
+        "zaradnosc",
+        "sprawnosc",
+        "obserwacja"
+      ],
+      "text": "Patrz: po obydwu stronach tej rozpadliny rosną dwa smereki prawie rówieśniki. — Jak sądzisz ile mają lat? — Rosną od siebie nie więcej jak trzy kroki.\n\nZ jednego na drugi dostaniesz się tylko tą liną.",
       "printedPages": [
         82
       ],
       "pdfPages": [
         88
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=88",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 31,
       "title": "Zbiegowisko",
       "route": "rozdzialy/29-proby-wodzow/031-zbiegowisko",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/031-zbiegowisko/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/031-zbiegowisko/",
       "traits": [
         "Inicjatywa",
         "pomysłowość",
@@ -2438,37 +2738,59 @@
         "wiara we własne siły",
         "siła woli"
       ],
+      "traitCategories": [
+        "pomyslowosc",
+        "odwaga",
+        "samodyscyplina",
+        "sprawnosc",
+        "planowanie"
+      ],
+      "text": "Zrób coś takiego, coby całą drużynę ściągnęło do świetlicy albo w inne miejsce. Tam zaś urządź coś takiego, aby drużyna tego nie pożałowała.",
       "printedPages": [
         82
       ],
       "pdfPages": [
         88
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=88",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 32,
       "title": "Po linie",
       "route": "rozdzialy/29-proby-wodzow/032-po-linie",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/032-po-linie/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/032-po-linie/",
       "traits": [
         "Wyrobienie fizyczne",
         "wywiad rzeczy nieznanej",
         "węzły praktycznie"
       ],
+      "traitCategories": [
+        "zaradnosc",
+        "sprawnosc",
+        "teren"
+      ],
+      "text": "Do tego parowu prowadzi stąd tylko jedna droga po linie w dół. Przeszukaj dokładnie dno parowu i donieś mi zaraz o tem. Oto masz kawałek chleba, cukier i herbatę. Woda w dole.",
       "printedPages": [
         83
       ],
       "pdfPages": [
         89
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=89",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 33,
       "title": "Obrona ogniska",
       "route": "rozdzialy/29-proby-wodzow/033-obrona-ogniska",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/033-obrona-ogniska/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/033-obrona-ogniska/",
       "traits": [
         "Szukanie północy",
         "orjentowanie się w terenie",
@@ -2476,56 +2798,86 @@
         "ambicja",
         "obrona"
       ],
+      "traitCategories": [
+        "sprawnosc",
+        "teren",
+        "odpowiedzialnosc"
+      ],
+      "text": "Znasz to złamane drzewo przy drodze do Borek? na północ od tego drzewa jest polanka. Śnieg tam duży po kolana. Na polanie tej rozpal o godzinie trzeciej ognisko i utrzymaj je aż do mojego tam przybycia. Będę o 3.15. Ukryci wrogowie zechcą je zagasić. Obroń.",
       "printedPages": [
         83
       ],
       "pdfPages": [
         89
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=89",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 34,
       "title": "Wywiad drużyny",
       "route": "rozdzialy/29-proby-wodzow/034-wywiad-druzyny",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/034-wywiad-druzyny/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/034-wywiad-druzyny/",
       "traits": [
         "Spryt",
         "wnioskowanie",
         "inteligencja",
         "tropienie"
       ],
+      "traitCategories": [
+        "pomyslowosc",
+        "teren"
+      ],
+      "text": "Dowiesz się sprytnie o zastępie „Orłów” sąsiedniej drużyny: kiedy Orły mają zbiórki,  \ngdzie,  \nco się na ostatniej zbiórce działo,  \nco chcą robić na następnej zbiórce,  \nilu ich jest w zastępie,  \njaką ma o nich opinję drużynowy,  \nczy mają umówione pismo (alfabet, szyfr),  \njak wygląda ich plan alarmowy,  \njaki mają inwentarz,  \nczy mają i co mają w swoim kąciku w izbie drużyny.  \nNa to wszystko daję Ci czasu 3 dni.",
       "printedPages": [
         83
       ],
       "pdfPages": [
         89
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=89",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 35,
       "title": "Po linie w przepaść",
       "route": "rozdzialy/29-proby-wodzow/035-po-linie-w-przepasc",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/035-po-linie-w-przepasc/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/035-po-linie-w-przepasc/",
       "traits": [
         "Opanowanie ruchów ciała",
         "siła mięśni",
         "zimna krew"
       ],
+      "traitCategories": [
+        "odwaga",
+        "samodyscyplina",
+        "sprawnosc",
+        "zrecznosc"
+      ],
+      "text": "Widzisz tę oto gałąź na tym buku — o ta w wysokości 5 mtr. nad ziemią. Pod tym drzewem stawiam pełną menażkę wody. Weź tę linę i wykonaj co ci polecam. Wodę tę wydostań natychmiast na tę wysokość, nie wylewając nic z menażki, a następnie sprowadź tę wodę na dół, trzymając stale menażkę przy sobie. Kto zuch. ten wykona!",
       "printedPages": [
         83
       ],
       "pdfPages": [
         89
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=89",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 36,
       "title": "Co tam jest?",
       "route": "rozdzialy/29-proby-wodzow/036-co-tam-jest",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/036-co-tam-jest/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/036-co-tam-jest/",
       "traits": [
         "Celność",
         "ocena odległość",
@@ -2533,71 +2885,109 @@
         "zaradność",
         "spryt"
       ],
+      "traitCategories": [
+        "pomyslowosc",
+        "zaradnosc",
+        "zrecznosc",
+        "obserwacja"
+      ],
+      "text": "Jaka jest dokładna odległość od ciebie do tego starego czerepu, co tam po drugiej stronie potoku stoi. — Mówisz, że 7 kroków, no a ile metrów? sprawdź to dokładnie, a potem, nie przechodząc rzeki, dowiedz się jaka substancja się w tym czerepie znajduje. Oto lina 15 metrowa.",
       "printedPages": [
         84
       ],
       "pdfPages": [
         90
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=90",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 37,
       "title": "Ptaki, drzewa, kamienie",
       "route": "rozdzialy/29-proby-wodzow/037-ptaki-drzewa-kamienie",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/037-ptaki-drzewa-kamienie/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/037-ptaki-drzewa-kamienie/",
       "traits": [
         "Znajomość ptaków",
         "tropienie ich życia. Znajomość drzew i przyrody martwej"
       ],
+      "traitCategories": [
+        "teren"
+      ],
+      "text": "Na pół dnia pójdziesz ze mną. Pójdziemy w las.\n\nTrzy ptaki poznasz — opiszesz.\n\nTrzy drzewa poznasz — z każdego drzewa liść, korę i żywicy bryłkę.\n\nTrzy różne kamienie poznasz — rozbijesz i opiszesz.",
       "printedPages": [
         84
       ],
       "pdfPages": [
         90
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=90",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 38,
       "title": "Skok",
       "route": "rozdzialy/29-proby-wodzow/038-skok",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/038-skok/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/038-skok/",
       "traits": [
         "Gotowość",
         "skok w dal",
         "szybka decyzja"
       ],
+      "traitCategories": [
+        "odwaga",
+        "sprawnosc",
+        "planowanie"
+      ],
+      "text": "Masz oznakę sportową?\n\nTrzy metry skoczysz?\n\nTen potok jest właśnie trzy metry szeroki. — Skacz!",
       "printedPages": [
         84
       ],
       "pdfPages": [
         90
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=90",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 39,
       "title": "Przechować lód",
       "route": "rozdzialy/29-proby-wodzow/039-przechowac-lod",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/039-przechowac-lod/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/039-przechowac-lod/",
       "traits": [
         "Pomysłowość",
         "cierpliwość"
       ],
+      "traitCategories": [
+        "pomyslowosc",
+        "samodyscyplina"
+      ],
+      "text": "Jutro punktualnie o godz. 12 w południe otrzymasz odemnie na górze kota 435 na północny zachód od miasta kawałek lodu. Zrób tak, nie schodząc z góry, — abym o godz. 6 wieczorem otrzymał od Ciebie resztę lodu. Czekać tam będzie cały Twój zastęp. Czuwaj!",
       "printedPages": [
         84
       ],
       "pdfPages": [
         90
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=90",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 40,
       "title": "Żelazo pali",
       "route": "rozdzialy/29-proby-wodzow/040-zelazo-pali",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/040-zelazo-pali/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/040-zelazo-pali/",
       "traits": [
         "Moment obrzędowości",
         "pal",
@@ -2605,89 +2995,135 @@
         "pismo obrazkowe",
         "zebranie wrażeń z odbytej próby"
       ],
+      "traitCategories": [
+        "zrecznosc",
+        "tworczosc"
+      ],
+      "text": "Na tym oto palu narysuj żarzącem żelazem dzieje tej próby.",
       "printedPages": [
         84
       ],
       "pdfPages": [
         90
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=90",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 41,
       "title": "O dokument",
       "route": "rozdzialy/29-proby-wodzow/041-o-dokument",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/041-o-dokument/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/041-o-dokument/",
       "traits": [
         "Spryt",
         "pomysłowość"
       ],
+      "traitCategories": [
+        "pomyslowosc"
+      ],
+      "text": "W Komendzie Hufca znajduje się cenny dokument który musisz wydostać. List ten jest pisany przezemnie do Komendanta hufca dnia 7 marca b. roku.",
       "printedPages": [
         85
       ],
       "pdfPages": [
         91
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=91",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 42,
       "title": "Własnym przemysłem",
       "route": "rozdzialy/29-proby-wodzow/042-wlasnym-przemyslem",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/042-wlasnym-przemyslem/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/042-wlasnym-przemyslem/",
       "traits": [
         "Pomysłowość",
         "poczucie piękna",
         "celność"
       ],
+      "traitCategories": [
+        "pomyslowosc",
+        "zrecznosc",
+        "tworczosc"
+      ],
+      "text": "Zrób własnym przemysłem dla kogoś Tobie najdroższego coś bardzo ładnego i pożytecznego.\n\nSprawę zdasz i przedmiot pokażesz w ostatnią noc czuwania.",
       "printedPages": [
         85
       ],
       "pdfPages": [
         91
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=91",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 43,
       "title": "Na maszt",
       "route": "rozdzialy/29-proby-wodzow/043-na-maszt",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/043-na-maszt/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/043-na-maszt/",
       "traits": [
         "Siła mięśni",
         "pomysłowość"
       ],
+      "traitCategories": [
+        "pomyslowosc",
+        "sprawnosc"
+      ],
+      "text": "W przeciągu 5 minut wspinaj się na ten maszt do wysokości bocianego gniazda.\n\nLiną możesz się posługiwać.",
       "printedPages": [
         85
       ],
       "pdfPages": [
         91
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=91",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 44,
       "title": "Przeciąć linę",
       "route": "rozdzialy/29-proby-wodzow/044-przeciac-line",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/044-przeciac-line/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/044-przeciac-line/",
       "traits": [
         "Pomysłowość",
         "cierpliwość",
         "siła woli"
       ],
+      "traitCategories": [
+        "pomyslowosc",
+        "samodyscyplina",
+        "sprawnosc"
+      ],
+      "text": "Bez użycia ostrych narzędzi przetniesz tę linę na dwie części w przeciągu 5 minut.",
       "printedPages": [
         85
       ],
       "pdfPages": [
         91
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=91",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 45,
       "title": "Bieg w beczce",
       "route": "rozdzialy/29-proby-wodzow/045-bieg-w-beczce",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/045-bieg-w-beczce/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/045-bieg-w-beczce/",
       "traits": [
         "Odwaga",
         "opanowanie się",
@@ -2695,122 +3131,188 @@
         "spryt",
         "siła mięśni"
       ],
+      "traitCategories": [
+        "pomyslowosc",
+        "odwaga",
+        "samodyscyplina",
+        "sprawnosc",
+        "obserwacja"
+      ],
+      "text": "Przebiegniesz tocząc się w tej oto dużej beczce 25 metrów. Za chwilę daję znak.",
       "printedPages": [
         85
       ],
       "pdfPages": [
         91
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=91",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 46,
       "title": "W sienniku",
       "route": "rozdzialy/29-proby-wodzow/046-w-sienniku",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/046-w-sienniku/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/046-w-sienniku/",
       "traits": [
         "Zręczność",
         "cierpliwość"
       ],
+      "traitCategories": [
+        "samodyscyplina",
+        "zrecznosc"
+      ],
+      "text": "Weź ze sobą swoje ubranie skautowe.\n\nTu oto jest Twój własny siennik obozowy.\n\nWejdź do niego, o tak. Zaszywam Cię w nim na przeciąg 15 minut. Za kwadrans staniesz przedemną w swoim mundurze skautowym.",
       "printedPages": [
         85
       ],
       "pdfPages": [
         91
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=91",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 47,
       "title": "Tajemnicze ognisko",
       "route": "rozdzialy/29-proby-wodzow/047-tajemnicze-ognisko",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/047-tajemnicze-ognisko/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/047-tajemnicze-ognisko/",
       "traits": [
         "Pomysłowość"
       ],
+      "traitCategories": [
+        "pomyslowosc"
+      ],
+      "text": "Tu na tej pięknej polanie rozpalisz ognisko ale tak, aby potem nikt nie poznał, że tu byłeś i ogień paliłeś.",
       "printedPages": [
         86
       ],
       "pdfPages": [
         92
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=92",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 48,
       "title": "Z kamieniem",
       "route": "rozdzialy/29-proby-wodzow/048-z-kamieniem",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/048-z-kamieniem/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/048-z-kamieniem/",
       "traits": [
         "Cierpliwość",
         "wytrzymałość na trud",
         "orjentowanie się"
       ],
+      "traitCategories": [
+        "samodyscyplina",
+        "sprawnosc",
+        "teren"
+      ],
+      "text": "Wejdź do tego siennika. Zapinam go. Powstań w nim. Weź teraz odemnie ten oto pal, zanieś tam pod skałę, nie więcej stąd jak 100 kroków. Pal ten wbij w ziemię pod skałą i czekaj dalszych rozkazów.",
       "printedPages": [
         86
       ],
       "pdfPages": [
         92
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=92",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 49,
       "title": "Jak orzeł",
       "route": "rozdzialy/29-proby-wodzow/049-jak-orzel",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/049-jak-orzel/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/049-jak-orzel/",
       "traits": [
         "Zręczność",
         "pomysłowość",
         "wytrzymałość na trud"
       ],
+      "traitCategories": [
+        "pomyslowosc",
+        "sprawnosc",
+        "zrecznosc"
+      ],
+      "text": "Na tym oto dębie obierzesz sobie legowisko na noc dzisiejszą. Dobranoc.",
       "printedPages": [
         86
       ],
       "pdfPages": [
         92
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=92",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 50,
       "title": "Odszukaj myśli",
       "route": "rozdzialy/29-proby-wodzow/050-odszukaj-mysli",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/050-odszukaj-mysli/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/050-odszukaj-mysli/",
       "traits": [
         "Inteligencja",
         "wnioskowanie"
       ],
+      "traitCategories": [
+        "pomyslowosc"
+      ],
+      "text": "Herbata gotowa? — Zatem zasiądźmy tu w kręgu i wypijmy. W tym liście zawarłem moją myśl.\n\nPytaj, odpowiadać będę tak lub nie, odszukaj myśl moją.",
       "printedPages": [
         86
       ],
       "pdfPages": [
         92
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=92",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 51,
       "title": "Dziewiątka",
       "route": "rozdzialy/29-proby-wodzow/051-dziewiatka",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/051-dziewiatka/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/051-dziewiatka/",
       "traits": [
         "Wytrzymałość",
         "opanowanie się"
       ],
+      "traitCategories": [
+        "samodyscyplina",
+        "sprawnosc"
+      ],
+      "text": "— A teraz narysuj na ziemi liczbę arabską dziewięć (9), tak, aby średnica kółka tej liczby wynosiła 2 małe kroki, a kreska 10 kroków. Dobrze, a teraz przebiegnij po obwodzie tego kółka 100 kroków, potem po linji prostej dziewiątki. — Już! biegiem marsz!!",
       "printedPages": [
         86
       ],
       "pdfPages": [
         92
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=92",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 52,
       "title": "Zgasić lampę",
       "route": "rozdzialy/29-proby-wodzow/052-zgasic-lampe",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/052-zgasic-lampe/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/052-zgasic-lampe/",
       "traits": [
         "Szybkość decyzji",
         "odwaga",
@@ -2818,587 +3320,900 @@
         "siła mięśni",
         "zaradność"
       ],
+      "traitCategories": [
+        "zaradnosc",
+        "odwaga",
+        "sprawnosc",
+        "planowanie"
+      ],
+      "text": "Zgaś tę latarnię gazową, a następnie szybko ją zapal, ale tak, aby cię na tem nie przyłapano.",
       "printedPages": [
         86
       ],
       "pdfPages": [
         92
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=92",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 53,
       "title": "Nikt nie usłyszy",
       "route": "rozdzialy/29-proby-wodzow/053-nikt-nie-uslyszy",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/053-nikt-nie-uslyszy/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/053-nikt-nie-uslyszy/",
       "traits": [
         "Siła woli",
         "rzetelność"
       ],
+      "traitCategories": [
+        "samodyscyplina",
+        "sprawnosc",
+        "odpowiedzialnosc"
+      ],
+      "text": "Od chwili obecnej aż do nadejścia Twojego czuwania, t. zn. przez całą dobę nikt głosu Twego nie\nusłyszy.",
       "printedPages": [
         87
       ],
       "pdfPages": [
         93
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=93",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 54,
       "title": "Wykuj!",
       "route": "rozdzialy/29-proby-wodzow/054-wykuj",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/054-wykuj/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/054-wykuj/",
       "traits": [
         "Siła mięśni",
         "pomysłowość",
         "siła woli"
       ],
+      "traitCategories": [
+        "pomyslowosc",
+        "samodyscyplina",
+        "sprawnosc"
+      ],
+      "text": "Z tego oto pręta żelaznego zrób nóż obozowy, użyj\nwięc ognia, cegów i siekiery.",
       "printedPages": [
         87
       ],
       "pdfPages": [
         93
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=93",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 55,
       "title": "Bez wody, bez chleba",
       "route": "rozdzialy/29-proby-wodzow/055-bez-wody-bez-chleba",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/055-bez-wody-bez-chleba/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/055-bez-wody-bez-chleba/",
       "traits": [
         "Siła woli",
         "rzetelność",
         "wytrzymałość na niedostatek"
       ],
+      "traitCategories": [
+        "samodyscyplina",
+        "sprawnosc",
+        "odpowiedzialnosc"
+      ],
+      "text": "Jutro o wschodzie słońca wybierz się hen na harc\ni aż do zachodu słońca nic pić, ani jeść nie będziesz. —\nO zachodzie wieczerzę sam sobie sporządzisz.",
       "printedPages": [
         87
       ],
       "pdfPages": [
         93
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=93",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 56,
       "title": "Literat",
       "route": "rozdzialy/29-proby-wodzow/056-literat",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/056-literat/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/056-literat/",
       "traits": [
         "Inteligencja",
         "umiejętność",
         "wyrażania się"
       ],
+      "traitCategories": [
+        "pomyslowosc",
+        "tworczosc"
+      ],
+      "text": "Napisz coś tak zajmującego do naszego „Skauta”\nalbo innego czasopisma harcerskiego, aby to rzeczywiście\ndostało się na szpalty.",
       "printedPages": [
         87
       ],
       "pdfPages": [
         93
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=93",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 57,
       "title": "Upolowane",
       "route": "rozdzialy/29-proby-wodzow/057-upolowane",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/057-upolowane/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/057-upolowane/",
       "traits": [
         "Celność",
         "zaradność",
         "rzetelność"
       ],
+      "traitCategories": [
+        "zaradnosc",
+        "zrecznosc",
+        "odpowiedzialnosc"
+      ],
+      "text": "— Sporządź sobie łuk i strzały. Masz ugotować\ndla siebie obiad z ziemniaków, które leżą tam oto na\nkamieniu w odległości 5 kroków od nas. Tylko ziemniaki\n16 strzałami trafione będą Twoją własnością.\n\nCeluj i traf!",
       "printedPages": [
         87
       ],
       "pdfPages": [
         93
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=93",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 58,
       "title": "Jabłko",
       "route": "rozdzialy/29-proby-wodzow/058-jablko",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/058-jablko/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/058-jablko/",
       "traits": [
         "Celność",
         "pewność ręki"
       ],
+      "traitCategories": [
+        "zrecznosc"
+      ],
+      "text": "Daję Ci 17 minut czasu. Widzisz to jabłko przyczepione do deski? Do niego nie więcej jak 3 kroki. Wyjmij\nswój nóż obozowy i spraw dowcipnie z tej odległości,\naby tego jabłka tam nie było.",
       "printedPages": [
         87
       ],
       "pdfPages": [
         93
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=93",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 59,
       "title": "Pilnować kwiatu",
       "route": "rozdzialy/29-proby-wodzow/059-pilnowac-kwiatu",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/059-pilnowac-kwiatu/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/059-pilnowac-kwiatu/",
       "traits": [
         "Spryt",
         "miłowanie przyrody"
       ],
+      "traitCategories": [
+        "pomyslowosc",
+        "teren"
+      ],
+      "text": "Ten oto polny kwiat przesadź tam pod skałę i dbaj o to, abyśmy gdy przyjdziemy w noc Twego czuwania zastali go tak świeżym jak teraz.",
       "printedPages": [
         88
       ],
       "pdfPages": [
         94
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=94",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 60,
       "title": "Z osypiska",
       "route": "rozdzialy/29-proby-wodzow/060-z-osypiska",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/060-z-osypiska/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/060-z-osypiska/",
       "traits": [
         "Cierpliwość",
         "wytrzymałość na trud",
         "odwaga"
       ],
+      "traitCategories": [
+        "odwaga",
+        "samodyscyplina",
+        "sprawnosc"
+      ],
+      "text": "Nic ci się złego nie stanie choć masz nogi skrępowane. Zejdź z tego piaskowego osypiska na dole czempredzej się uwolnij z więzów i wydostań się tutaj, aby podołać dalszej próbie.",
       "printedPages": [
         88
       ],
       "pdfPages": [
         94
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=94",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 61,
       "title": "Jak to zrobisz?",
       "route": "rozdzialy/29-proby-wodzow/061-jak-to-zrobisz",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/061-jak-to-zrobisz/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/061-jak-to-zrobisz/",
       "traits": [
         "Inteligencja",
         "pomysłowość",
         "dowcip"
       ],
+      "traitCategories": [
+        "pomyslowosc"
+      ],
+      "text": "Daję Ci kartkę papieru z takiem poleceniem: Zrób w niej taki otwór, abyś przezeń cały mógł przejść, Ty i Twój zastęp.",
       "printedPages": [
         88
       ],
       "pdfPages": [
         94
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=94",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 62,
       "title": "Lichtarz",
       "route": "rozdzialy/29-proby-wodzow/062-lichtarz",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/062-lichtarz/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/062-lichtarz/",
       "traits": [
         "Pomysłowość",
         "cierpliwość"
       ],
+      "traitCategories": [
+        "pomyslowosc",
+        "samodyscyplina"
+      ],
+      "text": "Lichtarz obozowy zrobisz z tej oto butelki. Musi mieć tę zaletę, aby świecę w nim umieszczoną silny nawet wiatr zgasić nie zdołał.",
       "printedPages": [
         88
       ],
       "pdfPages": [
         94
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=94",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 63,
       "title": "Cichym krokiem",
       "route": "rozdzialy/29-proby-wodzow/063-cichym-krokiem",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/063-cichym-krokiem/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/063-cichym-krokiem/",
       "traits": [
         "Opanowanie się",
         "bystrość",
         "siła woli"
       ],
+      "traitCategories": [
+        "pomyslowosc",
+        "samodyscyplina",
+        "sprawnosc"
+      ],
+      "text": "W tej kotlinie na dole obozuje zastęp wilków. — Cichym krokiem podkradnij się doń, dowiedz się co się tam dzieje, zapisz wszystko i wracaj do mnie. Uważaj, bo kołatki (dzwonki), które ci do nóg uwiązałem łacno Cię zdradzić mogą, a jeśli zdradzą, to wilki ci łanie sprawią solidne.",
       "printedPages": [
         88
       ],
       "pdfPages": [
         94
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=94",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 64,
       "title": "Na ratunek",
       "route": "rozdzialy/29-proby-wodzow/064-na-ratunek",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/064-na-ratunek/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/064-na-ratunek/",
       "traits": [
         "Gotowość",
         "opanowanie się",
         "szybkość decyzji",
         "zaradność"
       ],
+      "traitCategories": [
+        "zaradnosc",
+        "odwaga",
+        "samodyscyplina",
+        "sprawnosc",
+        "planowanie"
+      ],
+      "text": "— Tomek wstawaj! alarm — patrz tam się pali. Biegiem na ratunek.",
       "printedPages": [
         88
       ],
       "pdfPages": [
         94
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=94",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 65,
       "title": "Powstań",
       "route": "rozdzialy/29-proby-wodzow/065-powstan",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/065-powstan/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/065-powstan/",
       "traits": [
         "Zręczność siła mięśni"
       ],
+      "traitCategories": [
+        "sprawnosc",
+        "zrecznosc"
+      ],
+      "text": "Połóż się na tej murawie na wznak, załóż ręce na piersiach. — Tak dobrze, a teraz nie krzyżując nóg powstań!",
       "printedPages": [
         89
       ],
       "pdfPages": [
         95
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=95",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 66,
       "title": "Kamień próby",
       "route": "rozdzialy/29-proby-wodzow/066-kamien-proby",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/066-kamien-proby/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/066-kamien-proby/",
       "traits": [
         "Siła mięśni",
         "siła woli"
       ],
+      "traitCategories": [
+        "samodyscyplina",
+        "sprawnosc"
+      ],
+      "text": "Ten oto kamień waży więcej jak Ty. Wytocz ten kamień na ten pagórek do samego kręgu, by na tym kamieniu zasiąść do dalszej próby.",
       "printedPages": [
         89
       ],
       "pdfPages": [
         95
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=95",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 67,
       "title": "Zgóry",
       "route": "rozdzialy/29-proby-wodzow/067-zgory",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/067-zgory/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/067-zgory/",
       "traits": [
         "Siła woli cierpliwość"
       ],
+      "traitCategories": [
+        "samodyscyplina",
+        "sprawnosc"
+      ],
+      "text": "Jak sądzisz, ile waży ten skalny odłamek? 10 dkg? być może. Trzymając go ciągle w ręku stocz go po tym stoku tam aż do tego smereku nad potokiem.",
       "printedPages": [
         89
       ],
       "pdfPages": [
         95
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=95",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 68,
       "title": "Waga",
       "route": "rozdzialy/29-proby-wodzow/068-waga",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/068-waga/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/068-waga/",
       "traits": [
         "Pomysłowość",
         "inteligencja"
       ],
+      "traitCategories": [
+        "pomyslowosc"
+      ],
+      "text": "Tu oto masz ciężar 1 kg. Nie mając wagi — powiedz mi za chwilę ile ja ważę.",
       "printedPages": [
         89
       ],
       "pdfPages": [
         95
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=95",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 69,
       "title": "Widelki trójrogie",
       "route": "rozdzialy/29-proby-wodzow/069-widelki-trojrogie",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/069-widelki-trojrogie/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/069-widelki-trojrogie/",
       "traits": [
         "Odwaga"
       ],
+      "traitCategories": [
+        "odwaga"
+      ],
+      "text": "Mówią że zastępowi widelki trójrogie szczęście przynoszą. Taki zapołon puszczański.\n\n— Idź i znajdź takie widelki, tylko trzeba po nie koniecznie iść o 12 w nocy, aby znaleźć takie, które moc szczęśliwą mają.",
       "printedPages": [
         89
       ],
       "pdfPages": [
         95
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=95",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 70,
       "title": "Oszczędnie",
       "route": "rozdzialy/29-proby-wodzow/070-oszczednie",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/070-oszczednie/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/070-oszczednie/",
       "traits": [
         "Oszczędność",
         "planowanie",
         "roztropność"
       ],
+      "traitCategories": [
+        "planowanie"
+      ],
+      "text": "Idziemy w las, ale przedtem pójdziesz jeszcze na zakupno. Daję Ci 25 groszy. Kup za nie tyle i takiej żywności, aby nam obydwu na śniadanie wystarczyło.",
       "printedPages": [
         89
       ],
       "pdfPages": [
         95
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=95",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 71,
       "title": "Koło od wozu",
       "route": "rozdzialy/29-proby-wodzow/071-kolo-od-wozu",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/071-kolo-od-wozu/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/071-kolo-od-wozu/",
       "traits": [
         "Siła mięśni",
         "wytrzymałość"
       ],
+      "traitCategories": [
+        "sprawnosc"
+      ],
+      "text": "Połóż to koło na ziemi, usiądź na niem i nie daj się zeń zrzucić, choćby koło zrzucić chciało.",
       "printedPages": [
         90
       ],
       "pdfPages": [
         96
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=96",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 72,
       "title": "Kamienie bliźniacze",
       "route": "rozdzialy/29-proby-wodzow/072-kamienie-blizniacze",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/072-kamienie-blizniacze/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/072-kamienie-blizniacze/",
       "traits": [
         "Odwaga",
         "spryt",
         "spostrzegawczość"
       ],
+      "traitCategories": [
+        "pomyslowosc",
+        "odwaga",
+        "obserwacja"
+      ],
+      "text": "Podobny do tego przynieś kamień i połóż na tym pniu starym obok wodospadu.\n\n— Jest — przykrywam obydwa chustą i z pod chusty wrzucam do wody. Poznaj je w wodzie obydwa, przynieś i powiedz który z nich położyłeś na pniu starym.",
       "printedPages": [
         90
       ],
       "pdfPages": [
         96
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=96",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 73,
       "title": "Taki wóz",
       "route": "rozdzialy/29-proby-wodzow/073-taki-woz",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/073-taki-woz/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/073-taki-woz/",
       "traits": [
         "Pomysłowość",
         "siła mięśni"
       ],
+      "traitCategories": [
+        "pomyslowosc",
+        "sprawnosc"
+      ],
+      "text": "Masz oto koło od wozu. Zrób z tego jednego koła taki puszczański wóz, abyś na nim siedząc przejechał po tej drodze, tyle, ile najmocniejszy człowiek kamieniem rzuci.",
       "printedPages": [
         90
       ],
       "pdfPages": [
         96
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=96",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 74,
       "title": "Utopić pęcherz",
       "route": "rozdzialy/29-proby-wodzow/074-utopic-pecherz",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/074-utopic-pecherz/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/074-utopic-pecherz/",
       "traits": [
         "Pomysłowość",
         "spryt"
       ],
+      "traitCategories": [
+        "pomyslowosc"
+      ],
+      "text": "Nadmij ten pęcherz i zwiąż mocno, a teraz zmierz głębokość i wartkość tego potoku.\n\nPływać umiesz? Woda po pas mówisz? otóż umocuj ten pęcherz na dnie, nie wchodząc wcale do wody, ani używając sznurka.",
       "printedPages": [
         90
       ],
       "pdfPages": [
         96
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=96",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 75,
       "title": "Frontem do morza",
       "route": "rozdzialy/29-proby-wodzow/075-frontem-do-morza",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/075-frontem-do-morza/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/075-frontem-do-morza/",
       "traits": [
         "Orjentowanie się bystrość"
       ],
+      "traitCategories": [
+        "pomyslowosc",
+        "teren"
+      ],
+      "text": "Stań twarzą do Polskiego morza nie używając żadnych przyrządów.",
       "printedPages": [
         90
       ],
       "pdfPages": [
         96
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=96",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 76,
       "title": "Z książki",
       "route": "rozdzialy/29-proby-wodzow/076-z-ksiazki",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/076-z-ksiazki/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/076-z-ksiazki/",
       "traits": [
         "Bystrość",
         "wnioskowanie",
         "inteligencja"
       ],
+      "traitCategories": [
+        "pomyslowosc"
+      ],
+      "text": "Na 15 minut daję Ci tę książkę. Dowiedz się jaka jest jej treść, a gdy przyjdę — opowiesz.",
       "printedPages": [
         90
       ],
       "pdfPages": [
         96
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=96",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 77,
       "title": "But na opak",
       "route": "rozdzialy/29-proby-wodzow/077-but-na-opak",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/077-but-na-opak/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/077-but-na-opak/",
       "traits": [
         "Wytrzymałość na trud",
         "spryt"
       ],
+      "traitCategories": [
+        "pomyslowosc",
+        "sprawnosc"
+      ],
+      "text": "— Zdejm trzewiki, a teraz włóż lewy na prawą nogę i prawy na lewą nogę, idź tak i znajdź kogoś znajomego, zachowaj się tak, aby tej zmiany nie zauważył, potem przełóż buty prawidłowo i wracaj czempredzej.",
       "printedPages": [
         91
       ],
       "pdfPages": [
         97
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=97",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 78,
       "title": "Kusy kajak",
       "route": "rozdzialy/29-proby-wodzow/078-kusy-kajak",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/078-kusy-kajak/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/078-kusy-kajak/",
       "traits": [
         "Odwaga",
         "siła woli",
         "orjentowanie się",
         "siła mięśni"
       ],
+      "traitCategories": [
+        "odwaga",
+        "samodyscyplina",
+        "sprawnosc",
+        "teren"
+      ],
+      "text": "Umiesz pływać? — tak? a kajakiem? — zatem siadaj i płyń w dół tego potoku. Zatrzymaj się na zakręcie przy tem złamanem drzewie. Bez wiosel. Czuwaj!",
       "printedPages": [
         91
       ],
       "pdfPages": [
         97
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=97",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 79,
       "title": "Toczyć koła",
       "route": "rozdzialy/29-proby-wodzow/079-toczyc-kola",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/079-toczyc-kola/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/079-toczyc-kola/",
       "traits": [
         "Opanowanie ruchów",
         "podzielność uwagi",
         "bystrość"
       ],
+      "traitCategories": [
+        "pomyslowosc",
+        "samodyscyplina",
+        "zrecznosc",
+        "obserwacja"
+      ],
+      "text": "Tę obręcz weź do lewej a tę do prawej ręki i tocz je równocześnie drogą, którą Ci wskazuję — stąd aż do tamtego słupa.",
       "printedPages": [
         91
       ],
       "pdfPages": [
         97
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=97",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 80,
       "title": "Obserwuj",
       "route": "rozdzialy/29-proby-wodzow/080-obserwuj",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/080-obserwuj/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/080-obserwuj/",
       "traits": [
         "Spostrzegawczość",
         "pamięć"
       ],
+      "traitCategories": [
+        "obserwacja"
+      ],
+      "text": "Pamiętasz kto ostatni przeszedł obok Ciebie?\nKto to był? jak ubrany? w jakim mniej więcej wieku? Opisz.",
       "printedPages": [
         91
       ],
       "pdfPages": [
         97
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=97",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 81,
       "title": "Trzy gwoździe",
       "route": "rozdzialy/29-proby-wodzow/081-trzy-gwozdzie",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/081-trzy-gwozdzie/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/081-trzy-gwozdzie/",
       "traits": [
         "Spryt",
         "siła mięśni",
         "siła woli"
       ],
+      "traitCategories": [
+        "pomyslowosc",
+        "samodyscyplina",
+        "sprawnosc"
+      ],
+      "text": "W tę deskę wbiłem końcami trzy gwoździe różnej długości. Mając ręce związane na plecach zabij, gwoździe w tę deskę.",
       "printedPages": [
         91
       ],
       "pdfPages": [
         97
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=97",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 82,
       "title": "Rębać śladem",
       "route": "rozdzialy/29-proby-wodzow/082-rebac-sladem",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/082-rebac-sladem/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/082-rebac-sladem/",
       "traits": [
         "Celność",
         "pewność ręki"
       ],
+      "traitCategories": [
+        "zrecznosc"
+      ],
+      "text": "Przed chwilą naciąłem ślad siekierą na tej gałęzi.\nJednem uderzeniem przetnij gałąź, trafiając w mój ślad.",
       "printedPages": [
         91
       ],
       "pdfPages": [
         97
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=97",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 83,
       "title": "Urąb",
       "route": "rozdzialy/29-proby-wodzow/083-urab",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/083-urab/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/083-urab/",
       "traits": [
         "Zaradność",
         "siła mięśni"
       ],
+      "traitCategories": [
+        "zaradnosc",
+        "sprawnosc"
+      ],
+      "text": "Jedną ręką urąb szczypek z tego oto polana. Czekam nie dłużej, jak 5 minut.",
       "printedPages": [
         92
       ],
       "pdfPages": [
         98
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=98",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 84,
       "title": "Monety",
       "route": "rozdzialy/29-proby-wodzow/084-monety",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/084-monety/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/084-monety/",
       "traits": [
         "Dotyk",
         "skupienie się"
       ],
+      "traitCategories": [
+        "samodyscyplina",
+        "zrecznosc",
+        "obserwacja"
+      ],
+      "text": "Oto garść drobnych monet. Włóż je do swej kieszeni i nie patrząc przelicz ile jest tam pieniędzy.\n\n— Tak, a teraz sprawdź ile jest rzeczywiście. — Różnicę zdeklaruj na Stanicę harcerską.",
       "printedPages": [
         92
       ],
       "pdfPages": [
         98
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=98",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     },
     {
       "number": 85,
       "title": "Czarna ręka",
       "route": "rozdzialy/29-proby-wodzow/085-czarna-reka",
+      "path": "/proby-wodzow/rozdzialy/29-proby-wodzow/085-czarna-reka/",
+      "url": "https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/085-czarna-reka/",
       "traits": [
         "Siła woli",
         "opanowanie",
         "spryt"
       ],
+      "traitCategories": [
+        "pomyslowosc",
+        "samodyscyplina",
+        "sprawnosc"
+      ],
+      "text": "Zanurz lewą dłoń w tem naczyniu. Czarny tusz. Ręki tej nikt widzieć nie może przez całą dobę. Przyjdziesz tu jutro o tej porze i pokażesz czarną rękę.",
       "printedPages": [
         92
       ],
       "pdfPages": [
         98
       ],
+      "pdfUrl": "https://jfpio.github.io/proby-wodzow/book/proby-wodzow.pdf#page=98",
       "sourceUrl": "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0",
+      "status": "ocr-beta",
       "numbering": "editorial"
     }
   ],

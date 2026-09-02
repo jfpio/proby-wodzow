@@ -5,6 +5,7 @@ contentType: trial
 order: 84
 trialNumber: 84
 traits: ["Dotyk", "skupienie się"]
+traitCategories: ["samodyscyplina", "zrecznosc", "obserwacja"]
 printedPages: [92]
 pdfPages: [98]
 status: ocr-beta

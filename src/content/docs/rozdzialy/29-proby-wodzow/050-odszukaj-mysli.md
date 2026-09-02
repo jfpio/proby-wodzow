@@ -5,6 +5,7 @@ contentType: trial
 order: 50
 trialNumber: 50
 traits: ["Inteligencja", "wnioskowanie"]
+traitCategories: ["pomyslowosc"]
 printedPages: [86]
 pdfPages: [92]
 status: ocr-beta

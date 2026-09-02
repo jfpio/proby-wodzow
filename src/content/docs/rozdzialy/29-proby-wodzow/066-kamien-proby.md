@@ -5,6 +5,7 @@ contentType: trial
 order: 66
 trialNumber: 66
 traits: ["Siła mięśni", "siła woli"]
+traitCategories: ["samodyscyplina", "sprawnosc"]
 printedPages: [89]
 pdfPages: [95]
 status: ocr-beta

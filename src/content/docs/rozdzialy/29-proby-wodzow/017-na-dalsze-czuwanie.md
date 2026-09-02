@@ -5,6 +5,7 @@ contentType: trial
 order: 17
 trialNumber: 17
 traits: ["Wprawa"]
+traitCategories: ["zaradnosc"]
 printedPages: [80]
 pdfPages: [86]
 status: ocr-beta

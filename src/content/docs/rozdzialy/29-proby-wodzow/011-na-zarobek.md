@@ -5,6 +5,7 @@ contentType: trial
 order: 11
 trialNumber: 11
 traits: ["Zarobkowanie", "uczciwość", "honor", "ofiarność", "Stanica Harc. dobro sprawy"]
+traitCategories: ["zaradnosc", "odpowiedzialnosc"]
 printedPages: [79]
 pdfPages: [85]
 status: ocr-beta

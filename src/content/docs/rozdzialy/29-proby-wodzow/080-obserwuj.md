@@ -5,6 +5,7 @@ contentType: trial
 order: 80
 trialNumber: 80
 traits: ["Spostrzegawczość", "pamięć"]
+traitCategories: ["obserwacja"]
 printedPages: [91]
 pdfPages: [97]
 status: ocr-beta

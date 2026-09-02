@@ -5,6 +5,7 @@ contentType: trial
 order: 47
 trialNumber: 47
 traits: ["Pomysłowość"]
+traitCategories: ["pomyslowosc"]
 printedPages: [86]
 pdfPages: [92]
 status: ocr-beta

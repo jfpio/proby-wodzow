@@ -1,30 +1,38 @@
 ---
 title: Próby wodzów
-description: Cyfrowa transkrypcja książki L. Ungeheuera „Próby wodzów” z 1935 roku.
+description: Wyszukaj i filtruj 85 prób dzielności według ćwiczonych cech.
+template: splash
 pagefind: false
+tableOfContents: false
 editUrl: false
 ---
 
+import TrialExplorer from '../../components/TrialExplorer.astro';
+
+<p class="explorer-kicker">Baza 85 prób dzielności z 1935 roku</p>
+
+Znajdź krótki harc odpowiadający cechom, które chcesz ćwiczyć w zastępie lub drużynie. Możesz łączyć kilka kategorii, przeszukiwać pełną treść i udostępnić gotowy zestaw filtrów przez adres strony.
+
+<TrialExplorer />
+
+## Książka jako kontekst historyczny
+
 <img class="book-cover-inline" src="/proby-wodzow/book/cover.webp" alt="Karta tytułowa książki Próby wodzów z 1935 roku" />
 
-**Cyfrowa transkrypcja wydania lwowskiego z 1935 roku.**
+To publiczna wersja beta transkrypcji książki **L. Ungeheuera**, wydanej we Lwowie przez „Skauta” w 1935 roku. Głównym narzędziem strony jest powyższa baza prób; pozostałe rozdziały, „widma harców” i historyczne formy pracy zachowujemy jako kontekst źródłowy.
 
 <p class="book-actions">
-  <a href="/proby-wodzow/rozdzialy/01-wstep/">Czytaj od początku</a>
-  <a href="/proby-wodzow/rozdzialy/29-proby-wodzow/001-wykrzesac-ogien/">Przeglądaj próby dzielności</a>
+  <a href="/proby-wodzow/rozdzialy/01-wstep/">Czytaj książkę od początku</a>
+  <a href="/proby-wodzow/spis-tresci/">Zobacz spis treści</a>
   <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Zobacz w Polonie</a>
   <a href="/proby-wodzow/book/proby-wodzow.pdf">Pobierz oryginalny PDF</a>
 </p>
 
-## Wydanie cyfrowe
+## Dla modeli językowych
 
-To publiczna wersja beta wiernej transkrypcji książki **L. Ungeheuera**, wydanej we Lwowie przez „Skauta” w 1935 roku.
+Do dopasowywania prób do opisu harcerza najlepiej użyć [ustrukturyzowanego indeksu JSON](/proby-wodzow/book/trials.json). Zawiera pełną treść każdej próby, oryginalne określenia cech, kategorie redakcyjne i trwały adres strony.
 
-Książka obejmuje 29 pozycji spisu rzeczy, **13 przykładów widm harców**, słownik **39 historycznych znaków** i **85 prób dzielności**. Każda próba ma własny adres i odsyłacz do skanu.
-
-## Użycie z modelami językowymi
-
-- [Instrukcja i indeks linków](/proby-wodzow/llms.txt)
+- [Instrukcja dopasowywania i indeks linków](/proby-wodzow/llms.txt)
 - [Pełna transkrypcja w Markdown](/proby-wodzow/book/proby-wodzow.md)
 - [Pełna transkrypcja w TXT](/proby-wodzow/book/proby-wodzow.txt)
 
@@ -32,4 +40,4 @@ Książka obejmuje 29 pozycji spisu rzeczy, **13 przykładów widm harców**, s�
 
 Skan pobrano z [Polony / Biblioteki Narodowej](https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0). Rekord Polony oznacza obiekt jako **„Domena Publiczna”**. Tekst pozyskano przy użyciu Mistral OCR 4.1; pisowni wydania nie modernizowano.
 
-> **Status: transkrypcja OCR — wersja beta.** Błędy rozpoznania można poprawiać przez odsyłacz „Edytuj stronę”.
+> **Status: transkrypcja OCR — wersja beta.** Kategorie filtrów są współczesnym, redakcyjnym ułatwieniem i nie występują w oryginale. Historyczne propozycje należy dostosować do wieku uczestników oraz współczesnych zasad bezpieczeństwa i ochrony dzieci.

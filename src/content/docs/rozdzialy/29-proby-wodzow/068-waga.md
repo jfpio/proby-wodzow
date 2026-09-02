@@ -5,6 +5,7 @@ contentType: trial
 order: 68
 trialNumber: 68
 traits: ["Pomysłowość", "inteligencja"]
+traitCategories: ["pomyslowosc"]
 printedPages: [89]
 pdfPages: [95]
 status: ocr-beta

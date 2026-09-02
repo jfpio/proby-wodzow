@@ -5,6 +5,7 @@ contentType: trial
 order: 35
 trialNumber: 35
 traits: ["Opanowanie ruchów ciała", "siła mięśni", "zimna krew"]
+traitCategories: ["odwaga", "samodyscyplina", "sprawnosc", "zrecznosc"]
 printedPages: [83]
 pdfPages: [89]
 status: ocr-beta

@@ -5,6 +5,7 @@ contentType: trial
 order: 8
 trialNumber: 8
 traits: ["Dokładność", "technika", "orjentacja czasu", "spryt"]
+traitCategories: ["pomyslowosc", "zaradnosc", "obserwacja", "teren", "planowanie"]
 printedPages: [78]
 pdfPages: [84]
 status: ocr-beta

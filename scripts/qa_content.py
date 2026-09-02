@@ -114,6 +114,12 @@ def verify_indexes_and_assets() -> None:
     structure = load_json(ROOT / "data" / "ocr" / "reports" / "structure.json")
 
     require(trials.get("count") == EXPECTED["trials"], "Indeks: liczba prób różna od 85")
+    require(trials.get("schemaVersion") == 2, "Indeks prób: nieoczekiwana wersja schematu")
+    require(bool(trials.get("matchingGuide", {}).get("steps")), "Indeks prób: brak instrukcji dopasowania dla LLM")
+    facets = trials.get("facets", [])
+    facet_keys = [row.get("key") for row in facets]
+    require(len(facets) == 11, "Indeks prób: oczekiwano 11 kategorii redakcyjnych")
+    require(len(set(facet_keys)) == len(facet_keys), "Indeks prób: zduplikowane kategorie")
     require(symbols.get("count") == EXPECTED["symbols"], "Indeks: liczba znaków różna od 39")
     require(widma.get("count") == EXPECTED["widma"], "Indeks: liczba widm różna od 13")
     require(figures.get("count") == EXPECTED["figures"], "Indeks: liczba rycin różna od 10")
@@ -127,6 +133,25 @@ def verify_indexes_and_assets() -> None:
         route = row.get("route", "")
         path = DOCS / f"{route}.md"
         require(path.exists(), f"Próba {row.get('number')}: brak pliku {route}")
+        require(bool(row.get("text")), f"Próba {row.get('number')}: brak pełnej treści w indeksie")
+        require(str(row.get("path", "")).startswith("/proby-wodzow/"), f"Próba {row.get('number')}: błędna ścieżka")
+        require(str(row.get("url", "")).startswith("https://jfpio.github.io/proby-wodzow/"), f"Próba {row.get('number')}: błędny URL")
+        pdf_pages = row.get("pdfPages") or [None]
+        require(str(row.get("pdfUrl", "")).endswith(f"#page={pdf_pages[0]}"), f"Próba {row.get('number')}: błędny link PDF")
+        categories = row.get("traitCategories")
+        require(isinstance(categories, list), f"Próba {row.get('number')}: brak kategorii redakcyjnych")
+        require(set(categories or []).issubset(set(facet_keys)), f"Próba {row.get('number')}: nieznana kategoria")
+        if row.get("traits"):
+            require(bool(categories), f"Próba {row.get('number')}: źródłowe cechy nie mają kategorii redakcyjnej")
+
+    expected_counts = {
+        key: sum(key in row.get("traitCategories", []) for row in trial_rows)
+        for key in facet_keys
+    }
+    require(
+        all(row.get("count") == expected_counts.get(row.get("key")) for row in facets),
+        "Indeks prób: błędne liczniki kategorii",
+    )
 
     symbol_rows = symbols.get("symbols", [])
     symbol_ids = [row.get("id") for row in symbol_rows]
@@ -187,6 +212,7 @@ def verify_markdown() -> None:
         if content_type == "trial":
             require(data.get("trialNumber") == data.get("order"), f"{path.relative_to(ROOT)}: niespójny numer próby")
             require(isinstance(data.get("traits"), list), f"{path.relative_to(ROOT)}: brak tablicy cech")
+            require(isinstance(data.get("traitCategories"), list), f"{path.relative_to(ROOT)}: brak kategorii redakcyjnych")
         if content_type == "harc-example":
             require(isinstance(data.get("symbolIds"), list) and bool(data.get("symbolIds")), f"{path.relative_to(ROOT)}: brak symbolIds")
 

@@ -5,6 +5,7 @@ contentType: trial
 order: 42
 trialNumber: 42
 traits: ["Pomysłowość", "poczucie piękna", "celność"]
+traitCategories: ["pomyslowosc", "zrecznosc", "tworczosc"]
 printedPages: [85]
 pdfPages: [91]
 status: ocr-beta

@@ -5,6 +5,7 @@ contentType: trial
 order: 41
 trialNumber: 41
 traits: ["Spryt", "pomysłowość"]
+traitCategories: ["pomyslowosc"]
 printedPages: [85]
 pdfPages: [91]
 status: ocr-beta

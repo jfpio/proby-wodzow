@@ -1,0 +1,247 @@
+---
+import trialIndex from '../../data/trials.json';
+
+type Facet = {
+  key: string;
+  label: string;
+  description: string;
+  count: number;
+};
+
+type Trial = {
+  number: number;
+  title: string;
+  path: string;
+  traits: string[];
+  traitCategories: string[];
+  text: string;
+  printedPages: number[];
+  pdfPages: number[];
+};
+
+const facets = trialIndex.facets as Facet[];
+const trials = trialIndex.trials as Trial[];
+const facetLabels = new Map(facets.map((facet) => [facet.key, facet.label]));
+
+function pageLabel(pages: number[]): string {
+  if (pages.length === 1) return `s. ${pages[0]}`;
+  return `s. ${pages[0]}–${pages.at(-1)}`;
+}
+---
+
+<section class="trial-explorer" data-trial-explorer aria-labelledby="trial-explorer-title">
+  <div class="trial-explorer__heading">
+    <div>
+      <h2 id="trial-explorer-title">Znajdź próbę</h2>
+      <p>Filtruj po kategoriach redakcyjnych albo wpisz temat, czynność lub oryginalną nazwę cechy.</p>
+    </div>
+    <button class="trial-clear" type="button" data-clear hidden>Wyczyść filtry</button>
+  </div>
+
+  <div class="trial-controls">
+    <label class="trial-search" for="trial-search">
+      <span>Szukaj w tytule, treści i cechach</span>
+      <input
+        id="trial-search"
+        type="search"
+        placeholder="np. ogień, tropienie, cierpliwość"
+        autocomplete="off"
+        data-trial-search
+      />
+    </label>
+
+    <fieldset class="trial-facets">
+      <legend>Co chcesz ćwiczyć?</legend>
+      <div class="trial-facets__list">
+        {facets.map((facet) => (
+          <button
+            type="button"
+            class="trial-facet"
+            data-facet={facet.key}
+            aria-pressed="false"
+            title={facet.description}
+          >
+            <span>{facet.label}</span>
+            <small>{facet.count}</small>
+          </button>
+        ))}
+      </div>
+    </fieldset>
+
+    <fieldset class="trial-match-mode">
+      <legend>Przy kilku cechach pokaż próby pasujące do:</legend>
+      <div>
+        <button type="button" data-match-mode="any" aria-pressed="true">dowolnej</button>
+        <button type="button" data-match-mode="all" aria-pressed="false">wszystkich</button>
+      </div>
+    </fieldset>
+  </div>
+
+  <div class="trial-results-bar">
+    <p data-result-count aria-live="polite">85 prób</p>
+    <p>Kategorie są współczesnym ułatwieniem; etykiety „W książce” zachowują zapis źródłowy.</p>
+  </div>
+
+  <div class="trial-grid" data-trial-grid>
+    {trials.map((trial) => {
+      const searchText = [
+        trial.title,
+        trial.text,
+        ...trial.traits,
+        ...trial.traitCategories.map((key) => facetLabels.get(key) ?? key),
+      ].join(' ');
+      return (
+        <article
+          class="trial-card"
+          data-trial-card
+          data-search={searchText}
+          data-facets={trial.traitCategories.join(' ')}
+        >
+          <div class="trial-card__meta">
+            <span>Próba {trial.number}</span>
+            <a href={`/proby-wodzow/book/proby-wodzow.pdf#page=${trial.pdfPages[0]}`}>
+              {pageLabel(trial.printedPages)}
+            </a>
+          </div>
+          <h3><a href={trial.path}>{trial.title}</a></h3>
+          {trial.traitCategories.length > 0 && (
+            <ul class="trial-card__categories" aria-label="Kategorie redakcyjne">
+              {trial.traitCategories.map((key) => <li>{facetLabels.get(key)}</li>)}
+            </ul>
+          )}
+          <p class="trial-card__source-traits">
+            <strong>W książce:</strong>{' '}
+            {trial.traits.length > 0 ? trial.traits.join(', ') : 'bez osobnej listy cech'}
+          </p>
+          <p class="trial-card__text">{trial.text}</p>
+          <a class="trial-card__open" href={trial.path} aria-label={`Otwórz próbę: ${trial.title}`}>
+            Otwórz kartę próby <span aria-hidden="true">→</span>
+          </a>
+        </article>
+      );
+    })}
+  </div>
+
+  <div class="trial-empty" data-empty-state hidden>
+    <strong>Brak prób spełniających te warunki.</strong>
+    <span>Usuń jedną z cech, wybierz tryb „dowolnej” albo zmień szukaną frazę.</span>
+  </div>
+</section>
+
+<script>
+  const explorer = document.querySelector('[data-trial-explorer]');
+
+  if (explorer instanceof HTMLElement) {
+    const search = explorer.querySelector('[data-trial-search]');
+    const cards = Array.from(explorer.querySelectorAll('[data-trial-card]'));
+    const facetButtons = Array.from(explorer.querySelectorAll('[data-facet]'));
+    const modeButtons = Array.from(explorer.querySelectorAll('[data-match-mode]'));
+    const clearButton = explorer.querySelector('[data-clear]');
+    const resultCount = explorer.querySelector('[data-result-count]');
+    const emptyState = explorer.querySelector('[data-empty-state]');
+    const allowedFacets = new Set(facetButtons.map((button) => button.getAttribute('data-facet')));
+    const selected = new Set();
+    let matchMode = 'any';
+
+    const normalize = (value) => value
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .replace(/[łŁ]/g, 'l')
+      .toLocaleLowerCase('pl')
+      .replace(/\s+/g, ' ')
+      .trim();
+
+    const countLabel = (count) => {
+      if (count === 1) return '1 próba';
+      const lastTwo = count % 100;
+      const last = count % 10;
+      if (last >= 2 && last <= 4 && !(lastTwo >= 12 && lastTwo <= 14)) return `${count} próby`;
+      return `${count} prób`;
+    };
+
+    const writeLocation = () => {
+      const url = new URL(window.location.href);
+      const query = search instanceof HTMLInputElement ? search.value.trim() : '';
+      if (query) url.searchParams.set('q', query);
+      else url.searchParams.delete('q');
+      if (selected.size) url.searchParams.set('cechy', Array.from(selected).join(','));
+      else url.searchParams.delete('cechy');
+      if (matchMode === 'all' && selected.size > 1) url.searchParams.set('tryb', 'wszystkie');
+      else url.searchParams.delete('tryb');
+      window.history.replaceState({}, '', `${url.pathname}${url.search}${url.hash}`);
+    };
+
+    const applyFilters = (updateLocation = true) => {
+      const query = normalize(search instanceof HTMLInputElement ? search.value : '');
+      let visible = 0;
+      cards.forEach((card) => {
+        const haystack = normalize(card.getAttribute('data-search') ?? '');
+        const categories = new Set((card.getAttribute('data-facets') ?? '').split(' ').filter(Boolean));
+        const matchesQuery = !query || haystack.includes(query);
+        const matchesFacets = selected.size === 0 || (
+          matchMode === 'all'
+            ? Array.from(selected).every((key) => categories.has(key))
+            : Array.from(selected).some((key) => categories.has(key))
+        );
+        const show = matchesQuery && matchesFacets;
+        if (card instanceof HTMLElement) card.hidden = !show;
+        if (show) visible += 1;
+      });
+
+      facetButtons.forEach((button) => {
+        button.setAttribute('aria-pressed', String(selected.has(button.getAttribute('data-facet'))));
+      });
+      modeButtons.forEach((button) => {
+        button.setAttribute('aria-pressed', String(button.getAttribute('data-match-mode') === matchMode));
+      });
+      if (resultCount) resultCount.textContent = countLabel(visible);
+      if (emptyState instanceof HTMLElement) emptyState.hidden = visible !== 0;
+      if (clearButton instanceof HTMLElement) {
+        clearButton.hidden = selected.size === 0 && !query;
+      }
+      if (updateLocation) writeLocation();
+    };
+
+    const readLocation = () => {
+      const params = new URLSearchParams(window.location.search);
+      if (search instanceof HTMLInputElement) search.value = params.get('q') ?? '';
+      selected.clear();
+      for (const key of (params.get('cechy') ?? '').split(',').filter(Boolean)) {
+        if (allowedFacets.has(key)) selected.add(key);
+      }
+      matchMode = params.get('tryb') === 'wszystkie' ? 'all' : 'any';
+      applyFilters(false);
+    };
+
+    facetButtons.forEach((button) => {
+      button.addEventListener('click', () => {
+        const key = button.getAttribute('data-facet');
+        if (!key) return;
+        if (selected.has(key)) selected.delete(key);
+        else selected.add(key);
+        applyFilters();
+      });
+    });
+
+    modeButtons.forEach((button) => {
+      button.addEventListener('click', () => {
+        matchMode = button.getAttribute('data-match-mode') === 'all' ? 'all' : 'any';
+        applyFilters();
+      });
+    });
+
+    search?.addEventListener('input', () => applyFilters());
+    clearButton?.addEventListener('click', () => {
+      selected.clear();
+      matchMode = 'any';
+      if (search instanceof HTMLInputElement) {
+        search.value = '';
+        search.focus();
+      }
+      applyFilters();
+    });
+    window.addEventListener('popstate', readLocation);
+    explorer.dataset.enhanced = 'true';
+    readLocation();
+  }
+</script>

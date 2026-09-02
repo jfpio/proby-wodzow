@@ -5,6 +5,7 @@ contentType: trial
 order: 67
 trialNumber: 67
 traits: ["Siła woli cierpliwość"]
+traitCategories: ["samodyscyplina", "sprawnosc"]
 printedPages: [89]
 pdfPages: [95]
 status: ocr-beta

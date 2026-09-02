@@ -5,6 +5,7 @@ contentType: trial
 order: 34
 trialNumber: 34
 traits: ["Spryt", "wnioskowanie", "inteligencja", "tropienie"]
+traitCategories: ["pomyslowosc", "teren"]
 printedPages: [83]
 pdfPages: [89]
 status: ocr-beta

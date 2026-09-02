@@ -5,6 +5,7 @@ contentType: trial
 order: 1
 trialNumber: 1
 traits: ["Rzetelność", "spryt", "zaradność", "cierpliwość"]
+traitCategories: ["pomyslowosc", "zaradnosc", "samodyscyplina", "odpowiedzialnosc"]
 printedPages: [77]
 pdfPages: [83]
 status: ocr-beta

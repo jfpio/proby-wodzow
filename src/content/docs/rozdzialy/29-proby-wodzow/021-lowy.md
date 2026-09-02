@@ -5,6 +5,7 @@ contentType: trial
 order: 21
 trialNumber: 21
 traits: ["Tropienie", "spryt", "pomysłowość"]
+traitCategories: ["pomyslowosc", "teren"]
 printedPages: [81]
 pdfPages: [87]
 status: ocr-beta

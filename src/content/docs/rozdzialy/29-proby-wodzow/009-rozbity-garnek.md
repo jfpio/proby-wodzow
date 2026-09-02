@@ -5,6 +5,7 @@ contentType: trial
 order: 9
 trialNumber: 9
 traits: ["Zaradność", "tajemniczość", "cierpliwość"]
+traitCategories: ["zaradnosc", "samodyscyplina"]
 printedPages: [78]
 pdfPages: [84]
 status: ocr-beta

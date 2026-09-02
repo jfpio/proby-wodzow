@@ -5,6 +5,7 @@ contentType: trial
 order: 52
 trialNumber: 52
 traits: ["Szybkość decyzji", "odwaga", "ryzyko", "siła mięśni", "zaradność"]
+traitCategories: ["zaradnosc", "odwaga", "sprawnosc", "planowanie"]
 printedPages: [86]
 pdfPages: [92]
 status: ocr-beta

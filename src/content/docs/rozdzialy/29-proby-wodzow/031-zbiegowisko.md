@@ -5,6 +5,7 @@ contentType: trial
 order: 31
 trialNumber: 31
 traits: ["Inicjatywa", "pomysłowość", "pogoda ducha", "wiara we własne siły", "siła woli"]
+traitCategories: ["pomyslowosc", "odwaga", "samodyscyplina", "sprawnosc", "planowanie"]
 printedPages: [82]
 pdfPages: [88]
 status: ocr-beta

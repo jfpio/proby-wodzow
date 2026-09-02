@@ -5,6 +5,7 @@ contentType: trial
 order: 75
 trialNumber: 75
 traits: ["Orjentowanie się bystrość"]
+traitCategories: ["pomyslowosc", "teren"]
 printedPages: [90]
 pdfPages: [96]
 status: ocr-beta

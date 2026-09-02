@@ -28,6 +28,80 @@ BASE = "/proby-wodzow"
 PUBLIC_SITE = "https://jfpio.github.io/proby-wodzow"
 
 
+# The book uses 123 source spellings and compound labels for traits. Keep those
+# labels intact, but also expose a deliberately small editorial taxonomy for
+# practical browsing. The categories are aids for discovery, not quotations
+# from the 1935 edition.
+TRIAL_FACETS = [
+    {
+        "key": "pomyslowosc",
+        "label": "Pomysłowość i spryt",
+        "description": "Rozwiązywanie problemów, wnioskowanie, inicjatywa i nieszablonowe pomysły.",
+        "terms": ["spryt", "pomyslow", "inteligenc", "wnioskowan", "bystro", "dowcip", "inicjatyw", "przedsiebior"],
+    },
+    {
+        "key": "zaradnosc",
+        "label": "Zaradność i praktyczność",
+        "description": "Samodzielne radzenie sobie oraz praktyczne umiejętności terenowe i codzienne.",
+        "terms": ["zarad", "samowystar", "wpraw", "technik", "gotowan", "wezly", "zarobk", "obrona przeciwgaz", "przeprawa"],
+    },
+    {
+        "key": "odwaga",
+        "label": "Odwaga i pewność siebie",
+        "description": "Podejmowanie wyzwań, działanie mimo obawy i wiara we własne możliwości.",
+        "terms": ["odwaga", "zimna krew", "ryzyko", "pewnosc siebie", "wiara we wlasne sily", "gotowosc", "strach", "pogoda ducha"],
+    },
+    {
+        "key": "samodyscyplina",
+        "label": "Wytrwałość i samokontrola",
+        "description": "Cierpliwość, siła woli, skupienie, opanowanie i konsekwencja.",
+        "terms": ["cierpliw", "sila woli", "wytrwal", "opanowanie", "karnosc", "skupienie", "podzielnosc uwagi", "poczucie obowiazku"],
+    },
+    {
+        "key": "sprawnosc",
+        "label": "Siła i sprawność fizyczna",
+        "description": "Siła, kondycja, szybkość, zwinność oraz odporność na trud i niedostatek.",
+        "terms": ["sila", "wytrzym", "wyrobienie fizyczne", "skok w dal", "szybkosc", "zwin"],
+    },
+    {
+        "key": "zrecznosc",
+        "label": "Zręczność i celność",
+        "description": "Koordynacja ruchowa, równowaga, precyzja i pewność ręki.",
+        "terms": ["zrecz", "celnosc", "pewnosc reki", "rownowag", "opanowanie ruchow", "dotyk"],
+    },
+    {
+        "key": "obserwacja",
+        "label": "Spostrzegawczość i ocena",
+        "description": "Uważność, pamięć, dokładność i ocenianie czasu, odległości lub innych wielkości.",
+        "terms": ["spostrzeg", "pamiec", "dokladnosc", "ocena", "powonienia", "podzielnosc uwagi", "skupienie", "zaciekawienie"],
+    },
+    {
+        "key": "teren",
+        "label": "Orientacja, tropienie i przyroda",
+        "description": "Poruszanie się w terenie, wywiad, tropienie i poznawanie przyrody.",
+        "terms": ["tropien", "wywiad", "orjent", "orient", "szukanie polnocy", "ptak", "drzew", "przyrod", "teren"],
+    },
+    {
+        "key": "odpowiedzialnosc",
+        "label": "Rzetelność i odpowiedzialność",
+        "description": "Obowiązkowość, uczciwość, honor, ofiarność i działanie dla wspólnej sprawy.",
+        "terms": ["rzeteln", "odpowiedzial", "obowiaz", "uczciw", "honor", "ofiarn", "dobro sprawy", "obrona"],
+    },
+    {
+        "key": "tworczosc",
+        "label": "Twórczość i komunikacja",
+        "description": "Muzyka, słowo, obraz, ekspresja, estetyka i przygotowanie obrzędowe.",
+        "terms": ["muzykal", "charakteryz", "pismo obrazk", "wyrazania sie", "poczucie piekna", "obrzed", "piosenk", "literat"],
+    },
+    {
+        "key": "planowanie",
+        "label": "Planowanie i decyzje",
+        "description": "Rozważne planowanie, szybkie decyzje, inicjatywa oraz ocena czasu.",
+        "terms": ["planowan", "roztrop", "decyzj", "przedsiebior", "inicjatyw", "orjentacja czasu", "ocena czasu"],
+    },
+]
+
+
 @dataclass(frozen=True)
 class Block:
     text: str
@@ -181,6 +255,39 @@ def slugify(value: str) -> str:
     normalized = unicodedata.normalize("NFKD", value.translate(str.maketrans({"ł": "l", "Ł": "L"})))
     ascii_value = normalized.encode("ascii", "ignore").decode("ascii").lower()
     return re.sub(r"[^a-z0-9]+", "-", ascii_value).strip("-")
+
+
+def fold_for_match(value: str) -> str:
+    normalized = unicodedata.normalize("NFKD", value.translate(str.maketrans({"ł": "l", "Ł": "L"})))
+    ascii_value = normalized.encode("ascii", "ignore").decode("ascii").casefold()
+    return re.sub(r"\s+", " ", ascii_value).strip()
+
+
+def trial_facet_keys(traits: list[str]) -> list[str]:
+    haystack = fold_for_match(" ".join(traits))
+    return [
+        str(facet["key"])
+        for facet in TRIAL_FACETS
+        if any(term in haystack for term in facet["terms"])
+    ]
+
+
+def facet_index(trials: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    counts = {
+        str(facet["key"]): sum(
+            str(facet["key"]) in trial["traitCategories"] for trial in trials
+        )
+        for facet in TRIAL_FACETS
+    }
+    return [
+        {
+            "key": facet["key"],
+            "label": facet["label"],
+            "description": facet["description"],
+            "count": counts[str(facet["key"])],
+        }
+        for facet in TRIAL_FACETS
+    ]
 
 
 def yaml_string(value: str) -> str:
@@ -444,6 +551,8 @@ def write_trials(
         body = blocks_to_markdown(
             body_blocks, document=route, report=line_breaks, figures=figures
         )
+        plain_text = markdown_to_text(body).strip()
+        trait_categories = trial_facet_keys(traits)
         traits_text = ", ".join(traits)
         traits_note = (
             f"**Ćwiczone cechy:** {traits_text}."
@@ -462,7 +571,11 @@ def write_trials(
             order=number,
             printed_pages=printed_pages,
             pdf_pages=pdf_pages,
-            extra=[f"trialNumber: {number}", f"traits: {json.dumps(traits, ensure_ascii=False)}"],
+            extra=[
+                f"trialNumber: {number}",
+                f"traits: {json.dumps(traits, ensure_ascii=False)}",
+                f"traitCategories: {json.dumps(trait_categories, ensure_ascii=False)}",
+            ],
             sidebar_label=f"{number}. {title}",
         )
         write_document(
@@ -475,10 +588,16 @@ def write_trials(
                 "number": number,
                 "title": title,
                 "route": route,
+                "path": f"{BASE}/{route}/",
+                "url": f"{PUBLIC_SITE}/{route}/",
                 "traits": traits,
+                "traitCategories": trait_categories,
+                "text": plain_text,
                 "printedPages": printed_pages,
                 "pdfPages": pdf_pages,
+                "pdfUrl": f"{PUBLIC_SITE}/book/proby-wodzow.pdf#page={pdf_pages[0]}",
                 "sourceUrl": POLONA_URL,
+                "status": "ocr-beta",
                 "numbering": "editorial",
             }
         )
@@ -672,9 +791,6 @@ def write_special_chapters(
     proby_intro = blocks_to_markdown(
         intro_blocks, document="rozdzialy/29-proby-wodzow", report=line_breaks, figures=figures
     )
-    trial_links = "\n".join(
-        f"{item['number']}. [{item['title']}]({BASE}/{item['route']}/)" for item in trial_index
-    )
     pdf_pages = sorted({block.pdf_page for block in proby_segment})
     frontmatter = document_frontmatter(
         title="Próby wodzów",
@@ -690,8 +806,10 @@ def write_special_chapters(
         + "\n\n"
         + proby_intro
         + "\n\n## 85 prób dzielności\n\n"
-        + "Numery poniżej zostały dodane wyłącznie dla nawigacji wydania cyfrowego.\n\n"
-        + trial_links
+        + "Próby można przeglądać jako kafelki, przeszukiwać i filtrować według ćwiczonych cech. "
+        + "Kategorie filtrów są redakcyjnym ułatwieniem, a oryginalne określenia cech pozostają widoczne przy każdej próbie.\n\n"
+        + f"[Znajdź próbę dla swojej drużyny]({BASE}/)\n\n"
+        + f"[Otwórz pierwszą próbę w kolejności książki]({BASE}/{trial_index[0]['route']}/)."
         + "\n\n"
         + source_note(pdf_pages)
     )
@@ -701,30 +819,38 @@ def write_special_chapters(
 def write_home() -> None:
     frontmatter = [
         "title: Próby wodzów",
-        "description: Cyfrowa transkrypcja książki L. Ungeheuera „Próby wodzów” z 1935 roku.",
+        "description: Wyszukaj i filtruj 85 prób dzielności według ćwiczonych cech.",
+        "template: splash",
         "pagefind: false",
+        "tableOfContents: false",
         "editUrl: false",
     ]
-    body = f'''<img class="book-cover-inline" src="{BASE}/book/cover.webp" alt="Karta tytułowa książki Próby wodzów z 1935 roku" />
+    body = f'''import TrialExplorer from '../../components/TrialExplorer.astro';
 
-**Cyfrowa transkrypcja wydania lwowskiego z 1935 roku.**
+<p class="explorer-kicker">Baza 85 prób dzielności z 1935 roku</p>
+
+Znajdź krótki harc odpowiadający cechom, które chcesz ćwiczyć w zastępie lub drużynie. Możesz łączyć kilka kategorii, przeszukiwać pełną treść i udostępnić gotowy zestaw filtrów przez adres strony.
+
+<TrialExplorer />
+
+## Książka jako kontekst historyczny
+
+<img class="book-cover-inline" src="{BASE}/book/cover.webp" alt="Karta tytułowa książki Próby wodzów z 1935 roku" />
+
+To publiczna wersja beta transkrypcji książki **L. Ungeheuera**, wydanej we Lwowie przez „Skauta” w 1935 roku. Głównym narzędziem strony jest powyższa baza prób; pozostałe rozdziały, „widma harców” i historyczne formy pracy zachowujemy jako kontekst źródłowy.
 
 <p class="book-actions">
-  <a href="{BASE}/rozdzialy/01-wstep/">Czytaj od początku</a>
-  <a href="{BASE}/rozdzialy/29-proby-wodzow/001-wykrzesac-ogien/">Przeglądaj próby dzielności</a>
+  <a href="{BASE}/rozdzialy/01-wstep/">Czytaj książkę od początku</a>
+  <a href="{BASE}/spis-tresci/">Zobacz spis treści</a>
   <a href="{POLONA_URL}">Zobacz w Polonie</a>
   <a href="{BASE}/book/proby-wodzow.pdf">Pobierz oryginalny PDF</a>
 </p>
 
-## Wydanie cyfrowe
+## Dla modeli językowych
 
-To publiczna wersja beta wiernej transkrypcji książki **L. Ungeheuera**, wydanej we Lwowie przez „Skauta” w 1935 roku.
+Do dopasowywania prób do opisu harcerza najlepiej użyć [ustrukturyzowanego indeksu JSON]({BASE}/book/trials.json). Zawiera pełną treść każdej próby, oryginalne określenia cech, kategorie redakcyjne i trwały adres strony.
 
-Książka obejmuje 29 pozycji spisu rzeczy, **13 przykładów widm harców**, słownik **39 historycznych znaków** i **85 prób dzielności**. Każda próba ma własny adres i odsyłacz do skanu.
-
-## Użycie z modelami językowymi
-
-- [Instrukcja i indeks linków]({BASE}/llms.txt)
+- [Instrukcja dopasowywania i indeks linków]({BASE}/llms.txt)
 - [Pełna transkrypcja w Markdown]({BASE}/book/proby-wodzow.md)
 - [Pełna transkrypcja w TXT]({BASE}/book/proby-wodzow.txt)
 
@@ -732,7 +858,7 @@ Książka obejmuje 29 pozycji spisu rzeczy, **13 przykładów widm harców**, s�
 
 Skan pobrano z [Polony / Biblioteki Narodowej]({POLONA_URL}). Rekord Polony oznacza obiekt jako **„Domena Publiczna”**. Tekst pozyskano przy użyciu Mistral OCR 4.1; pisowni wydania nie modernizowano.
 
-> **Status: transkrypcja OCR — wersja beta.** Błędy rozpoznania można poprawiać przez odsyłacz „Edytuj stronę”.'''
+> **Status: transkrypcja OCR — wersja beta.** Kategorie filtrów są współczesnym, redakcyjnym ułatwieniem i nie występują w oryginale. Historyczne propozycje należy dostosować do wieku uczestników oraz współczesnych zasad bezpieczeństwa i ochrony dzieci.'''
     write_document(DOCS / "index.mdx", frontmatter, body)
 
 
@@ -757,6 +883,8 @@ def write_about() -> None:
 Skan przetworzono modelem **Mistral OCR 4.1**. Zachowano surowe odpowiedzi OCR, generowany Markdown oraz gotową stronę. Pisownia wydania z 1935 roku nie jest modernizowana; korekty obejmują oczywiste błędy rozpoznania, techniczne przeniesienia wyrazów i sztuczne podziały akapitów.
 
 Słownik znaków i wszystkie zestawienia „widm” wykorzystują wycinki z oryginalnego skanu wraz z dostępnymi podpisami tekstowymi. Techniczne numery 85 prób zostały dodane tylko dla nawigacji i nie występują w oryginale.
+
+Na stronie głównej próby można filtrować według 11 kategorii redakcyjnych. Porządkują one 123 warianty i złożone określenia cech występujące w źródle, ale nie zastępują ich: zapis autora pozostaje widoczny na kafelkach, stronach prób i w indeksie JSON.
 
 ## Proweniencja pliku
 
@@ -836,14 +964,25 @@ def write_exports(chapters: list[dict[str, Any]], widma: list[dict[str, Any]], t
     (PUBLIC_BOOK / "proby-wodzow.md").write_text(full_markdown, encoding="utf-8")
     (PUBLIC_BOOK / "proby-wodzow.txt").write_text(markdown_to_text(full_markdown), encoding="utf-8")
     (ROOT / "public" / "llms-full.txt").write_text(markdown_to_text(full_markdown), encoding="utf-8")
-    llms = f'''# Próby wodzów
+    llms = f'''# Próby wodzów — indeks dla modeli językowych
 
-Cyfrowa transkrypcja książki L. Ungeheuera z 1935 roku.
+Cyfrowa transkrypcja książki L. Ungeheuera z 1935 roku. Głównym zastosowaniem strony jest dobieranie krótkich prób dzielności do cech, które drużynowy chce ćwiczyć.
+
+## Zalecane źródło do dopasowania
+
+- Ustrukturyzowany indeks 85 prób: {PUBLIC_SITE}/book/trials.json
+- Pole `traits` zachowuje określenia cech z książki, łącznie z historyczną pisownią.
+- Pole `traitCategories` zawiera współczesne kategorie redakcyjne służące wyłącznie do wyszukiwania.
+- Pole `text` zawiera pełną treść próby, a `url` prowadzi do strony czytelnej dla człowieka.
+- Obiekt `facets` na początku pliku opisuje wszystkie kategorie redakcyjne i liczbę przypisanych prób.
+
+Przy doborze najpierw dopasuj potrzeby opisanego harcerza do `traitCategories`, następnie sprawdź `traits` i `text`. Zwróć tytuł, krótkie uzasadnienie i pole `url`. Nie traktuj kategorii redakcyjnych jako słów autora. Uwzględnij wiek, warunki i współczesne zasady bezpieczeństwa; opis historyczny nie jest sam w sobie instrukcją bezpiecznego przeprowadzenia zajęć.
+
+## Pozostałe zasoby
 
 - Pełny tekst: {PUBLIC_SITE}/llms-full.txt
 - Markdown: {PUBLIC_SITE}/book/proby-wodzow.md
 - TXT: {PUBLIC_SITE}/book/proby-wodzow.txt
-- Indeks 85 prób: {PUBLIC_SITE}/book/trials.json
 - Słownik 39 znaków: {PUBLIC_SITE}/book/symbols.json
 - Źródło: {POLONA_URL}
 - Prawa: Domena Publiczna według rekordu Polony
@@ -962,7 +1101,24 @@ def main() -> None:
     write_about()
     write_toc(chapters, widma, trials)
 
-    trial_payload = {"status": "ocr-beta", "count": len(trials), "numbering": "editorial", "trials": trials}
+    trial_payload = {
+        "schemaVersion": 2,
+        "status": "ocr-beta",
+        "count": len(trials),
+        "numbering": "editorial",
+        "categoryNote": "traitCategories to redakcyjne ułatwienia wyszukiwania; traits zachowuje zapis źródłowy.",
+        "matchingGuide": {
+            "purpose": "Dobieranie prób do cech, które drużynowy chce ćwiczyć.",
+            "steps": [
+                "Dopasuj opis harcerza do traitCategories.",
+                "Sprawdź źródłowe traits oraz pełną treść text.",
+                "Zwróć title, krótkie uzasadnienie i url.",
+            ],
+            "caution": "Uwzględnij wiek, warunki i współczesne zasady bezpieczeństwa; tekst pochodzi z 1935 roku.",
+        },
+        "facets": facet_index(trials),
+        "trials": trials,
+    }
     (ROOT / "data" / "trials.json").write_text(json.dumps(trial_payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     (PUBLIC_BOOK / "trials.json").write_text(json.dumps(trial_payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     # `data/widma.json` is the verified source registry produced by

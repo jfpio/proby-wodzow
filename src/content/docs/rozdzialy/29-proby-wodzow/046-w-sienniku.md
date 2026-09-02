@@ -5,6 +5,7 @@ contentType: trial
 order: 46
 trialNumber: 46
 traits: ["Zręczność", "cierpliwość"]
+traitCategories: ["samodyscyplina", "zrecznosc"]
 printedPages: [85]
 pdfPages: [91]
 status: ocr-beta

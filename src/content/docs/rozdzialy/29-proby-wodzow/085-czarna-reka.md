@@ -5,6 +5,7 @@ contentType: trial
 order: 85
 trialNumber: 85
 traits: ["Siła woli", "opanowanie", "spryt"]
+traitCategories: ["pomyslowosc", "samodyscyplina", "sprawnosc"]
 printedPages: [92]
 pdfPages: [98]
 status: ocr-beta

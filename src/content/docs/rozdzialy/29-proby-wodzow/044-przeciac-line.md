@@ -5,6 +5,7 @@ contentType: trial
 order: 44
 trialNumber: 44
 traits: ["Pomysłowość", "cierpliwość", "siła woli"]
+traitCategories: ["pomyslowosc", "samodyscyplina", "sprawnosc"]
 printedPages: [85]
 pdfPages: [91]
 status: ocr-beta

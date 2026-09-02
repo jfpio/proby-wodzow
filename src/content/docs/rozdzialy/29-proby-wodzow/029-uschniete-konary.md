@@ -5,6 +5,7 @@ contentType: trial
 order: 29
 trialNumber: 29
 traits: ["Samowystarczalność. Zaradność", "pewność ręki", "celność"]
+traitCategories: ["zaradnosc", "zrecznosc"]
 printedPages: [82]
 pdfPages: [88]
 status: ocr-beta

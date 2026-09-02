@@ -5,6 +5,7 @@ contentType: trial
 order: 56
 trialNumber: 56
 traits: ["Inteligencja", "umiejętność", "wyrażania się"]
+traitCategories: ["pomyslowosc", "tworczosc"]
 printedPages: [87]
 pdfPages: [93]
 status: ocr-beta
