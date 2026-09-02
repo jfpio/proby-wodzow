@@ -72,11 +72,16 @@ def frontmatter(path: Path) -> dict[str, object]:
 
 
 def verify_pdf_and_ocr() -> None:
-    for path in (SOURCE_PDF, PUBLIC_PDF):
-        require(path.exists(), f"Brak PDF-u: {path.relative_to(ROOT)}")
-        if path.exists():
-            require(path.stat().st_size == EXPECTED_SIZE, f"Niepoprawny rozmiar {path.name}")
-            require(sha256(path) == EXPECTED_HASH, f"Niepoprawna suma SHA-256 {path.name}")
+    # The workspace keeps an additional source copy for OCR reruns, while the
+    # repository intentionally contains only the identical public copy used by
+    # the site. CI must verify the published PDF without requiring duplication.
+    require(PUBLIC_PDF.exists(), f"Brak PDF-u: {PUBLIC_PDF.relative_to(ROOT)}")
+    pdfs = [PUBLIC_PDF]
+    if SOURCE_PDF.exists():
+        pdfs.insert(0, SOURCE_PDF)
+    for path in pdfs:
+        require(path.stat().st_size == EXPECTED_SIZE, f"Niepoprawny rozmiar {path.name}")
+        require(sha256(path) == EXPECTED_HASH, f"Niepoprawna suma SHA-256 {path.name}")
 
     manifest = load_json(ROOT / "data" / "ocr" / "manifest.json")
     source = manifest.get("source", {})
