@@ -310,6 +310,7 @@ body {
 .trial-facets__list {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 0.45rem;
 }
 
@@ -319,6 +320,7 @@ body {
   appearance: none;
   border: 1px solid var(--sl-color-gray-4);
   border-radius: 999px;
+  margin: 0;
   color: var(--sl-color-gray-1);
   background: color-mix(in srgb, var(--sl-color-black) 88%, transparent);
   font: inherit;
@@ -378,12 +380,18 @@ body {
 
 .trial-match-mode div {
   display: inline-flex;
+  align-items: center;
   gap: 0.3rem;
 }
 
 .trial-match-mode button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 1.85rem;
   padding: 0.28rem 0.58rem;
   font-size: 0.75rem;
+  line-height: 1.2;
 }
 
 .trial-clear {
