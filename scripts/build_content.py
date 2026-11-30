@@ -26,6 +26,7 @@ PUBLIC_BOOK = ROOT / "public" / "book"
 POLONA_URL = "https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0"
 BASE = "/proby-wodzow"
 PUBLIC_SITE = "https://jfpio.github.io/proby-wodzow"
+EDITOR_CREDIT = "Opracowanie wydania cyfrowego: hm. Jan Piotrowski HR"
 
 
 # The book uses 123 source spellings and compound labels for traits. Keep those
@@ -854,7 +855,7 @@ Do dopasowywania prób do opisu harcerza najlepiej użyć [ustrukturyzowanego in
 - [Pełna transkrypcja w Markdown]({BASE}/book/proby-wodzow.md)
 - [Pełna transkrypcja w TXT]({BASE}/book/proby-wodzow.txt)
 
-**Opracowanie wydania cyfrowego: hm. Jan Piotrowski HR**
+**{EDITOR_CREDIT}**
 
 ## Źródło i prawa
 
@@ -940,6 +941,7 @@ def markdown_to_text(markdown: str) -> str:
 
 def write_exports(chapters: list[dict[str, Any]], widma: list[dict[str, Any]], trials: list[dict[str, Any]]) -> None:
     paths: list[Path] = []
+    trials_by_path = {DOCS / f"{trial['route']}.md": trial for trial in trials}
     for chapter in chapters:
         if chapter["number"] == 23:
             paths.append(DOCS / "rozdzialy" / "23-widma-harcow" / "index.md")
@@ -947,7 +949,7 @@ def write_exports(chapters: list[dict[str, Any]], widma: list[dict[str, Any]], t
             paths.extend(DOCS / f"{item['route']}.md" for item in widma)
         elif chapter["number"] == 29:
             paths.append(DOCS / "rozdzialy" / "29-proby-wodzow" / "index.md")
-            paths.extend(DOCS / f"{item['route']}.md" for item in trials)
+            paths.extend(trials_by_path)
         else:
             paths.append(DOCS / f"{chapter['route']}.md")
     sections = [
@@ -955,11 +957,27 @@ def write_exports(chapters: list[dict[str, Any]], widma: list[dict[str, Any]], t
         "",
         "L. Ungeheuer, Lwów: „Skaut”, 1935.",
         "",
+        EDITOR_CREDIT,
+        f"Wydanie cyfrowe: {PUBLIC_SITE}/",
+        "",
         f"Źródło: {POLONA_URL} — Domena Publiczna według rekordu Polony.",
+        "",
+        beta_notice(),
         "",
     ]
     for path in paths:
-        sections.append(strip_frontmatter(path.read_text(encoding="utf-8")))
+        body = strip_frontmatter(path.read_text(encoding="utf-8"))
+        body = body.removeprefix(beta_notice()).lstrip()
+        body = re.sub(r'\n*<p class="source-note">[^\n]*</p>\Z', "", body).rstrip()
+        if trial := trials_by_path.get(path):
+            body = re.sub(r'^<p class="editorial-number">[^\n]*</p>\n\n', "", body)
+            sections.extend([
+                f"### {trial['number']}. {trial['title']}",
+                "",
+                f"Strona próby: {trial['url']}",
+                "",
+            ])
+        sections.append(body)
         sections.append("")
     full_markdown = "\n".join(sections).strip() + "\n"
     PUBLIC_BOOK.mkdir(parents=True, exist_ok=True)

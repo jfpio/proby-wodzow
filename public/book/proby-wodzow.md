@@ -2,6 +2,9 @@
 
 L. Ungeheuer, Lwów: „Skaut”, 1935.
 
+Opracowanie wydania cyfrowego: hm. Jan Piotrowski HR
+Wydanie cyfrowe: https://jfpio.github.io/proby-wodzow/
+
 Źródło: https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0 — Domena Publiczna według rekordu Polony.
 
 > **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
@@ -40,10 +43,6 @@ Zagadnienia te sprowadzają się zatem do wyrobienia starszyzny, (harcmistrzów 
 
 Praca niniejsza ma za zadanie wykazać w poszczególnych gawędach istotę Ruchu Harcerskiego.
 
-<p class="source-note">Źródło: strony drukowane 7–9; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=13">strony PDF 13–15</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
-
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
 Harcerstwo powstało jako ruch młodych ludzi, rwących się w poczuciu prawości ku najwyższym ideałom ludzkości.
 
 Na niebotyczne ideały harcerstwo wejrzało odważnie. Całą swoją zbiorową wolę zwraca w kierunku ideału.
@@ -69,10 +68,6 @@ Jeżeli harcerz ustosunkuje się pozytywnie do haseł Ruchu — to w zdrowym zas
 Etap trzeci. Harcerz wyczuwa już, że tak powiem, zbliska swój ideał — ideał swojego Ruchu. Wydobył z siebie takie wartości, które mu pozwalają pewnie iść naprzód.
 
 Poczucie pewności własnych wartości, sił swoich, każe mu oglądać się na gromadę bliźnich, niezawsze znających Hasło. — Każe mu krzyczeć całą piersią przepełnionem uczuciem bliskości szczęścia — ideału. — Za mną! Hura! — Rodzi się **WÓDZ**.
-
-<p class="source-note">Źródło: strony drukowane 9–10; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=15">strony PDF 15–16</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
-
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
 
 Człowiek.
 
@@ -100,10 +95,6 @@ Z mocy się rodzi i moc daje życiu wszelakiemu.
 
 Tworzy, buduje Ideał Twój: Szczęście wszystkiego stworzenia.
 
-<p class="source-note">Źródło: strony drukowane 10–11; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=16">strony PDF 16–17</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
-
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
 Ideałem wodza osiągalnym w większej lub mniejszej mierze jest szczęście w najszerszem znaczeniu, szczęście ludzkości.
 
 Ludzkość jest zorganizowana ze społeczeństw, rodzin i jednostek, ideałem harcerza będzie zatem szczęście społeczeństw, rodzin i poszczególnych ludzi. Zasadniczo chodzi o jednostki, bo szczęście jednostki jest koniecznym warunkiem szczęścia całości.
@@ -116,10 +107,6 @@ Sił tych nikt nam nie da, nie zdobędziemy ich gdzieś w odosobnieniu.
 
 Siły te drzemią na dnie naszej istoty, musimy je wydobyć, rozwinąć i zahartować w ogniu życia, któremu przecie mają służyć. Im więcej sił dobędziemy, tem rozleglejsze będzie nasze życie, tem większe szanse osiągnięcia pełni szczęścia.
 
-<p class="source-note">Źródło: strony drukowane 11; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=17">strony PDF 17</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
-
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
 Drogę do doskonałości harcerstwo wybiera najkrótszą, choć najtrudniejszą. Pójście przebojem przez życie, które co krok rzuca nam pod nogi przeszkody, zmusza nas do stworzenia sobie programu życiowego.
 
 Aby taki program ułożyć, musi harcerz mieć wiarę w ten plan, musi uwierzyć w jego powodzenie.
@@ -131,10 +118,6 @@ Do poznania sił prowadzi Harcerstwo przez życie ruchliwe, szerokie, pełne prz
 Musi to być takie życie, w którym wszystkie instynkty harcerza, wszelkie władze ducha, umysłu i ciała zdane będą na próbę.
 
 Harcerstwo nie może omijać żadnej dziedziny życia ludzkiego, choćby próba miała być ciężka, choćby początkowo klęski ponosić wypadło.
-
-<p class="source-note">Źródło: strony drukowane 12; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=18">strony PDF 18</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
-
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
 
 Życie jest przedziwnym splotem prac wykonywanych przez siły Przyrody i istot żyjących zarówno w dziedzinie ducha jak i materji.
 
@@ -151,10 +134,6 @@ b) te siły, które właśnie w danym wypadku są potrzebne.
 Siły te raz dobyte stanowią dla harcerza moc, jakiej przeszkoda oprzeć się nie zdoła.
 
 Zdolność szybkiego dobywania i rzucenia w walkę takich mocy, które zawsze i pewnie dają zwycięstwo jest dzielnością harcerza.
-
-<p class="source-note">Źródło: strony drukowane 12–13; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=18">strony PDF 18–19</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
-
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
 
 Wartość Ruchu harcerskiego polega na tem, że głosząc idee i hasła, hasła te w praktyce realizuje.
 
@@ -203,10 +182,6 @@ Przy każdym następnym harcu dobyte siły zapadają się w głąb coraz mniej, 
 Mówimy wtedy, że tworzą one zasadę postępowania.
 
 Takie dopiero siły posiadają dla harcerza największą wartość, bo posłuszne dobrej woli weszły w nałóg walki z przeciwnością.
-
-<p class="source-note">Źródło: strony drukowane 13–15; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=19">strony PDF 19–21</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
-
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
 
 Proces kształcenia dzielności harcerza omówiony w poprzedniej gawędzie, starajmy się wykreślić dla lepszego jego uprzytomnienia a także dla wyciągnięcia odpowiednich wniosków.
 
@@ -260,10 +235,6 @@ W rzeczywistości proces ten jest znacznie bardziej złożony, każdy nowy harc 
 
 Aby harce dały w sumie pełnię życia, muszą wprowadzać ogromną ilość różnych przygód we wszystkich dziedzinach tego życia, wtedy dopiero dadzą jako konkretny rezultat — ogólną dzielność harcerza — wypełnią hasło Ruchu.
 
-<p class="source-note">Źródło: strony drukowane 15–18; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=21">strony PDF 21–24</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
-
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
 Jeżeli przyjmujemy jednostkę do Harcerstwa, to temsamem jednostka ta przyjmuje na siebie ideologię naszego ruchu.
 
 Rzeczą wodza jest tak postawić życie zastępu, aby ten harcerz miał możliwość hasła zasłyszane w harcerstwie realizować.
@@ -281,10 +252,6 @@ Jeżeli harcerz poczuje, że jego marzenia o harcerstwie zostały przez marną r
 Niesłychanym błędem jest przetrzymywanie chłopców przez drużynowego, świadczące tylko o niedołęstwie pseudowodów.
 
 Zastępy marne, szkolarskie, bez życia, bez ducha i ich zastępowi, są największymi szkodnikami nie tylko dla chłopców, ale także dla Ruchu harcerskiego, organizacji i społeczeństwa.
-
-<p class="source-note">Źródło: strony drukowane 18–19; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=24">strony PDF 24–25</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
-
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
 
 Cechą charakteryzującą Harcerstwo jako ruch jest hasło zdobycia ideału, hasło oparte o drzemiącą w duszy ludzkiej żądzę poznania i doznania — ducha harcu.
 
@@ -326,10 +293,6 @@ Harcerz bowiem pragnie w tym wieku nie tylko zaznaczyć się w swojej grupie, al
 
 Wiek chłopców starszych, którzy nabrali już nieco sił do górniejszych lotów, charakteryzuje się pewnym niepokojem duchowym. Czy ideały i hasła są właściwe? Czy są jego własnością? Czy niema lepszych haseł? Chłopiec zaczyna kontrolować swój stosunek do życia, gorączkowo pragnie umocnić w niem swoje stanowisko, dojrzewa fizycznie i umysłowo. Krytycznie ustosunkowuje się do wszelkich autorytetów, sam szuka własnego, chce go zdobyć i uznać. Ma już przecie niebawem pójść w życie szerszego społeczeństwa, a życie to oparte jest na mocnych autorytetach. Gorący to czas dla starszego chłopca. Zastęp jego musi się zewrzeć bardziej jeszcze — albo rozlecieć. Bo i starcia są mocniejsze, wyrównywanie trudniejsze, a współdziałanie konieczne. W tym czasie w zastępie zarysowują się tendencje do tworzenia trójek, dających możliwość dużego zwarcia się, odosobnienia od ogółu, próbowania sił potrzebnych do wypłynięcia na szerokie wody życia.
 
-<p class="source-note">Źródło: strony drukowane 19–21; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=25">strony PDF 25–27</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
-
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
 Do zagadnień ideowych podchodzimy w Harcerstwie od strony duchowej harcerza.
 
 Zrywamy z głądzeniem, z narzucaniem chłopcu pewnych ideałów — wolimy, aby do nich doszedł sam. Chcemy, aby harcerz odkrył sam te ideały w swojej duszy, bo wtedy będą one jego rzeczywistą własnością.
@@ -351,10 +314,6 @@ Kiedy (ideowi zresztą) chłopcy najlepiej się zabawiają, pada jakaś komenda,
 W ogólności gawęda jest nie tylko wtedy, gdy w niej biorą udział wszyscy bez wyjątku harcerze gromady, niekoniecznie przez zabieranie głosu, ale przez przeżywanie tego, o czem się mówi. Inaczej jest uważana za wykład, za coś, co się im narzuca, za nieszkodliwego intruza. Wtedy to harcerze (podświadomie może) wszystkie te piękne i wzniosłe zresztą rzeczy przymierzają do mówiącego. W gawędzie naszej: raczej do siebie. Wtedy to powstaje, że się tak wyraże haro duchowy, mający duże znaczenie dla kształtowania się ideowego profilu harcerza.
 
 Najpotężniejszym czynnikiem ten profil znaczącym są refleksje po aktach życia konkretnego — harcach (oczywiście najszerzej pojętych). Harce znaczą ten profil punktami, gawęda zaś łączy te punkty.
-
-<p class="source-note">Źródło: strony drukowane 22–23; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=28">strony PDF 28–29</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
-
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
 
 Dobre zrozumienie procesów, jakie się odbywają w życiu państwa, społeczeństwa, narodu, człowieka, przyrodzie, technice i t. p. i zdolność zajęcia w przejawach tego życia własnego niezależnego stanowiska, składa się na światopogląd człowieka.
 
@@ -379,10 +338,6 @@ Specjalnie w wieku, w którym się kształtuje pogląd na życie i rzeczy, a wi�
 Harcerz przeżywa wówczas harc swój po raz wtóry, zbiera wrażenia, przeżycia, zdarzenia, łączy w grupy, kojarzy w związki przyczynowe. Potem chciałby zająć własne stanowisko w poznanym przejawie, chce skontrolować swoje sądy, dyskutuje chętnie ze współtowarzyszami tychsamych harców. Niejednokrotnie przyjdzie mu zapoznać się z historią pewnych idei, zasad, zjawisk w przyrodzie i życiu człowieka, — użyje literatury.
 
 Z gawędy tej można wyciągnąć wskazówki praktyczne do urządzenia życia zastępu w okresie jego wielkich przygód — a specjalnie na obozach kształcących wodzów harcerskich.
-
-<p class="source-note">Źródło: strony drukowane 23–24; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=29">strony PDF 29–30</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
-
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
 
 Bytowanie w warunkach, jakie stwarza przyroda żywa i martwa, ma ogromny wpływ na kształtowanie się dzielności harcerza.
 
@@ -416,10 +371,6 @@ Dzielność techniczna musi być w harcerstwie zdobywana tylko przez próby sił
 
 Pod tym kątem patrzy na technikę harcerz i wódz.
 
-<p class="source-note">Źródło: strony drukowane 24–26; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=30">strony PDF 30–32</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
-
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
 Każdą dziedzinę zainteresowań musimy traktować w harcerstwie pod tym kątem, w jakim stopniu ona daje możliwość wykazania sił czyto ducha, ciała czy umysłu harcerza.
 
 Zachodzi pytanie, czy obranie sobie przez zastęp jakiejś specjalności jest wskazane z punktu widzenia metod skautowych. Aby na to pytanie odpowiedzieć, musimy sobie uprzytomnić w jakiej mierze daje obrana dziedzina harcerzowi i zastępowi możliwość doznania i poznania.
@@ -435,10 +386,6 @@ Mamy do wyboru dwie ewentualności:
 Z chwilą osiągnięcia danego celu zainteresowanie specjalnością zanika, niema już bowiem tego realnego sensu uczenia się. Musimy zapamiętać, że technika odgrywa w harcerstwie raczej rolę środka niż celu.
 
 Zastęp, oddający się danej specjalności, nie mającej charakteru jednej z wymienionych wyżej pozbawia się dobrowolnie wielu innych przeżyć i przygód związanych z innemi dziedzinami umiejętności.
-
-<p class="source-note">Źródło: strony drukowane 26–27; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=32">strony PDF 32–33</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
-
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
 
 Każda akcja na większą zakrojona skalę jak: obóz zastępu, obóz drużyny, wycieczka, wędrówka, budowa kajaków, przedstawienie, zimowisko i t. p., aby sprawnie dała zamierzony rezultat i stanowiła konstruktywne ogniwo w życiu zastępu czy drużyny, musi przejść pewne etapy. Będą to: plan, organizowanie, podział pracy, wykonanie, uznanie, i inicjatywa.
 
@@ -499,10 +446,6 @@ Są zastępy, które muszą przeżyć np. pięć obozów, aby wreszcie dojść w
 
 Wiele zależy od wodza i umiejętnego wykorzystania etapów.
 
-<p class="source-note">Źródło: strony drukowane 27–31; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=33">strony PDF 33–37</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
-
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
 Plan pracy zastępu ma za zadanie życie zastępu barwne, bogate, tętniące radością, rozmachem, rozwijać w kierunku dobywania coraz to nowych sił, zdobywania dzielności.
 
 Musi więc być żywy, musi umieć dostosowywać się do chwilowych warunków, aktualnych idei, modnych zamiłowań i zainteresowań harcerzy, wykorzystywać zapał, inicjatywę, żądzę przygód, poznanie, przeżyć, emocji.
@@ -545,10 +488,6 @@ Plan taki ma następujące zalety:
 4) Uwzględnia jedynie harce najaktualniejsze i najmorowsze.
 5) Wyklucza szablon.
 
-<p class="source-note">Źródło: strony drukowane 31–33; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=37">strony PDF 37–39</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
-
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
 Aby osądzić, jakie harce wybrać do planu na najbliższy okres czasu, musi harcmistrz wziąć pod uwagę dwa postulaty:
 
 1) Aktualności, obejmującej zarówno układ warunków i okoliczności, czasu, miejsca, jak i też zainteresowania, zamiłowania, dążności, inicjatywę harcerzy, inicjatywę wodza, władz przełożonych, względy interesu Państwa, społeczeństwa, drużyny, zastępu i t. p.
@@ -571,10 +510,6 @@ Taki ogólny program pracy harcerskiej musi sobie ułożyć harcmistrz sam. Aby 
 
 Dzielność składa się z poszczególnych sił ducha, umysłu i ciała, mających w pełnem życiu harcerza w myśl przyrzeczenia harcerskiego pełnić służbę Bogu, Polsce, Bliźnim i samemu — sobie. Podzielę program na części odpowiadające tym służbom. Nie należy jednak wysnuwać wniosku jakoby te służby dały się od siebie odgrodzić, przeciwnie, służby te zachodzą na siebie tak dalece, że często niełatwo ustalić komu pełni służbę dana siła.
 
-<p class="source-note">Źródło: strony drukowane 34–35; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=40">strony PDF 40–41</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
-
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
 Bóg — Miłość wszechświata  
 Władca siły wszelakiej  
 Nieskończoność  
@@ -588,10 +523,6 @@ Marzenia Twoje o najwyższej Doskonałości i Mocy są najszczerszą modlitwą d
 
 Moc Boża przejawia się w tworach Jego. Im bardziej poznajesz twory tej Mocy, tem bardziej poznajesz Boga.
 
-<p class="source-note">Źródło: strony drukowane 35–36; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=41">strony PDF 41–42</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
-
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
 Polska jako Państwo i Naród jest organizacją sił i dorobków poszczególnych obywateli, żyjących w warunkach, jakie stwarza polskie życie — organizacją mającą jedyny cel: szczęście ogółu.
 
 Nie jest szczęściem jednostki wszystko to, co nie przyczynia się w jakikolwiek sposób do tworzenia siły wspólnej, zbiorowej narodu.
@@ -601,10 +532,6 @@ Każdy dorobek jednostki, który w ten czy inny sposób nie przydaje się drugim
 Potęgę Polski tworzą mocni, niepodlegli i szczęśliwi obywatele, zdolni do aktywnego i konstruktywnego życia.
 
 Harcerstwo jest własnością całej Polski, musi zatem dążyć do wychowania dzielnej i uspołecznionej jednostki, zdolnej zdobyć swoje szczęście. To indywidualne szczęście jednostki, jej zdolności i dorobki musi harcerstwo działające z ramienia Państwa i Narodu wykorzystać do budowania szczęścia drugich.
-
-<p class="source-note">Źródło: strony drukowane 36; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=42">strony PDF 42</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
-
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
 
 Bliźni mój jest takim samym człowiekiem jak i ja.
 
@@ -639,10 +566,6 @@ Rozbroiwszy tak duchy nasze, dojdziemy napewne do porozumienia.
 Jeżeli np. należę do pewnej orjentacji politycznej czy socjalnej, zwalczającej orjentację grupy mojego bliźniego, to jego samego nie mogę traktować jak wroga. Jako człowiek jest dla mnie przedewszystkiem bliźnim.
 
 Jeżeli wychodzę mu naprzeciw z bronią, to z bronią w ręku, nie w zanadrzu, a zanim się spotkamy sprawdzę, czy i on równą broń posiada. Broń moją dać mi musi moja grupa. Wtedy ponoszę odpowiedzialność za dobro i honor mojej grupy, ale i ona odpowiada za broń, jaką mi dała do ręki. — To samo ze strony przeciwnej.
-
-<p class="source-note">Źródło: strony drukowane 37–38; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=43">strony PDF 43–44</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
-
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
 
 Szczęście jednostki jest elementem szczęścia całości. Każda społeczność jest ośrodkiem organizującym szczęście jednostek w szczęśliwość ogólną, dorobki poszczególnych obywateli w dobro powszechne, czynnikiem koordynującym poszczególne wysiłki, umożliwiającym postęp.
 
@@ -681,10 +604,6 @@ Będziesz niezastąpionym, sam niedołężnych wymienisz i dzielnością swoją 
 Znajdziesz podstawy bytu materialne dla siebie i rodziny twojej.
 
 Rodzina twoja współdziałać będzie w duchu kultów twoich, będzie mocnem ogniwem społecznem, obywatelską komórką.
-
-<p class="source-note">Źródło: strony drukowane 38–40; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=44">strony PDF 44–46</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
-
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
 
 I do tego zagadnienia podejść musimy od strony jego znaczenia wychowawczego.
 
@@ -744,10 +663,6 @@ Zarysowana konkretnie w bytowaniu puszczańskim indywidualność musi zachować 
 
 Duszę puszczanina trzeba zachować i w tłumie.
 
-<p class="source-note">Źródło: strony drukowane 40–43; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=46">strony PDF 46–49</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
-
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
 Każdy harc ma swój sens wychowawczy. Wywołuje on niejako na światło dzienne pewien kompleks sił.
 
 Jedne z tych sił — dominanty — występują wyraźnie, inne zaś występują ubocznie lub zgoła przypadkowo. Które z nich w danym harcu wystąpią najmocniej, a które słabiej, zależy od wielu czynników. W pierwszym rzędzie od podejścia samych harcerzy do przeszkody, od sposobu ujęcia i przeprowadzenia harcu przez wodza, wreszcie od okoliczności, zdarzeń, warunków terenowych i t. p.
@@ -787,8 +702,6 @@ Zestawienie większej ilości przykładów najbardziej typowych harców, byłoby
 Harcistrz „linjowy” musi sam sobie sporządzić taki zbiorek i wzbogacać go każdym przeżytym ze swoją gromadą harcem i każdym nowym pomysłem. Każdy taki pomysł-kartka składać się będzie z dwu elementów: a) treści harcu i b) widma tego harcu. Treść trzeba będzie każdorazowo dostosować do aktywności poprzednio już podkreślonej, a widmo do wyrobienia dzielności harcerzy w zastępie.
 
 Pomysły te stanowią plan pracy harcerskiej zastępu, plan żywy i konsekwentny, dający możliwość stałego postępowania w górę w wyrobieniu dzielności harcerskiego zastępu.
-
-<p class="source-note">Źródło: strony drukowane 44–59; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=50">strony PDF 50–65</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
 
 Znaki przepisano z czterech kolejnych stron skanu. Obraz pozostaje źródłem kształtu glifu, a podpis tekstowy zapewnia możliwość wyszukania i odczytania jego znaczenia.
 
@@ -844,10 +757,6 @@ Znaki przepisano z czterech kolejnych stron skanu. Obraz pozostaje źródłem ks
 
 ![Legenda znaków — strona drukowana 48](/proby-wodzow/book/assets/legenda-48.webp)
 
-<p class="source-note">Źródło: strony drukowane 45–48; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=51">strony PDF 51–54</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
-
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
 ## Założenie
 
 Zastęp wyrusza na krótkie, 5 dniowe obozowanie w okolicy od osiedli ludzkich oddalonej conajmniej o 6 km. Każdy harcerz bierze z sobą tylko: nóż i jedną zapałkę, a zastęp siekierę i żywność składającą się z: 2 kg. cukru, ½ kg. soli, i 25 kg. zboża (nie mąki) dowolnego gatunku. Zastęp niczego nie kupuje ani u ludzi nie nabywa, korzystając jedynie z darów przyrody. Zastęp buduje obóz, posługując się jedynie narzędziami przez siebie sporządzonemi.
@@ -865,10 +774,6 @@ Zastęp wyrusza na krótkie, 5 dniowe obozowanie w okolicy od osiedli ludzkich o
   <div class="widmo-row" role="listitem"><img src="/proby-wodzow/book/assets/widma/01-08.webp" alt="" loading="lazy" /><span><strong>pomysłowość</strong><small>pomysłowość, spryt — klin</small></span></div>
 </div>
 
-<p class="source-note">Źródło: strony drukowane 48; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=54">strony PDF 54</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
-
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
 ## Założenie
 
 Harcerz napadnięty przez napastnika, zmuszony użyć siły do odparcia napaści.
@@ -884,10 +789,6 @@ Harcerz napadnięty przez napastnika, zmuszony użyć siły do odparcia napaści
   <div class="widmo-row" role="listitem"><img src="/proby-wodzow/book/assets/widma/02-06.webp" alt="" loading="lazy" /><span><strong>siła fizyczna</strong><small>siła - kultura ciała — róg siły</small></span></div>
 </div>
 
-<p class="source-note">Źródło: strony drukowane 49; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=55">strony PDF 55</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
-
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
 ## Założenie
 
 W czasie wycieczki drużyny zastęp napotyka na swej drodze przeszkody w postaci potoku czy przepaści. Nie tracąc czasu przeprawia się na drugą stronę przygotowując drogę dla swej drużyny, buduje kładkę i. t. p.
@@ -901,10 +802,6 @@ W czasie wycieczki drużyny zastęp napotyka na swej drodze przeszkody w postaci
   <div class="widmo-row" role="listitem"><img src="/proby-wodzow/book/assets/widma/03-04.webp" alt="" loading="lazy" /><span><strong>zaradność</strong><small>pomysłowość, spryt — klin</small></span></div>
   <div class="widmo-row" role="listitem"><img src="/proby-wodzow/book/assets/widma/03-05.webp" alt="" loading="lazy" /><span><strong>wprawa</strong><small>pomysłowość, spryt — klin</small></span></div>
 </div>
-
-<p class="source-note">Źródło: strony drukowane 49; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=55">strony PDF 55</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
-
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
 
 ## Założenie
 
@@ -922,10 +819,6 @@ Aktualny problem, mający duże znaczenie dla życia jednostki, czy też jakiej�
   <div class="widmo-row" role="listitem"><img src="/proby-wodzow/book/assets/widma/04-07.webp" alt="" loading="lazy" /><span><strong>sprawiedliwość</strong><small>sprawiedliwość — waga</small></span></div>
 </div>
 
-<p class="source-note">Źródło: strony drukowane 50; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=56">strony PDF 56</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
-
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
 ## Założenie
 
 Zastęp łącznie z zastępem żeńskim organizuje wycieczkę. Wszyscy jadą wozem lub saniami, na nartach na upatrzone miejsce, tam zapalają ognisko wzgl. kominek (jeśli zima). Następują gry towarzyskie, orkiestra, śpiewy, tańce, niespodzianki czy popisy — kończą herbatką i ze śpiewem wracają do miasta.
@@ -939,10 +832,6 @@ Zastęp łącznie z zastępem żeńskim organizuje wycieczkę. Wszyscy jadą woz
   <div class="widmo-row" role="listitem"><img src="/proby-wodzow/book/assets/widma/05-04.webp" alt="" loading="lazy" /><span><strong>taktowność, rycerskość</strong><small>rycerskość — miecz</small></span></div>
   <div class="widmo-row" role="listitem"><img src="/proby-wodzow/book/assets/widma/05-05.webp" alt="" loading="lazy" /><span><strong>współdziałanie</strong><small>współdziałanie — dwie drogi</small></span></div>
 </div>
-
-<p class="source-note">Źródło: strony drukowane 51; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=57">strony PDF 57</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
-
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
 
 ## Założenie
 
@@ -959,10 +848,6 @@ Dla jakiegoś konkretnego celu jak: zbadanie nowych ścieżek, znalezienie nowej
   <div class="widmo-row" role="listitem"><img src="/proby-wodzow/book/assets/widma/06-06.webp" alt="" loading="lazy" /><span><strong>bystrość</strong><small>spostrzegawczość — oko</small></span></div>
 </div>
 
-<p class="source-note">Źródło: strony drukowane 52; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=58">strony PDF 58</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
-
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
 ## Założenie
 
 Na zimowe wywczasy przybywa zastęp w góry, buduje obóz zimowy i stamtąd urządza wypady dwu lub trzydniowe, na harc idąc narciarski. Zastęp nocuje w śnieżankach, szałasach, grotach i. t. p. Wraca do obozu tylko po świeże zapasy żywności, dla wysuszenia butów, poprawienia sprzętu i t. p.
@@ -976,10 +861,6 @@ Na zimowe wywczasy przybywa zastęp w góry, buduje obóz zimowy i stamtąd urz�
   <div class="widmo-row" role="listitem"><img src="/proby-wodzow/book/assets/widma/07-04.webp" alt="" loading="lazy" /><span><strong>odwaga</strong><small>odwaga — czaszka</small></span></div>
   <div class="widmo-row" role="listitem"><img src="/proby-wodzow/book/assets/widma/07-05.webp" alt="" loading="lazy" /><span><strong>zaradność</strong><small>pomysłowość, spryt — klin</small></span></div>
 </div>
-
-<p class="source-note">Źródło: strony drukowane 53; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=59">strony PDF 59</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
-
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
 
 ## Założenie
 
@@ -998,10 +879,6 @@ Zastęp, będący jednocześnie małym klubem sportowym, wypowiada zapasy w siat
   <div class="widmo-row" role="listitem"><img src="/proby-wodzow/book/assets/widma/08-08.webp" alt="" loading="lazy" /><span><strong>rzetelność</strong><small>rzetelność — znak harcerski</small></span></div>
 </div>
 
-<p class="source-note">Źródło: strony drukowane 54; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=60">strony PDF 60</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
-
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
 ## Założenie
 
 Zastęp przybywa w upatrzone miejsce — każdy harcerz buduje dla siebie szałas i wszystkie potrzebne w nim urządzenia. Zastęp jako całość buduje urządzenia wspólne, jak: maszt, kręgi ogniska, kapliczkę, kuchnię, spiżarnię, latrynę i inne potrzebne. Obóz zbudowany estetycznie, według jakiejś przyjętej zasady. (Zdobnictwo puszczańskie, stosowane).
@@ -1018,10 +895,6 @@ Zastęp przybywa w upatrzone miejsce — każdy harcerz buduje dla siebie szała
   <div class="widmo-row" role="listitem"><img src="/proby-wodzow/book/assets/widma/09-07.webp" alt="" loading="lazy" /><span><strong>samodzielność</strong><small>samodzielność — symbol</small></span></div>
   <div class="widmo-row" role="listitem"><img src="/proby-wodzow/book/assets/widma/09-08.webp" alt="" loading="lazy" /><span><strong>wytrzymałość na trud</strong><small>wytrzymałość — gałąź kosodrzewiu</small></span></div>
 </div>
-
-<p class="source-note">Źródło: strony drukowane 55; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=61">strony PDF 61</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
-
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
 
 ## Założenie
 
@@ -1040,10 +913,6 @@ Zastęp starszy mając za sobą praktykę w budowaniu modeli szybowców i poznaw
   <div class="widmo-row" role="listitem"><img src="/proby-wodzow/book/assets/widma/10-08.webp" alt="" loading="lazy" /><span><strong>pomysłowość</strong><small>pomysłowość, spryt — klin</small></span></div>
 </div>
 
-<p class="source-note">Źródło: strony drukowane 56; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=62">strony PDF 62</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
-
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
 ## Założenie
 
 Ta znana gra polega na tem, że część zastępu obsadza jakiś objekt, np. grupę skał, szczyt pagórka, kępę drzew i stanowi załogę fortecy mającej za zadanie oprzeć się zakusom wroga. Druga część zastępu pragnie „za wszelką cenę” fortecę zdobyć, kierując się w walce z załogą umówionemi z góry zasadami tego harcu.
@@ -1061,10 +930,6 @@ Ta znana gra polega na tem, że część zastępu obsadza jakiś objekt, np. gru
   <div class="widmo-row" role="listitem"><img src="/proby-wodzow/book/assets/widma/11-08.webp" alt="" loading="lazy" /><span><strong>wnioskowanie</strong><small>wnioskowanie — symbol</small></span></div>
 </div>
 
-<p class="source-note">Źródło: strony drukowane 57; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=63">strony PDF 63</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
-
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
 ## Założenie
 
 Zastępowy kreśli kredą na podłodze linję dowolnego kształtu, jako drogę, po której ma przejść każdy z zastępu. Na linji tej ustawia najróżniejsze przeszkody jak: stół, krzesło, ławkę i t. p., po których każdy harcerz ma przejść trzymając położone na deseczce jajo, lub mając na palcach stopy umieszczony jakiś przedmiot jak nóż, polano i. t. p. Kto przejdzie przez wszystkie przeszkody w najkrótszym czasie, a przedmiotu tego nie strąci — wygrywa.
@@ -1079,10 +944,6 @@ Zastępowy kreśli kredą na podłodze linję dowolnego kształtu, jako drogę, 
   <div class="widmo-row" role="listitem"><img src="/proby-wodzow/book/assets/widma/12-05.webp" alt="" loading="lazy" /><span><strong>zwinność</strong><small>zwinność — wąż</small></span></div>
 </div>
 
-<p class="source-note">Źródło: strony drukowane 58; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=64">strony PDF 64</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
-
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
 ## Założenie
 
 Zastęp posuwając się jako straż przednia swojej drużyny w terenie zajętym przez wroga, ma za zadanie zdobyć wszystkie wiadomości o wrogu i o terenie, w którym się znajduje, wiadomości te utrwalić na odpowiednich szkicach i raportach a następnie przesłać je swojemu drużynowemu, utrzymując z nim zresztą, stały kontakt i wykonując po drodze prace przygotowawcze, umożliwiające sprawne przeprawy swojej drużyny.
@@ -1096,10 +957,6 @@ Zastęp posuwając się jako straż przednia swojej drużyny w terenie zajętym 
   <div class="widmo-row" role="listitem"><img src="/proby-wodzow/book/assets/widma/13-04.webp" alt="" loading="lazy" /><span><strong>współdziałanie</strong><small>współdziałanie — dwie drogi</small></span></div>
   <div class="widmo-row" role="listitem"><img src="/proby-wodzow/book/assets/widma/13-05.webp" alt="" loading="lazy" /><span><strong>odpowiedzialność</strong><small>odpowiedzialność — topór</small></span></div>
 </div>
-
-<p class="source-note">Źródło: strony drukowane 59; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=65">strony PDF 65</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
-
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
 
 Zachowania harcerskie można podzielić na dwie kategorie, na:
 
@@ -1117,10 +974,6 @@ Wyzwolenie się tego kultu w formie wyraźnej i jednoznacznej dla każdego w gro
 Poza wpływem na poszczególne jednostki kult taki jest ważnym czynnikiem społecznym zjednoczenia duchowego gromady, podniesienia ducha gromady i wreszcie uznania przewodnictwa wodza.
 
 Harcerska ideologja siły przejawia się jako kult dzielności najchętniej w warunkach bytowania puszczańskiego gromady czy zastępu; wspomniane w poprzedniej gawędzie trzy czynniki życia puszczańskiego: odosobnienie, walka i miłość stwarzają doskonałe podłoże dla kultu.
-
-<p class="source-note">Źródło: strony drukowane 60; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=66">strony PDF 66</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
-
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
 
 Gdy stany duchowe wyrażają się na zewnątrz symbolicznie w formie znaków, przedmiotów, gestów, mowy albo czynności, — powstaje obrzęd. Symbole te nie posiadają wartości bezwzględnej, wartość ich tłumaczy się jedynie przywiązanym do nich kultem, jest jakby wartością odbitą.
 
@@ -1165,10 +1018,6 @@ Dla przykładu zamieszczam na lewym szkicu laskę harcerza w formie widełek tr�
   <figcaption>Przykładowe znaki wypalane na lasce wodza. <a href="/proby-wodzow/book/proby-wodzow.pdf#page=70">Skan: s. 64</a>.</figcaption>
 </figure>
 
-<p class="source-note">Źródło: strony drukowane 61–64; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=67">strony PDF 67–70</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
-
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
 Brak systematycznego planu pracy daje się w harcerstwie bardzo dotkliwie odczuć. Zastęp, a zwłaszcza wódz jego, chce przecie wiedzieć do czego dąży.
 
 Mało wyrobiona i źle przez starszych nastawiona gromada znajduje bardzo często jedyne oparcie o próby harcerskie. Obowiązujące programy prób układa w pewien system, idąc od wiadomości i umiejętności najłatwiejszych do trudniejszych.
@@ -1205,10 +1054,6 @@ Taksamo z mapą. Tak ich w pole wyprowadź, aby błądzili, aby będąc zmuszeni
 
 To tylko jest naszą trwałą własnością, cośmy sami przeżyli.
 
-<p class="source-note">Źródło: strony drukowane 65–67; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=71">strony PDF 71–73</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
-
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
 Harcerstwo jest własnością Polski. Harcerstwo jest dla wszystkich, ma służyć wszystkim. Ambicją tego Ruchu jest ogarnąć sobą całe życie polskie, każdy jego przejaw zarówno prywatny, jak i też publiczny. Wierzymy harcerze, że Ruch nasz kształtując indywidualności i uspołeczniając je, buduje silnego człowieka, — nowego Polaka, — obywatela! Jeżeli harcerstwo wierzy w to, że rzeczywiście w praktyce buduje — to, mając genjalne sposoby, musi zawładnąć życiem polskiem. Abstrahuję w tej chwili od trudności, jakie nasuwa upowszechnienie prawa harcerskiego. W przyszłości bowiem prawo harcerskie będzie musiało charakteryzować konkretnie i wyraźnie istotę Ruchu: ideologię miłości, dzielności i siły.
 
 Aby zawładnąć życiem codziennem jednostek i społeczności (szkoła, warsztat pracy, rodzina, organizacje, towarzystwa i i.) — harcerstwo musi się zewrzeć wewnętrznie, musi skupić całą wolę i siły do tego aktu — nie może zatem przedwcześnie otworzyć bram dla wszystkich przybyszów z zewnątrz. Musimy dla Ruchu zdobywać człowieka za człowiekiem nie sztuczną propagandą, przymusem czy przynętą, ale własną siłą, sugestją naszej mocy. Następnie harcerstwo a specjalnie zastęp harcerski jako zasadnicza komórka ruchu zdobywać będzie dla każdej jednostki jej człowieczeństwo, osobowość i dzielność, wykuje z niej harcerza — wodza.
@@ -1218,10 +1063,6 @@ Wodza, bo jeśli do nas ma należeć rzeczywistość polska, to każdy z nas jes
 Każdy harcerz musi stanąć na takim poziomie wyrobienia, aby każdej chwili potrafił na swoim najbliższym odcinku pracy objąć dowództwo. — Jest to zresztą ideałem każdego żołnierza i obywatela.
 
 **Każdy harcerz musi być wodzem** czy to na polu działania społecznego, pracy zawodowej, czy nauki, czy też jakiejkolwiek bądź innej obranej dziedziny życia — wodzem, który nie tylko potrafi pchać własne taczki życia, ale potrafi także w dzielności swej drogi słabszym torować, być czynnikiem ich doskonalenia. W założeniu takiem jest harcerstwo elitą siły.
-
-<p class="source-note">Źródło: strony drukowane 67–68; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=73">strony PDF 73–74</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
-
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
 
 Wszechwymiarowość życia harcerskiego, głoszone ideowo społeczny, mający kształtować, a kiedyś decydować w życiu polskiem, to musimy zbudzić zmysł odpowiedzialności naszego Ruchu za tak szeroko zakreślone zamysły.
 
@@ -1286,10 +1127,6 @@ Zastępowi poznają tu tajniki metod skautowych; tu próbuje się nowe pomysły 
 ## e) Wychowanie wodza uzupełnia się, wykańcza i sprawdza w „próbie wodzów”
 
 Przejście harcerza do stanu wodzów stanowi punkt charakterystyczny w jego życiu skautowem. Moment ten musi się silnie zaznaczyć i wywrzeć piętno na jego samopoczuciu wychowawczem. Przyjęcie do stanu wychowawczo w harcerstwie decydującego musi się oprzeć na **publicznem** stwierdzeniu u danej jednostki walorów harcerza i dowódcy, choćbyśmy byli o istnieniu tych walorów jaknajbardziej przekonani. „Próba wodzów” wymaga osobnego potraktowania, omówimy ją zatem obszerniej w następnej gawędzie.
-
-<p class="source-note">Źródło: strony drukowane 68–72; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=74">strony PDF 74–78</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
-
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
 
 W świetle założeń i metod harcerskich próba harcerska, poza stwierdzeniem u harcerza (dla użytku próbującego) faktycznego stanu posiadania przez tegoż harcerza wiadomości i umiejętności w zakresie objętym odnośnemi programami, ma także (może ważniejsze nawet) znaczenie wychowawcze dla próbowanego.
 
@@ -1371,51 +1208,41 @@ Próby można przeglądać jako kafelki, przeszukiwać i filtrować według ćwi
 
 [Otwórz pierwszą próbę w kolejności książki](/proby-wodzow/rozdzialy/29-proby-wodzow/001-wykrzesac-ogien/).
 
-<p class="source-note">Źródło: strony drukowane 73–92; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=79">strony PDF 79–98</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 1. Wykrzesać ogień
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 1 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/001-wykrzesac-ogien/
 
 **Ćwiczone cechy:** Rzetelność, spryt, zaradność, cierpliwość.
 
 Zamykam Cię w tej izbie na jedną godzinę. W tym kawałku drzewa wypalisz pierwszą literę swojego imienia. (Znak twego totemu, godło Twego zastępu itp.). — Zapałek, ani zapalniczek nie użyjesz. Wrócę za godzinę. Czuwaj!
 
-<p class="source-note">Źródło: strony drukowane 77; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=83">strony PDF 83</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 2. Przepalanie liny wiszącej z węzłami
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 2 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/002-przepalanie-liny-wiszacej-z-wezlami/
 
 **Ćwiczone cechy:** Spryt, cierpliwość, pomysłowość.
 
 Masz tu jedną zapałkę i tę oto grubą linę, którą obciążam kamieniem i zawieszam na drzewie. Przepał tę linę w tem miejscu między temi dwoma węzełkami (których odległość od siebie 1 cm.). Liny rękoma nie dotykaj. Węzły ogniem zostawisz nietknięte. Czekam tam, pod tym wielkim dębem aż do zachodu słońca.
 
-<p class="source-note">Źródło: strony drukowane 77; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=83">strony PDF 83</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 3. Szukanie źródła
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 3 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/003-szukanie-zrodla/
 
 **Ćwiczone cechy:** Rzetelność, tropienie, pomysłowość w sporządzaniu prymitywu, wytrzymałość na trud, cierpliwość.
 
 Masz przy sobie jakieś naczynie? — nie? to nic. Odszukaj źródło tego strumyka, i przynieś do tamtej groty ze źródła tego wody sześć garści. Czekam — do zobaczenia!
 
-<p class="source-note">Źródło: strony drukowane 77; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=83">strony PDF 83</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 4. Łamanie podkowy
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 4 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/004-lamanie-podkowy/
 
 **Ćwiczone cechy:** Wytrzymałość na gorąco, zaradność, siła, wytrwałość.
 
 Tę oto podkowę złamiesz, a każdą z tych części wyprostujesz. Co? ognia? owszem możesz używać. Czekam na Cię u Twego zastępu, który tam opodal harce wyprawia, tam przy potoku.
 
-<p class="source-note">Źródło: strony drukowane 77; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=83">strony PDF 83</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 5. Z więzienia
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 5 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/005-z-wiezienia/
 
 **Ćwiczone cechy:** Siła, zręczność, zaradność, spryt, karność, poczucie odpowiedzialności, spostrzegawczość, wprawa, inteligencja.
 
@@ -1423,11 +1250,9 @@ Harcerz z zastępu np. Żbików porwany, związany i wniesiony do izby drużyny 
 
 Pod drzwiami wsuwa harcmistrz kartkę z napisem: Bądź u mnie za godzinę, jesteś mi potrzebny, baczność, bo wilki czyhają. Narzędzia znajdziesz. Czuwaj!
 
-<p class="source-note">Źródło: strony drukowane 78; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=84">strony PDF 84</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 6. Ustrzelone naczynie
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 6 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/006-ustrzelone-naczynie/
 
 **Ćwiczone cechy:** Celność, umiejętność gotowania, spryt.
 
@@ -1435,31 +1260,25 @@ Jesteś głodny?
 
 — Na tej gałęzi nad potokiem wisi moja menażka, o tu o 3 kroki od ciebie — nie dostaniesz? Weź ten karabinek i naboje, zestrzeł ją i ugotuj śniadanie, reszta w moim plecaku.
 
-<p class="source-note">Źródło: strony drukowane 78; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=84">strony PDF 84</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 7. Złaz z góry z kamieniem
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 7 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/007-zlaz-z-gory-z-kamieniem/
 
 **Ćwiczone cechy:** Siła, równowaga.
 
 Kamień ten znacznie cięższy (a droga trudniejsza, niż przypuszczasz) leży Ci na karku, zejdź z nim z tej góry nie tknąwszy go rękoma. Nie lekceważ, bo kamień jest ciężki a droga trudna.
 
-<p class="source-note">Źródło: strony drukowane 78; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=84">strony PDF 84</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 8. Cień krąży
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 8 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/008-cien-krazy/
 
 **Ćwiczone cechy:** Dokładność, technika, orjentacja czasu, spryt.
 
 Pamiętasz drogę, którą uszedłeś? — oto mapa naszych okolic. Punktualnie za godzinę i minut 30 zgłoś się do mnie to powiem, co masz czynić dalej! — Bez zegarka — słońce wystarczy!
 
-<p class="source-note">Źródło: strony drukowane 78; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=84">strony PDF 84</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 9. Rozbity garnek
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 9 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/009-rozbity-garnek/
 
 **Ćwiczone cechy:** Zaradność, tajemniczość, cierpliwość.
 
@@ -1467,61 +1286,49 @@ Ostrzegam: tu wody niema wkoło, wyjm z tego worka czerepy starego garnka. Napra
 
 (W worku: gliniany garnek rozbity na 2—3 części, drut, obcęgi, młotek.)
 
-<p class="source-note">Źródło: strony drukowane 78; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=84">strony PDF 84</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 10. Niepoznany
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 10 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/010-niepoznany/
 
 **Ćwiczone cechy:** Charakteryzacja, tropienie, rzetelność, pewność siebie.
 
 W stroju jakim chcesz, nie poznany przez drużynowego (zastępowego, ojca, matkę, brata itp.) zamienisz z nim conajmniej 3 zdania na ciekawy temat, masz 3 godziny czasu.
 
-<p class="source-note">Źródło: strony drukowane 79; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=85">strony PDF 85</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 11. Na zarobek
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 11 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/011-na-zarobek/
 
 **Ćwiczone cechy:** Zarobkowanie, uczciwość, honor, ofiarność, Stanica Harc. dobro sprawy.
 
 Idź i zarób godziwie w przeciągu 6 godzin 50 gr. — dobrze, a teraz złóż je na Stanicę Harcerską we Lwowie (lub inny cel).
 
-<p class="source-note">Źródło: strony drukowane 79; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=85">strony PDF 85</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 12. Gaz
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 12 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/012-gaz/
 
 **Ćwiczone cechy:** Obrona przeciwgazowa, ocena objętości, odwaga.
 
 W piwnicy tej jest gaz, który wcale zdrowiu nie służy, a łzy wyciska. Idź i oblicz, ile ton węgla zmieści ta piwnica. Oto maska.
 
-<p class="source-note">Źródło: strony drukowane 79; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=85">strony PDF 85</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 13. Do celu z płynem
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 13 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/013-do-celu-z-plynem/
 
 **Ćwiczone cechy:** Celność, zaradność, przeprawa, próba powonienia.
 
 Po drugiej stronie potoku, w odległości 25 kroków od nas postawiłem flaszkę z płynem. Otwórz tę flaszkę stojąc tutaj, a potem nie zamoczywszy stóp zbadaj co za płyn w niej się znajdował.
 
-<p class="source-note">Źródło: strony drukowane 79; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=85">strony PDF 85</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 14. W noc
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 14 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/014-w-noc/
 
 **Ćwiczone cechy:** Odwaga, opanowanie się.
 
 Tam gdzie się drogi krzyżują stoi samotna olcha. Pod olchą tą leży kamień, a pod nim znak jakiś albo list. Idź tam o północy i zrób jak każe znak. (Treść listu jest drugorzędna, może być jakieś hasło życiowe).
 
-<p class="source-note">Źródło: strony drukowane 79; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=85">strony PDF 85</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 15. Kawał lodu
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 15 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/015-kawal-lodu/
 
 **Ćwiczone cechy:** Wytrzymałość na zimno.
 
@@ -1529,11 +1336,9 @@ Ten oto kawałek lodu kładę ci na dłoń. Wytrzymaj tak długo, aż lód się 
 
 Możesz przełożyć na drugą dłoń.
 
-<p class="source-note">Źródło: strony drukowane 79; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=85">strony PDF 85</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 16. Tajemniczy worek
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 16 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/016-tajemniczy-worek/
 
 **Ćwiczone cechy:** Tajemniczość, zaciekawienie, zaradność, opanowanie się przed strachem, odwaga, poczucie obowiązku, rzetelność.
 
@@ -1543,11 +1348,9 @@ Znasz ten strumyk przy grotach?
 
 (W worku: dziurawy garnek, 3 gwoździe, obcegi, kawał blachy, herbata, cukier, chleb, ser, jaja itp.)
 
-<p class="source-note">Źródło: strony drukowane 80; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=86">strony PDF 86</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 17. Na dalsze czuwanie
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 17 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/017-na-dalsze-czuwanie/
 
 **Ćwiczone cechy:** Wprawa.
 
@@ -1557,21 +1360,17 @@ Stać będziesz na czacie obozu naszego zastępu. Niebo czyste gwiazdziste, niec
 
 Zbudzisz mnie na dalsze czuwanie.
 
-<p class="source-note">Źródło: strony drukowane 80; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=86">strony PDF 86</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 18. Niemy
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 18 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/018-niemy/
 
 **Ćwiczone cechy:** w oryginale nie podano osobnej listy cech.
 
 Taśmą zamykam Ci usta. Zastęp Twój jest blisko. On tylko może Cię z taśmy uwolnić. Zwabić go może tylko głos sztuką dobyty, nie pomogą wołania. Weź odemnie ten nóż i polano! Sztuką dobądź głos, sztuką znak!
 
-<p class="source-note">Źródło: strony drukowane 80; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=86">strony PDF 86</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 19. Na wywiad
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 19 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/019-na-wywiad/
 
 **Ćwiczone cechy:** Spryt, spostrzegawczość, wywiad, rzetelność, wnioskowanie, tropienie.
 
@@ -1585,51 +1384,41 @@ Idź na miasto i znajdź człowieka rudego. Dowiedz się o nim:
 
 — odpowiedź za 3 godziny.
 
-<p class="source-note">Źródło: strony drukowane 80; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=86">strony PDF 86</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 20. Jaką piosenkę
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 20 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/020-jaka-piosenke/
 
 **Ćwiczone cechy:** Muzykalność, zręczność, spryt.
 
 Zagraj mi piosenkę, którą najczęściej śpiewasz. Nie masz na czem? Na czemkolwiek, zrób sam instrument, flet, cymbały, co chcesz, ale zagraj.
 
-<p class="source-note">Źródło: strony drukowane 80; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=86">strony PDF 86</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 21. Łowy
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 21 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/021-lowy/
 
 **Ćwiczone cechy:** Tropienie, spryt, pomysłowość.
 
 Zrób zdjęcie swego drużynowego (fotografja, szkic, karykatura) ale tak, aby tego nie zauważył.
 
-<p class="source-note">Źródło: strony drukowane 81; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=87">strony PDF 87</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 22. Głupi Tomasz
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 22 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/022-glupi-tomasz/
 
 **Ćwiczone cechy:** Spryt, zaradność.
 
 ...a teraz uwolnij się z tych więzów i powiedz jakim Ci węzłem ręce skrępowałem.
 
-<p class="source-note">Źródło: strony drukowane 81; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=87">strony PDF 87</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 23. Omyłka
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 23 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/023-omylka/
 
 **Ćwiczone cechy:** Spostrzegawczość, ocena czasu.
 
 Na tej kartce gazety jest omyłka druku. Znajdź ją i podaj w minutach jak długo szukałeś. — Naturalnie bez zegarka. — Zaczynamy.
 
-<p class="source-note">Źródło: strony drukowane 81; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=87">strony PDF 87</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 24. Jaką sztuką?
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 24 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/024-jaka-sztuka/
 
 **Ćwiczone cechy:** Pomysłowość, siła rąk i nóg.
 
@@ -1639,41 +1428,33 @@ Jaką to zrobisz sztuką? — Zobaczę!
 
 Odstęp tych drzew najwyżej 2 metry.
 
-<p class="source-note">Źródło: strony drukowane 81; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=87">strony PDF 87</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 25. Czara
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 25 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/025-czara/
 
 **Ćwiczone cechy:** Zaradność, cierpliwość, siła woli, pomysłowość.
 
 Z tej bryły gliny zrobisz, trwałą czarkę, by z niej gościć swoją gromadę w noc twego czuwania.
 
-<p class="source-note">Źródło: strony drukowane 81; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=87">strony PDF 87</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 26. Pod ziemię
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 26 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/026-pod-ziemie/
 
 **Ćwiczone cechy:** Siła mięśni, cierpliwość, siła woli, opanowanie się pomysłowość.
 
 Na polankę, której szkic Ci daję, przyjdę punktualnie o 3 pop. wraz z Twoim zastępowym, który w ciągu jednej minuty zechce cię znaleźć. Zadanie twoje: o godz. 3'01 zwabisz głosem zastępowego w twoją stronę na odległość mniejszą niż 20 kroków. Masz 3 godz. czasu, łopatkę i siekierkę — żegnaj.
 
-<p class="source-note">Źródło: strony drukowane 81; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=87">strony PDF 87</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 27. Przeszkodzić w zbiórce
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 27 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/027-przeszkodzic-w-zbiorce/
 
 **Ćwiczone cechy:** Siła woli, przedsiębiorczość, spryt.
 
 Dziś wieczorem o godz. 6 ma mieć zbiórkę zastęp Zubrów twojej drużyny. Nie robiąc żadnemu z Zubrów najmniejszej krzywdy, postarasz się, aby zbiórka miała zupełnie inny program, aniżeli pierwotnie zamierzono.
 
-<p class="source-note">Źródło: strony drukowane 82; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=88">strony PDF 88</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 28. Kot
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 28 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/028-kot/
 
 **Ćwiczone cechy:** Tropienie, szybkość, bystrość.
 
@@ -1681,21 +1462,17 @@ Czy masz w domu kota? nie? — to tem lepiej, bo jest mi właśnie potrzebny kot
 
 Przyniosłeś! No zuch z ciebie, a teraz uważaj, bo puszczam go na wolność, a ty prędko narysuj mi szkic drogi jaką on teraz przebywa, zdążając do domu.
 
-<p class="source-note">Źródło: strony drukowane 82; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=88">strony PDF 88</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 29. Uschnięte konary
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 29 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/029-uschniete-konary/
 
 **Ćwiczone cechy:** Samowystarczalność. Zaradność, pewność ręki, celność.
 
 Na północ stąd znajdziesz starą sosnę. Prowadź do niej. — Tak to ona. Widzisz te dolne konary uschnięte? — rozbij pod nią swój biwak. Drew na ogień i wszystko inne mieć pędziesz z tych starych konarów, ale pnia się tknąć nie wolno. Lina ta jest całkiem mocna, a ma około 20 metrów.
 
-<p class="source-note">Źródło: strony drukowane 82; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=88">strony PDF 88</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 30. Dwa smereki
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 30 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/030-dwa-smereki/
 
 **Ćwiczone cechy:** Siła mięśni, ocena odległości, zaradność.
 
@@ -1703,41 +1480,33 @@ Patrz: po obydwu stronach tej rozpadliny rosną dwa smereki prawie rówieśniki.
 
 Z jednego na drugi dostaniesz się tylko tą liną.
 
-<p class="source-note">Źródło: strony drukowane 82; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=88">strony PDF 88</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 31. Zbiegowisko
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 31 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/031-zbiegowisko/
 
 **Ćwiczone cechy:** Inicjatywa, pomysłowość, pogoda ducha, wiara we własne siły, siła woli.
 
 Zrób coś takiego, coby całą drużynę ściągnęło do świetlicy albo w inne miejsce. Tam zaś urządź coś takiego, aby drużyna tego nie pożałowała.
 
-<p class="source-note">Źródło: strony drukowane 82; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=88">strony PDF 88</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 32. Po linie
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 32 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/032-po-linie/
 
 **Ćwiczone cechy:** Wyrobienie fizyczne, wywiad rzeczy nieznanej, węzły praktycznie.
 
 Do tego parowu prowadzi stąd tylko jedna droga po linie w dół. Przeszukaj dokładnie dno parowu i donieś mi zaraz o tem. Oto masz kawałek chleba, cukier i herbatę. Woda w dole.
 
-<p class="source-note">Źródło: strony drukowane 83; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=89">strony PDF 89</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 33. Obrona ogniska
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 33 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/033-obrona-ogniska/
 
 **Ćwiczone cechy:** Szukanie północy, orjentowanie się w terenie, zwinność, ambicja, obrona.
 
 Znasz to złamane drzewo przy drodze do Borek? na północ od tego drzewa jest polanka. Śnieg tam duży po kolana. Na polanie tej rozpal o godzinie trzeciej ognisko i utrzymaj je aż do mojego tam przybycia. Będę o 3.15. Ukryci wrogowie zechcą je zagasić. Obroń.
 
-<p class="source-note">Źródło: strony drukowane 83; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=89">strony PDF 89</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 34. Wywiad drużyny
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 34 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/034-wywiad-druzyny/
 
 **Ćwiczone cechy:** Spryt, wnioskowanie, inteligencja, tropienie.
 
@@ -1753,31 +1522,25 @@ jaki mają inwentarz,
 czy mają i co mają w swoim kąciku w izbie drużyny.  
 Na to wszystko daję Ci czasu 3 dni.
 
-<p class="source-note">Źródło: strony drukowane 83; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=89">strony PDF 89</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 35. Po linie w przepaść
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 35 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/035-po-linie-w-przepasc/
 
 **Ćwiczone cechy:** Opanowanie ruchów ciała, siła mięśni, zimna krew.
 
 Widzisz tę oto gałąź na tym buku — o ta w wysokości 5 mtr. nad ziemią. Pod tym drzewem stawiam pełną menażkę wody. Weź tę linę i wykonaj co ci polecam. Wodę tę wydostań natychmiast na tę wysokość, nie wylewając nic z menażki, a następnie sprowadź tę wodę na dół, trzymając stale menażkę przy sobie. Kto zuch. ten wykona!
 
-<p class="source-note">Źródło: strony drukowane 83; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=89">strony PDF 89</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 36. Co tam jest?
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 36 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/036-co-tam-jest/
 
 **Ćwiczone cechy:** Celność, ocena odległość, mierzenie odległości, zaradność, spryt.
 
 Jaka jest dokładna odległość od ciebie do tego starego czerepu, co tam po drugiej stronie potoku stoi. — Mówisz, że 7 kroków, no a ile metrów? sprawdź to dokładnie, a potem, nie przechodząc rzeki, dowiedz się jaka substancja się w tym czerepie znajduje. Oto lina 15 metrowa.
 
-<p class="source-note">Źródło: strony drukowane 84; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=90">strony PDF 90</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 37. Ptaki, drzewa, kamienie
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 37 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/037-ptaki-drzewa-kamienie/
 
 **Ćwiczone cechy:** Znajomość ptaków, tropienie ich życia. Znajomość drzew i przyrody martwej.
 
@@ -1789,11 +1552,9 @@ Trzy drzewa poznasz — z każdego drzewa liść, korę i żywicy bryłkę.
 
 Trzy różne kamienie poznasz — rozbijesz i opiszesz.
 
-<p class="source-note">Źródło: strony drukowane 84; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=90">strony PDF 90</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 38. Skok
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 38 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/038-skok/
 
 **Ćwiczone cechy:** Gotowość, skok w dal, szybka decyzja.
 
@@ -1803,41 +1564,33 @@ Trzy metry skoczysz?
 
 Ten potok jest właśnie trzy metry szeroki. — Skacz!
 
-<p class="source-note">Źródło: strony drukowane 84; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=90">strony PDF 90</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 39. Przechować lód
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 39 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/039-przechowac-lod/
 
 **Ćwiczone cechy:** Pomysłowość, cierpliwość.
 
 Jutro punktualnie o godz. 12 w południe otrzymasz odemnie na górze kota 435 na północny zachód od miasta kawałek lodu. Zrób tak, nie schodząc z góry, — abym o godz. 6 wieczorem otrzymał od Ciebie resztę lodu. Czekać tam będzie cały Twój zastęp. Czuwaj!
 
-<p class="source-note">Źródło: strony drukowane 84; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=90">strony PDF 90</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 40. Żelazo pali
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 40 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/040-zelazo-pali/
 
 **Ćwiczone cechy:** Moment obrzędowości, pal, zręczność, pismo obrazkowe, zebranie wrażeń z odbytej próby.
 
 Na tym oto palu narysuj żarzącem żelazem dzieje tej próby.
 
-<p class="source-note">Źródło: strony drukowane 84; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=90">strony PDF 90</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 41. O dokument
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 41 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/041-o-dokument/
 
 **Ćwiczone cechy:** Spryt, pomysłowość.
 
 W Komendzie Hufca znajduje się cenny dokument który musisz wydostać. List ten jest pisany przezemnie do Komendanta hufca dnia 7 marca b. roku.
 
-<p class="source-note">Źródło: strony drukowane 85; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=91">strony PDF 91</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 42. Własnym przemysłem
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 42 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/042-wlasnym-przemyslem/
 
 **Ćwiczone cechy:** Pomysłowość, poczucie piękna, celność.
 
@@ -1845,11 +1598,9 @@ Zrób własnym przemysłem dla kogoś Tobie najdroższego coś bardzo ładnego i
 
 Sprawę zdasz i przedmiot pokażesz w ostatnią noc czuwania.
 
-<p class="source-note">Źródło: strony drukowane 85; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=91">strony PDF 91</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 43. Na maszt
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 43 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/043-na-maszt/
 
 **Ćwiczone cechy:** Siła mięśni, pomysłowość.
 
@@ -1857,31 +1608,25 @@ W przeciągu 5 minut wspinaj się na ten maszt do wysokości bocianego gniazda.
 
 Liną możesz się posługiwać.
 
-<p class="source-note">Źródło: strony drukowane 85; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=91">strony PDF 91</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 44. Przeciąć linę
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 44 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/044-przeciac-line/
 
 **Ćwiczone cechy:** Pomysłowość, cierpliwość, siła woli.
 
 Bez użycia ostrych narzędzi przetniesz tę linę na dwie części w przeciągu 5 minut.
 
-<p class="source-note">Źródło: strony drukowane 85; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=91">strony PDF 91</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 45. Bieg w beczce
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 45 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/045-bieg-w-beczce/
 
 **Ćwiczone cechy:** Odwaga, opanowanie się, ocena odległości i czasu, spryt, siła mięśni.
 
 Przebiegniesz tocząc się w tej oto dużej beczce 25 metrów. Za chwilę daję znak.
 
-<p class="source-note">Źródło: strony drukowane 85; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=91">strony PDF 91</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 46. W sienniku
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 46 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/046-w-sienniku/
 
 **Ćwiczone cechy:** Zręczność, cierpliwość.
 
@@ -1891,41 +1636,33 @@ Tu oto jest Twój własny siennik obozowy.
 
 Wejdź do niego, o tak. Zaszywam Cię w nim na przeciąg 15 minut. Za kwadrans staniesz przedemną w swoim mundurze skautowym.
 
-<p class="source-note">Źródło: strony drukowane 85; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=91">strony PDF 91</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 47. Tajemnicze ognisko
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 47 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/047-tajemnicze-ognisko/
 
 **Ćwiczone cechy:** Pomysłowość.
 
 Tu na tej pięknej polanie rozpalisz ognisko ale tak, aby potem nikt nie poznał, że tu byłeś i ogień paliłeś.
 
-<p class="source-note">Źródło: strony drukowane 86; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=92">strony PDF 92</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 48. Z kamieniem
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 48 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/048-z-kamieniem/
 
 **Ćwiczone cechy:** Cierpliwość, wytrzymałość na trud, orjentowanie się.
 
 Wejdź do tego siennika. Zapinam go. Powstań w nim. Weź teraz odemnie ten oto pal, zanieś tam pod skałę, nie więcej stąd jak 100 kroków. Pal ten wbij w ziemię pod skałą i czekaj dalszych rozkazów.
 
-<p class="source-note">Źródło: strony drukowane 86; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=92">strony PDF 92</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 49. Jak orzeł
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 49 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/049-jak-orzel/
 
 **Ćwiczone cechy:** Zręczność, pomysłowość, wytrzymałość na trud.
 
 Na tym oto dębie obierzesz sobie legowisko na noc dzisiejszą. Dobranoc.
 
-<p class="source-note">Źródło: strony drukowane 86; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=92">strony PDF 92</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 50. Odszukaj myśli
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 50 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/050-odszukaj-mysli/
 
 **Ćwiczone cechy:** Inteligencja, wnioskowanie.
 
@@ -1933,53 +1670,43 @@ Herbata gotowa? — Zatem zasiądźmy tu w kręgu i wypijmy. W tym liście zawar
 
 Pytaj, odpowiadać będę tak lub nie, odszukaj myśl moją.
 
-<p class="source-note">Źródło: strony drukowane 86; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=92">strony PDF 92</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 51. Dziewiątka
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 51 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/051-dziewiatka/
 
 **Ćwiczone cechy:** Wytrzymałość, opanowanie się.
 
 — A teraz narysuj na ziemi liczbę arabską dziewięć (9), tak, aby średnica kółka tej liczby wynosiła 2 małe kroki, a kreska 10 kroków. Dobrze, a teraz przebiegnij po obwodzie tego kółka 100 kroków, potem po linji prostej dziewiątki. — Już! biegiem marsz!!
 
-<p class="source-note">Źródło: strony drukowane 86; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=92">strony PDF 92</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 52. Zgasić lampę
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 52 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/052-zgasic-lampe/
 
 **Ćwiczone cechy:** Szybkość decyzji, odwaga, ryzyko, siła mięśni, zaradność.
 
 Zgaś tę latarnię gazową, a następnie szybko ją zapal, ale tak, aby cię na tem nie przyłapano.
 
-<p class="source-note">Źródło: strony drukowane 86; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=92">strony PDF 92</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 53. Nikt nie usłyszy
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 53 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/053-nikt-nie-uslyszy/
 
 **Ćwiczone cechy:** Siła woli, rzetelność.
 
 Od chwili obecnej aż do nadejścia Twojego czuwania, t. zn. przez całą dobę nikt głosu Twego nie
 usłyszy.
 
-<p class="source-note">Źródło: strony drukowane 87; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=93">strony PDF 93</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 54. Wykuj!
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 54 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/054-wykuj/
 
 **Ćwiczone cechy:** Siła mięśni, pomysłowość, siła woli.
 
 Z tego oto pręta żelaznego zrób nóż obozowy, użyj
 więc ognia, cegów i siekiery.
 
-<p class="source-note">Źródło: strony drukowane 87; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=93">strony PDF 93</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 55. Bez wody, bez chleba
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 55 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/055-bez-wody-bez-chleba/
 
 **Ćwiczone cechy:** Siła woli, rzetelność, wytrzymałość na niedostatek.
 
@@ -1987,11 +1714,9 @@ Jutro o wschodzie słońca wybierz się hen na harc
 i aż do zachodu słońca nic pić, ani jeść nie będziesz. —
 O zachodzie wieczerzę sam sobie sporządzisz.
 
-<p class="source-note">Źródło: strony drukowane 87; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=93">strony PDF 93</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 56. Literat
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 56 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/056-literat/
 
 **Ćwiczone cechy:** Inteligencja, umiejętność, wyrażania się.
 
@@ -1999,11 +1724,9 @@ Napisz coś tak zajmującego do naszego „Skauta”
 albo innego czasopisma harcerskiego, aby to rzeczywiście
 dostało się na szpalty.
 
-<p class="source-note">Źródło: strony drukowane 87; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=93">strony PDF 93</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 57. Upolowane
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 57 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/057-upolowane/
 
 **Ćwiczone cechy:** Celność, zaradność, rzetelność.
 
@@ -2014,11 +1737,9 @@ kamieniu w odległości 5 kroków od nas. Tylko ziemniaki
 
 Celuj i traf!
 
-<p class="source-note">Źródło: strony drukowane 87; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=93">strony PDF 93</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 58. Jabłko
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 58 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/058-jablko/
 
 **Ćwiczone cechy:** Celność, pewność ręki.
 
@@ -2026,111 +1747,89 @@ Daję Ci 17 minut czasu. Widzisz to jabłko przyczepione do deski? Do niego nie 
 swój nóż obozowy i spraw dowcipnie z tej odległości,
 aby tego jabłka tam nie było.
 
-<p class="source-note">Źródło: strony drukowane 87; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=93">strony PDF 93</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 59. Pilnować kwiatu
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 59 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/059-pilnowac-kwiatu/
 
 **Ćwiczone cechy:** Spryt, miłowanie przyrody.
 
 Ten oto polny kwiat przesadź tam pod skałę i dbaj o to, abyśmy gdy przyjdziemy w noc Twego czuwania zastali go tak świeżym jak teraz.
 
-<p class="source-note">Źródło: strony drukowane 88; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=94">strony PDF 94</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 60. Z osypiska
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 60 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/060-z-osypiska/
 
 **Ćwiczone cechy:** Cierpliwość, wytrzymałość na trud, odwaga.
 
 Nic ci się złego nie stanie choć masz nogi skrępowane. Zejdź z tego piaskowego osypiska na dole czempredzej się uwolnij z więzów i wydostań się tutaj, aby podołać dalszej próbie.
 
-<p class="source-note">Źródło: strony drukowane 88; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=94">strony PDF 94</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 61. Jak to zrobisz?
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 61 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/061-jak-to-zrobisz/
 
 **Ćwiczone cechy:** Inteligencja, pomysłowość, dowcip.
 
 Daję Ci kartkę papieru z takiem poleceniem: Zrób w niej taki otwór, abyś przezeń cały mógł przejść, Ty i Twój zastęp.
 
-<p class="source-note">Źródło: strony drukowane 88; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=94">strony PDF 94</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 62. Lichtarz
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 62 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/062-lichtarz/
 
 **Ćwiczone cechy:** Pomysłowość, cierpliwość.
 
 Lichtarz obozowy zrobisz z tej oto butelki. Musi mieć tę zaletę, aby świecę w nim umieszczoną silny nawet wiatr zgasić nie zdołał.
 
-<p class="source-note">Źródło: strony drukowane 88; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=94">strony PDF 94</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 63. Cichym krokiem
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 63 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/063-cichym-krokiem/
 
 **Ćwiczone cechy:** Opanowanie się, bystrość, siła woli.
 
 W tej kotlinie na dole obozuje zastęp wilków. — Cichym krokiem podkradnij się doń, dowiedz się co się tam dzieje, zapisz wszystko i wracaj do mnie. Uważaj, bo kołatki (dzwonki), które ci do nóg uwiązałem łacno Cię zdradzić mogą, a jeśli zdradzą, to wilki ci łanie sprawią solidne.
 
-<p class="source-note">Źródło: strony drukowane 88; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=94">strony PDF 94</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 64. Na ratunek
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 64 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/064-na-ratunek/
 
 **Ćwiczone cechy:** Gotowość, opanowanie się, szybkość decyzji, zaradność.
 
 — Tomek wstawaj! alarm — patrz tam się pali. Biegiem na ratunek.
 
-<p class="source-note">Źródło: strony drukowane 88; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=94">strony PDF 94</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 65. Powstań
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 65 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/065-powstan/
 
 **Ćwiczone cechy:** Zręczność siła mięśni.
 
 Połóż się na tej murawie na wznak, załóż ręce na piersiach. — Tak dobrze, a teraz nie krzyżując nóg powstań!
 
-<p class="source-note">Źródło: strony drukowane 89; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=95">strony PDF 95</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 66. Kamień próby
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 66 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/066-kamien-proby/
 
 **Ćwiczone cechy:** Siła mięśni, siła woli.
 
 Ten oto kamień waży więcej jak Ty. Wytocz ten kamień na ten pagórek do samego kręgu, by na tym kamieniu zasiąść do dalszej próby.
 
-<p class="source-note">Źródło: strony drukowane 89; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=95">strony PDF 95</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 67. Zgóry
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 67 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/067-zgory/
 
 **Ćwiczone cechy:** Siła woli cierpliwość.
 
 Jak sądzisz, ile waży ten skalny odłamek? 10 dkg? być może. Trzymając go ciągle w ręku stocz go po tym stoku tam aż do tego smereku nad potokiem.
 
-<p class="source-note">Źródło: strony drukowane 89; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=95">strony PDF 95</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 68. Waga
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 68 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/068-waga/
 
 **Ćwiczone cechy:** Pomysłowość, inteligencja.
 
 Tu oto masz ciężar 1 kg. Nie mając wagi — powiedz mi za chwilę ile ja ważę.
 
-<p class="source-note">Źródło: strony drukowane 89; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=95">strony PDF 95</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 69. Widelki trójrogie
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 69 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/069-widelki-trojrogie/
 
 **Ćwiczone cechy:** Odwaga.
 
@@ -2138,31 +1837,25 @@ Mówią że zastępowi widelki trójrogie szczęście przynoszą. Taki zapołon 
 
 — Idź i znajdź takie widelki, tylko trzeba po nie koniecznie iść o 12 w nocy, aby znaleźć takie, które moc szczęśliwą mają.
 
-<p class="source-note">Źródło: strony drukowane 89; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=95">strony PDF 95</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 70. Oszczędnie
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 70 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/070-oszczednie/
 
 **Ćwiczone cechy:** Oszczędność, planowanie, roztropność.
 
 Idziemy w las, ale przedtem pójdziesz jeszcze na zakupno. Daję Ci 25 groszy. Kup za nie tyle i takiej żywności, aby nam obydwu na śniadanie wystarczyło.
 
-<p class="source-note">Źródło: strony drukowane 89; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=95">strony PDF 95</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 71. Koło od wozu
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 71 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/071-kolo-od-wozu/
 
 **Ćwiczone cechy:** Siła mięśni, wytrzymałość.
 
 Połóż to koło na ziemi, usiądź na niem i nie daj się zeń zrzucić, choćby koło zrzucić chciało.
 
-<p class="source-note">Źródło: strony drukowane 90; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=96">strony PDF 96</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 72. Kamienie bliźniacze
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 72 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/072-kamienie-blizniacze/
 
 **Ćwiczone cechy:** Odwaga, spryt, spostrzegawczość.
 
@@ -2170,21 +1863,17 @@ Podobny do tego przynieś kamień i połóż na tym pniu starym obok wodospadu.
 
 — Jest — przykrywam obydwa chustą i z pod chusty wrzucam do wody. Poznaj je w wodzie obydwa, przynieś i powiedz który z nich położyłeś na pniu starym.
 
-<p class="source-note">Źródło: strony drukowane 90; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=96">strony PDF 96</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 73. Taki wóz
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 73 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/073-taki-woz/
 
 **Ćwiczone cechy:** Pomysłowość, siła mięśni.
 
 Masz oto koło od wozu. Zrób z tego jednego koła taki puszczański wóz, abyś na nim siedząc przejechał po tej drodze, tyle, ile najmocniejszy człowiek kamieniem rzuci.
 
-<p class="source-note">Źródło: strony drukowane 90; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=96">strony PDF 96</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 74. Utopić pęcherz
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 74 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/074-utopic-pecherz/
 
 **Ćwiczone cechy:** Pomysłowość, spryt.
 
@@ -2192,103 +1881,83 @@ Nadmij ten pęcherz i zwiąż mocno, a teraz zmierz głębokość i wartkość t
 
 Pływać umiesz? Woda po pas mówisz? otóż umocuj ten pęcherz na dnie, nie wchodząc wcale do wody, ani używając sznurka.
 
-<p class="source-note">Źródło: strony drukowane 90; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=96">strony PDF 96</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 75. Frontem do morza
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 75 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/075-frontem-do-morza/
 
 **Ćwiczone cechy:** Orjentowanie się bystrość.
 
 Stań twarzą do Polskiego morza nie używając żadnych przyrządów.
 
-<p class="source-note">Źródło: strony drukowane 90; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=96">strony PDF 96</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 76. Z książki
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 76 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/076-z-ksiazki/
 
 **Ćwiczone cechy:** Bystrość, wnioskowanie, inteligencja.
 
 Na 15 minut daję Ci tę książkę. Dowiedz się jaka jest jej treść, a gdy przyjdę — opowiesz.
 
-<p class="source-note">Źródło: strony drukowane 90; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=96">strony PDF 96</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 77. But na opak
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 77 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/077-but-na-opak/
 
 **Ćwiczone cechy:** Wytrzymałość na trud, spryt.
 
 — Zdejm trzewiki, a teraz włóż lewy na prawą nogę i prawy na lewą nogę, idź tak i znajdź kogoś znajomego, zachowaj się tak, aby tej zmiany nie zauważył, potem przełóż buty prawidłowo i wracaj czempredzej.
 
-<p class="source-note">Źródło: strony drukowane 91; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=97">strony PDF 97</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 78. Kusy kajak
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 78 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/078-kusy-kajak/
 
 **Ćwiczone cechy:** Odwaga, siła woli, orjentowanie się, siła mięśni.
 
 Umiesz pływać? — tak? a kajakiem? — zatem siadaj i płyń w dół tego potoku. Zatrzymaj się na zakręcie przy tem złamanem drzewie. Bez wiosel. Czuwaj!
 
-<p class="source-note">Źródło: strony drukowane 91; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=97">strony PDF 97</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 79. Toczyć koła
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 79 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/079-toczyc-kola/
 
 **Ćwiczone cechy:** Opanowanie ruchów, podzielność uwagi, bystrość.
 
 Tę obręcz weź do lewej a tę do prawej ręki i tocz je równocześnie drogą, którą Ci wskazuję — stąd aż do tamtego słupa.
 
-<p class="source-note">Źródło: strony drukowane 91; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=97">strony PDF 97</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 80. Obserwuj
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 80 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/080-obserwuj/
 
 **Ćwiczone cechy:** Spostrzegawczość, pamięć.
 
 Pamiętasz kto ostatni przeszedł obok Ciebie?
 Kto to był? jak ubrany? w jakim mniej więcej wieku? Opisz.
 
-<p class="source-note">Źródło: strony drukowane 91; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=97">strony PDF 97</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 81. Trzy gwoździe
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 81 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/081-trzy-gwozdzie/
 
 **Ćwiczone cechy:** Spryt, siła mięśni, siła woli.
 
 W tę deskę wbiłem końcami trzy gwoździe różnej długości. Mając ręce związane na plecach zabij, gwoździe w tę deskę.
 
-<p class="source-note">Źródło: strony drukowane 91; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=97">strony PDF 97</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 82. Rębać śladem
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 82 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/082-rebac-sladem/
 
 **Ćwiczone cechy:** Celność, pewność ręki.
 
 Przed chwilą naciąłem ślad siekierą na tej gałęzi.
 Jednem uderzeniem przetnij gałąź, trafiając w mój ślad.
 
-<p class="source-note">Źródło: strony drukowane 91; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=97">strony PDF 97</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 83. Urąb
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 83 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/083-urab/
 
 **Ćwiczone cechy:** Zaradność, siła mięśni.
 
 Jedną ręką urąb szczypek z tego oto polana. Czekam nie dłużej, jak 5 minut.
 
-<p class="source-note">Źródło: strony drukowane 92; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=98">strony PDF 98</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 84. Monety
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 84 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/084-monety/
 
 **Ćwiczone cechy:** Dotyk, skupienie się.
 
@@ -2296,14 +1965,10 @@ Oto garść drobnych monet. Włóż je do swej kieszeni i nie patrząc przelicz 
 
 — Tak, a teraz sprawdź ile jest rzeczywiście. — Różnicę zdeklaruj na Stanicę harcerską.
 
-<p class="source-note">Źródło: strony drukowane 92; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=98">strony PDF 98</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
+### 85. Czarna ręka
 
-> **Status: transkrypcja OCR — wersja beta.** Zachowano pisownię wydania z 1935 roku; poprawiane są wyłącznie oczywiste błędy rozpoznania.
-
-<p class="editorial-number">Próba 85 z 85 — numer porządkowy wydania cyfrowego.</p>
+Strona próby: https://jfpio.github.io/proby-wodzow/rozdzialy/29-proby-wodzow/085-czarna-reka/
 
 **Ćwiczone cechy:** Siła woli, opanowanie, spryt.
 
 Zanurz lewą dłoń w tem naczyniu. Czarny tusz. Ręki tej nikt widzieć nie może przez całą dobę. Przyjdziesz tu jutro o tej porze i pokażesz czarną rękę.
-
-<p class="source-note">Źródło: strony drukowane 92; <a href="/proby-wodzow/book/proby-wodzow.pdf#page=98">strony PDF 98</a>. <a href="https://polona.pl/item-view/55e3bbc2-7804-485e-88c7-e9c7ebf672bf?page=0">Rekord w Polonie</a>.</p>
