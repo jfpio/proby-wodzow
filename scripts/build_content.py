@@ -854,6 +854,8 @@ Do dopasowywania prób do opisu harcerza najlepiej użyć [ustrukturyzowanego in
 - [Pełna transkrypcja w Markdown]({BASE}/book/proby-wodzow.md)
 - [Pełna transkrypcja w TXT]({BASE}/book/proby-wodzow.txt)
 
+**Opracowanie wydania cyfrowego: hm. Jan Piotrowski HR**
+
 ## Źródło i prawa
 
 Skan pobrano z [Polony / Biblioteki Narodowej]({POLONA_URL}). Rekord Polony oznacza obiekt jako **„Domena Publiczna”**. Tekst pozyskano przy użyciu Mistral OCR 4.1; pisowni wydania nie modernizowano.
